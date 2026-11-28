@@ -4,30 +4,10 @@
   "root": "REA-claude",
   "nodes": [
     {
-      "id": "REA-claude-conversation",
-      "parent_id": "REA-claude",
-      "kind": "question",
-      "question": "Conversation structure and navigation",
-      "why": "Message trees, branch selection and the identity of a conversation.",
-      "entry": true,
-      "context": "Message trees, branch selection and the identity of a conversation.",
-      "target_ids": [
-        "REA-C-CURI-branches",
-        "REA-C-branches"
-      ],
-      "term_ids": [
-        "rea-claude-t-0062",
-        "rea-claude-t-0063",
-        "rea-claude-t-0064",
-        "rea-claude-t-0065",
-        "rea-claude-t-0066"
-      ]
-    },
-    {
       "id": "REA-claude-delivery",
       "parent_id": "REA-claude",
       "kind": "question",
-      "question": "Response delivery and recovery",
+      "question": "How can Claude continue delivering a response when the connection or browser is unreliable?",
       "why": "Sending, interrupted network requests, streamed responses and completion processing.",
       "entry": true,
       "context": "Sending, interrupted network requests, streamed responses and completion processing.",
@@ -58,7 +38,7 @@
       "id": "REA-claude-render",
       "parent_id": "REA-claude",
       "kind": "question",
-      "question": "Rendering streaming responses",
+      "question": "How can Claude keep formatting a response as it arrives without disrupting my reading position?",
       "why": "Incremental Markdown, scrolling and rendering continuity as the transcript grows.",
       "entry": true,
       "context": "Incremental Markdown, scrolling and rendering continuity as the transcript grows.",
@@ -94,7 +74,7 @@
       "id": "REA-claude-media",
       "parent_id": "REA-claude",
       "kind": "question",
-      "question": "Voice and multimodal conversations",
+      "question": "What has to happen before Claude can understand my voice, process attachments and keep a conversation going?",
       "why": "Audio capture, playback, media connection recovery and attachment handling.",
       "entry": true,
       "context": "Audio capture, playback, media connection recovery and attachment handling.",
@@ -131,7 +111,7 @@
       "id": "REA-claude-tools",
       "parent_id": "REA-claude",
       "kind": "question",
-      "question": "Tools, artifacts and interactive work",
+      "question": "How can Claude ask me to approve an action and then let me interact with what it produces?",
       "why": "Tool calls, consent prompts, artifacts, connectors and the boundary between a model and an external capability.",
       "entry": true,
       "context": "Tool calls, consent prompts, artifacts, connectors and the boundary between a model and an external capability.",
@@ -160,7 +140,7 @@
       "id": "REA-claude-state",
       "parent_id": "REA-claude",
       "kind": "question",
-      "question": "Conversation drafts, settings and session state",
+      "question": "How can Claude remember my drafts, settings and sessions without overwriting newer changes?",
       "why": "Persistence, synchronization and preserving intent through asynchronous operations.",
       "entry": true,
       "context": "Persistence, synchronization and preserving intent through asynchronous operations.",
@@ -196,71 +176,6 @@
         "rea-claude-t-0052",
         "rea-claude-t-0053",
         "rea-claude-t-0054"
-      ]
-    },
-    {
-      "id": "REA-claude-identity",
-      "parent_id": "REA-claude",
-      "kind": "question",
-      "question": "Account isolation and privacy",
-      "why": "Account and organization changes, incognito drafts and safe state ownership.",
-      "entry": true,
-      "context": "Account and organization changes, incognito drafts and safe state ownership.",
-      "target_ids": [
-        "REA-C-CURI-account",
-        "REA-C-account"
-      ],
-      "term_ids": [
-        "rea-claude-t-0100",
-        "rea-claude-t-0101",
-        "rea-claude-t-0102",
-        "rea-claude-t-0045",
-        "rea-claude-t-0018",
-        "rea-claude-t-0103",
-        "rea-claude-t-0047"
-      ]
-    },
-    {
-      "id": "REA-claude-work",
-      "parent_id": "REA-claude",
-      "kind": "question",
-      "question": "Performance engineering and observability",
-      "why": "Attributing latency to concrete phases and balancing browser workloads.",
-      "entry": true,
-      "context": "Attributing latency to concrete phases and balancing browser workloads.",
-      "target_ids": [
-        "REA-C-CURI-latency",
-        "REA-C-latency"
-      ],
-      "term_ids": [
-        "rea-claude-t-0023",
-        "rea-claude-t-0024",
-        "rea-claude-t-0025",
-        "rea-claude-t-0058",
-        "rea-claude-t-0059",
-        "rea-claude-t-0060",
-        "rea-claude-t-0061"
-      ]
-    },
-    {
-      "id": "REA-claude-economics",
-      "parent_id": "REA-claude",
-      "kind": "question",
-      "question": "Usage limits and billing",
-      "why": "The product's usage boundaries, credit and spend-limit interfaces.",
-      "entry": true,
-      "context": "The product's usage boundaries, credit and spend-limit interfaces.",
-      "target_ids": [
-        "REA-C-CURI-billing",
-        "REA-C-billing"
-      ],
-      "term_ids": [
-        "rea-claude-t-0104",
-        "rea-claude-t-0105",
-        "rea-claude-t-0106",
-        "rea-claude-t-0107",
-        "rea-claude-t-0108",
-        "rea-claude-t-0109"
       ]
     },
     {
@@ -595,7 +510,7 @@
     },
     {
       "id": "REA-C-latency",
-      "parent_id": "REA-claude-work",
+      "parent_id": "REA-C-CURI-latency",
       "question": "Diagnosing interaction latency",
       "kind": "question",
       "status": "source_inspected",
@@ -637,7 +552,7 @@
     },
     {
       "id": "REA-C-branches",
-      "parent_id": "REA-claude-conversation",
+      "parent_id": "REA-C-CURI-branches",
       "kind": "question",
       "question": "Conversation tree and selected message",
       "status": "pending_investigation",
@@ -783,7 +698,7 @@
     },
     {
       "id": "REA-C-account",
-      "parent_id": "REA-claude-identity",
+      "parent_id": "REA-C-CURI-account",
       "kind": "question",
       "question": "Account transitions and draft isolation",
       "status": "pending_investigation",
@@ -805,7 +720,7 @@
     },
     {
       "id": "REA-C-billing",
-      "parent_id": "REA-claude-economics",
+      "parent_id": "REA-C-CURI-billing",
       "kind": "question",
       "question": "Credit, spend limits and model access",
       "status": "pending_investigation",
@@ -843,7 +758,7 @@
       "question_type": "explanation",
       "task_scope": "conceptual",
       "target_ids": [
-        "REA-claude:REA-C-BRG-markdown:0"
+        "REA-C-markdown"
       ],
       "term_ids": [
         "rea-claude-t-0001",
@@ -857,7 +772,10 @@
         "rea-claude-t-0039",
         "rea-claude-t-0040"
       ],
-      "entry": true
+      "entry": true,
+      "answer": [
+        "Which Markdown structures can be reused as the response grows, and which require a full parse?"
+      ]
     },
     {
       "id": "REA-C-CURI-scroll",
@@ -878,7 +796,7 @@
       "question_type": "explanation",
       "task_scope": "conceptual",
       "target_ids": [
-        "REA-claude:REA-C-BRG-scroll:0"
+        "REA-C-scroll"
       ],
       "term_ids": [
         "rea-claude-t-0006",
@@ -891,7 +809,10 @@
         "rea-claude-t-0043",
         "rea-claude-t-0044"
       ],
-      "entry": true
+      "entry": true,
+      "answer": [
+        "Does the correction occur while the user is touching, scrolling or overscrolling?"
+      ]
     },
     {
       "id": "REA-C-CURI-persist",
@@ -911,7 +832,7 @@
       "question_type": "explanation",
       "task_scope": "conceptual",
       "target_ids": [
-        "REA-claude:REA-C-BRG-persist:0"
+        "REA-C-persist"
       ],
       "term_ids": [
         "rea-claude-t-0011",
@@ -925,7 +846,10 @@
         "rea-claude-t-0047",
         "rea-claude-t-0048"
       ],
-      "entry": true
+      "entry": true,
+      "answer": [
+        "Can a delayed read or retry act on a draft after its ownership or write epoch changes?"
+      ]
     },
     {
       "id": "REA-C-CURI-optimistic",
@@ -943,7 +867,7 @@
       "question_type": "explanation",
       "task_scope": "conceptual",
       "target_ids": [
-        "REA-claude:REA-C-BRG-optimistic:0"
+        "REA-C-optimistic"
       ],
       "term_ids": [
         "rea-claude-t-0014",
@@ -954,7 +878,10 @@
         "rea-claude-t-0050",
         "rea-claude-t-0051"
       ],
-      "entry": true
+      "entry": true,
+      "answer": [
+        "Which fields still belong to a failed mutation when another save has already succeeded?"
+      ]
     },
     {
       "id": "REA-C-CURI-provisional",
@@ -974,7 +901,7 @@
       "question_type": "explanation",
       "task_scope": "conceptual",
       "target_ids": [
-        "REA-claude:REA-C-BRG-provisional:0"
+        "REA-C-provisional"
       ],
       "term_ids": [
         "rea-claude-t-0017",
@@ -984,7 +911,10 @@
         "rea-claude-t-0053",
         "rea-claude-t-0054"
       ],
-      "entry": true
+      "entry": true,
+      "answer": [
+        "Is a missing session still loading, unavailable, or actually deleted?"
+      ]
     },
     {
       "id": "REA-C-CURI-worker",
@@ -1003,7 +933,7 @@
       "question_type": "explanation",
       "task_scope": "conceptual",
       "target_ids": [
-        "REA-claude:REA-C-BRG-worker:0"
+        "REA-C-worker"
       ],
       "term_ids": [
         "rea-claude-t-0020",
@@ -1015,7 +945,10 @@
         "rea-claude-t-0056",
         "rea-claude-t-0057"
       ],
-      "entry": true
+      "entry": true,
+      "answer": [
+        "Can compression run independently of the main thread, and how is the result returned?"
+      ]
     },
     {
       "id": "REA-C-CURI-latency",
@@ -1030,13 +963,14 @@
         "click delay",
         "slow click response",
         "page feels sluggish",
-        "script versus paint"
+        "script versus paint",
+        "Performance engineering and observability"
       ],
       "context": "A click may be slow because of JavaScript, waiting for an animation frame or rendering work; separate these causes.",
       "question_type": "explanation",
       "task_scope": "conceptual",
       "target_ids": [
-        "REA-claude:REA-C-BRG-latency:0"
+        "REA-C-latency"
       ],
       "term_ids": [
         "rea-claude-t-0023",
@@ -1047,7 +981,11 @@
         "rea-claude-t-0060",
         "rea-claude-t-0061"
       ],
-      "entry": true
+      "entry": true,
+      "answer": [
+        "Is the interaction delayed by a task, frame scheduling, style/layout or later paint activity?"
+      ],
+      "parent_id": "REA-claude"
     },
     {
       "id": "REA-C-CURI-branches",
@@ -1056,13 +994,14 @@
       "aliases": [
         "conversation history branches",
         "edit earlier prompt",
-        "switch generated response"
+        "switch generated response",
+        "Conversation structure and navigation"
       ],
       "context": "current_leaf_message_uuid and LATEST_ASSISTANT_OUTPUT_KIND_ occur in the discovery atlas. Investigate identity, parent/child relationships, editing and regeneration; the representation itself has not been inspected.",
       "question_type": "explanation",
       "task_scope": "conceptual",
       "target_ids": [
-        "REA-claude:REA-C-BRG-branches:0"
+        "REA-C-branches"
       ],
       "term_ids": [
         "rea-claude-t-0062",
@@ -1071,7 +1010,11 @@
         "rea-claude-t-0065",
         "rea-claude-t-0066"
       ],
-      "entry": true
+      "entry": true,
+      "answer": [
+        "Follow recorded lexical landmarks; implementation remains unverified."
+      ],
+      "parent_id": "REA-claude"
     },
     {
       "id": "REA-C-CURI-network",
@@ -1086,7 +1029,7 @@
       "question_type": "explanation",
       "task_scope": "conceptual",
       "target_ids": [
-        "REA-claude:REA-C-BRG-network:0"
+        "REA-C-network"
       ],
       "term_ids": [
         "rea-claude-t-0067",
@@ -1096,7 +1039,10 @@
         "rea-claude-t-0071",
         "rea-claude-t-0072"
       ],
-      "entry": true
+      "entry": true,
+      "answer": [
+        "Follow recorded lexical landmarks; implementation remains unverified."
+      ]
     },
     {
       "id": "REA-C-CURI-voice",
@@ -1112,7 +1058,7 @@
       "question_type": "explanation",
       "task_scope": "conceptual",
       "target_ids": [
-        "REA-claude:REA-C-BRG-voice:0"
+        "REA-C-voice"
       ],
       "term_ids": [
         "rea-claude-t-0026",
@@ -1122,7 +1068,10 @@
         "rea-claude-t-0076",
         "rea-claude-t-0077"
       ],
-      "entry": true
+      "entry": true,
+      "answer": [
+        "Follow recorded lexical landmarks; implementation remains unverified."
+      ]
     },
     {
       "id": "REA-C-CURI-audio-clock",
@@ -1138,7 +1087,7 @@
       "question_type": "explanation",
       "task_scope": "conceptual",
       "target_ids": [
-        "REA-claude:REA-C-BRG-audio-clock:0"
+        "REA-C-audio-clock"
       ],
       "term_ids": [
         "rea-claude-t-0027",
@@ -1148,7 +1097,10 @@
         "rea-claude-t-0080",
         "rea-claude-t-0081"
       ],
-      "entry": true
+      "entry": true,
+      "answer": [
+        "Follow recorded lexical landmarks; implementation remains unverified."
+      ]
     },
     {
       "id": "REA-C-CURI-attachments",
@@ -1163,7 +1115,7 @@
       "question_type": "explanation",
       "task_scope": "conceptual",
       "target_ids": [
-        "REA-claude:REA-C-BRG-attachments:0"
+        "REA-C-attachments"
       ],
       "term_ids": [
         "rea-claude-t-0082",
@@ -1173,7 +1125,10 @@
         "rea-claude-t-0086",
         "rea-claude-t-0087"
       ],
-      "entry": true
+      "entry": true,
+      "answer": [
+        "Follow recorded lexical landmarks; implementation remains unverified."
+      ]
     },
     {
       "id": "REA-C-CURI-tool-consent",
@@ -1189,7 +1144,7 @@
       "question_type": "explanation",
       "task_scope": "conceptual",
       "target_ids": [
-        "REA-claude:REA-C-BRG-tool-consent:0"
+        "REA-C-tool-consent"
       ],
       "term_ids": [
         "rea-claude-t-0088",
@@ -1200,7 +1155,10 @@
         "rea-claude-t-0093",
         "rea-claude-t-0094"
       ],
-      "entry": true
+      "entry": true,
+      "answer": [
+        "Follow recorded lexical landmarks; implementation remains unverified."
+      ]
     },
     {
       "id": "REA-C-CURI-artifacts",
@@ -1215,7 +1173,7 @@
       "question_type": "explanation",
       "task_scope": "conceptual",
       "target_ids": [
-        "REA-claude:REA-C-BRG-artifacts:0"
+        "REA-C-artifacts"
       ],
       "term_ids": [
         "rea-claude-t-0095",
@@ -1224,7 +1182,10 @@
         "rea-claude-t-0098",
         "rea-claude-t-0099"
       ],
-      "entry": true
+      "entry": true,
+      "answer": [
+        "Follow recorded lexical landmarks; implementation remains unverified."
+      ]
     },
     {
       "id": "REA-C-CURI-account",
@@ -1235,339 +1196,12 @@
         "privacy",
         "switch accounts",
         "private conversation draft",
-        "old account data appears"
+        "old account data appears",
+        "Account isolation and privacy"
       ],
       "context": "Search found draftHeldForSessionMismatch with accountSwitchGen, crossedAccount and isIncognitoDraftIsolated. The atlas additionally exposes disableWritesUntilReload and bootstrap_eager_stale_identity. Determine what data is cleared, retained or write-blocked; do not infer actual privacy guarantees from names.",
       "question_type": "explanation",
       "task_scope": "conceptual",
-      "target_ids": [
-        "REA-claude:REA-C-BRG-account:0"
-      ],
-      "term_ids": [
-        "rea-claude-t-0100",
-        "rea-claude-t-0101",
-        "rea-claude-t-0102",
-        "rea-claude-t-0045",
-        "rea-claude-t-0018",
-        "rea-claude-t-0103",
-        "rea-claude-t-0047"
-      ],
-      "entry": true
-    },
-    {
-      "id": "REA-C-CURI-billing",
-      "family_id": "economics",
-      "question": "How does Claude expose usage limits and additional spending?",
-      "aliases": [
-        "payment",
-        "billing",
-        "run out of usage",
-        "spending cap",
-        "credits"
-      ],
-      "context": "The atlas contains claudified_extra_usage_no_default_spend_limit, creditsOnlyModelOff, askAdminHigherLimit and MobileOveragesPaymentSetupModal. These are leads to UI and policy distinctions, not a statement of pricing, current entitlement, or billing enforcement.",
-      "question_type": "explanation",
-      "task_scope": "conceptual",
-      "target_ids": [
-        "REA-claude:REA-C-BRG-billing:0"
-      ],
-      "term_ids": [
-        "rea-claude-t-0104",
-        "rea-claude-t-0105",
-        "rea-claude-t-0106",
-        "rea-claude-t-0107",
-        "rea-claude-t-0108",
-        "rea-claude-t-0109"
-      ],
-      "entry": true
-    },
-    {
-      "id": "REA-claude:REA-C-BRG-markdown:0",
-      "question": "Which Markdown structures can be reused as the response grows, and which require a full parse?",
-      "context": "Stable document blocks versus an unfinished tail · Rendering and incremental syntax · How does Claude render a streaming response?",
-      "answer": [
-        "Guarded fast paths preserve stable constituents without replacing the general parser."
-      ],
-      "target_ids": [
-        "REA-C-markdown"
-      ],
-      "term_ids": [
-        "rea-claude-t-0001",
-        "rea-claude-t-0002",
-        "rea-claude-t-0003",
-        "rea-claude-t-0004",
-        "rea-claude-t-0005",
-        "rea-claude-t-0033",
-        "rea-claude-t-0037",
-        "rea-claude-t-0038",
-        "rea-claude-t-0039",
-        "rea-claude-t-0040"
-      ]
-    },
-    {
-      "id": "REA-claude:REA-C-BRG-scroll:0",
-      "question": "Does the correction occur while the user is touching, scrolling or overscrolling?",
-      "context": "User scrolling versus automatic position correction · Mobile scroll continuity · How does Claude keep a growing conversation scrollable on iOS?",
-      "answer": [
-        "A gesture temporarily owns scroll state; defer conflicting mutations and reconcile afterwards."
-      ],
-      "target_ids": [
-        "REA-C-scroll"
-      ],
-      "term_ids": [
-        "rea-claude-t-0006",
-        "rea-claude-t-0007",
-        "rea-claude-t-0008",
-        "rea-claude-t-0009",
-        "rea-claude-t-0010",
-        "rea-claude-t-0041",
-        "rea-claude-t-0042",
-        "rea-claude-t-0043",
-        "rea-claude-t-0044"
-      ]
-    },
-    {
-      "id": "REA-claude:REA-C-BRG-persist:0",
-      "question": "Can a delayed read or retry act on a draft after its ownership or write epoch changes?",
-      "context": "Restored content versus newer user edits · Draft restoration across tabs · How does Claude preserve unsent conversation drafts?",
-      "answer": [
-        "Unknown is not empty; a failed write does not imply its original intent remains valid."
-      ],
-      "target_ids": [
-        "REA-C-persist"
-      ],
-      "term_ids": [
-        "rea-claude-t-0011",
-        "rea-claude-t-0012",
-        "rea-claude-t-0013",
-        "rea-claude-t-0030",
-        "rea-claude-t-0034",
-        "rea-claude-t-0035",
-        "rea-claude-t-0045",
-        "rea-claude-t-0046",
-        "rea-claude-t-0047",
-        "rea-claude-t-0048"
-      ]
-    },
-    {
-      "id": "REA-claude:REA-C-BRG-optimistic:0",
-      "question": "Which fields still belong to a failed mutation when another save has already succeeded?",
-      "context": "Independent edits versus whole-record rollback · Concurrent settings updates · How does Claude save settings without losing newer edits?",
-      "answer": [
-        "Consistency granularity need not equal storage granularity."
-      ],
-      "target_ids": [
-        "REA-C-optimistic"
-      ],
-      "term_ids": [
-        "rea-claude-t-0014",
-        "rea-claude-t-0015",
-        "rea-claude-t-0016",
-        "rea-claude-t-0036",
-        "rea-claude-t-0049",
-        "rea-claude-t-0050",
-        "rea-claude-t-0051"
-      ]
-    },
-    {
-      "id": "REA-claude:REA-C-BRG-provisional:0",
-      "question": "Is a missing session still loading, unavailable, or actually deleted?",
-      "context": "Incomplete listings versus confirmed absence · Remembered sessions and discovery · How does Claude keep track of local sessions?",
-      "answer": [
-        "Represent evidence about existence rather than a Boolean."
-      ],
-      "target_ids": [
-        "REA-C-provisional"
-      ],
-      "term_ids": [
-        "rea-claude-t-0017",
-        "rea-claude-t-0018",
-        "rea-claude-t-0019",
-        "rea-claude-t-0052",
-        "rea-claude-t-0053",
-        "rea-claude-t-0054"
-      ]
-    },
-    {
-      "id": "REA-claude:REA-C-BRG-worker:0",
-      "question": "Can compression run independently of the main thread, and how is the result returned?",
-      "context": "Native compression and buffer transfer · Completion data compression · How does Claude compress completion data in the browser?",
-      "answer": [
-        "Capability handshake, correlation ID, transferable ownership and intrinsic timing."
-      ],
-      "target_ids": [
-        "REA-C-worker"
-      ],
-      "term_ids": [
-        "rea-claude-t-0020",
-        "rea-claude-t-0021",
-        "rea-claude-t-0022",
-        "rea-claude-t-0031",
-        "rea-claude-t-0032",
-        "rea-claude-t-0055",
-        "rea-claude-t-0056",
-        "rea-claude-t-0057"
-      ]
-    },
-    {
-      "id": "REA-claude:REA-C-BRG-latency:0",
-      "question": "Is the interaction delayed by a task, frame scheduling, style/layout or later paint activity?",
-      "context": "Script work versus rendering delay · Diagnosing interaction latency · How does Claude diagnose a slow chat interface?",
-      "answer": [
-        "Measure actionable contributing phases rather than total latency alone."
-      ],
-      "target_ids": [
-        "REA-C-latency"
-      ],
-      "term_ids": [
-        "rea-claude-t-0023",
-        "rea-claude-t-0024",
-        "rea-claude-t-0025",
-        "rea-claude-t-0058",
-        "rea-claude-t-0059",
-        "rea-claude-t-0060",
-        "rea-claude-t-0061"
-      ]
-    },
-    {
-      "id": "REA-claude:REA-C-BRG-branches:0",
-      "question": "What is the client actually responsible for, and which parts remain outside the observed source?",
-      "context": "Conversation tree and selected message · How are Claude conversations represented and branched?",
-      "answer": [
-        "Follow recorded lexical landmarks; implementation remains unverified."
-      ],
-      "target_ids": [
-        "REA-C-branches"
-      ],
-      "term_ids": [
-        "rea-claude-t-0062",
-        "rea-claude-t-0063",
-        "rea-claude-t-0064",
-        "rea-claude-t-0065",
-        "rea-claude-t-0066"
-      ]
-    },
-    {
-      "id": "REA-claude:REA-C-BRG-network:0",
-      "question": "What is the client actually responsible for, and which parts remain outside the observed source?",
-      "context": "Connection recovery and request cancellation · How does Claude recover interrupted requests and streamed responses?",
-      "answer": [
-        "Follow recorded lexical landmarks; implementation remains unverified."
-      ],
-      "target_ids": [
-        "REA-C-network"
-      ],
-      "term_ids": [
-        "rea-claude-t-0067",
-        "rea-claude-t-0068",
-        "rea-claude-t-0069",
-        "rea-claude-t-0070",
-        "rea-claude-t-0071",
-        "rea-claude-t-0072"
-      ]
-    },
-    {
-      "id": "REA-claude:REA-C-BRG-voice:0",
-      "question": "What is the client actually responsible for, and which parts remain outside the observed source?",
-      "context": "Microphone readiness and WebRTC recovery · How does Claude establish and recover a voice conversation?",
-      "answer": [
-        "Follow recorded lexical landmarks; implementation remains unverified."
-      ],
-      "target_ids": [
-        "REA-C-voice"
-      ],
-      "term_ids": [
-        "rea-claude-t-0026",
-        "rea-claude-t-0073",
-        "rea-claude-t-0074",
-        "rea-claude-t-0075",
-        "rea-claude-t-0076",
-        "rea-claude-t-0077"
-      ]
-    },
-    {
-      "id": "REA-claude:REA-C-BRG-audio-clock:0",
-      "question": "What is the client actually responsible for, and which parts remain outside the observed source?",
-      "context": "Audio clocks, capture and playback diagnostics · How does Claude detect audio timing problems?",
-      "answer": [
-        "Follow recorded lexical landmarks; implementation remains unverified."
-      ],
-      "target_ids": [
-        "REA-C-audio-clock"
-      ],
-      "term_ids": [
-        "rea-claude-t-0027",
-        "rea-claude-t-0028",
-        "rea-claude-t-0078",
-        "rea-claude-t-0079",
-        "rea-claude-t-0080",
-        "rea-claude-t-0081"
-      ]
-    },
-    {
-      "id": "REA-claude:REA-C-BRG-attachments:0",
-      "question": "What is the client actually responsible for, and which parts remain outside the observed source?",
-      "context": "Attachment limits and conversion · How does Claude prepare and queue attachments?",
-      "answer": [
-        "Follow recorded lexical landmarks; implementation remains unverified."
-      ],
-      "target_ids": [
-        "REA-C-attachments"
-      ],
-      "term_ids": [
-        "rea-claude-t-0082",
-        "rea-claude-t-0083",
-        "rea-claude-t-0084",
-        "rea-claude-t-0085",
-        "rea-claude-t-0086",
-        "rea-claude-t-0087"
-      ]
-    },
-    {
-      "id": "REA-claude:REA-C-BRG-tool-consent:0",
-      "question": "What is the client actually responsible for, and which parts remain outside the observed source?",
-      "context": "Tool invocation and consent · How does Claude manage tool calls and user approval?",
-      "answer": [
-        "Follow recorded lexical landmarks; implementation remains unverified."
-      ],
-      "target_ids": [
-        "REA-C-tool-consent"
-      ],
-      "term_ids": [
-        "rea-claude-t-0088",
-        "rea-claude-t-0089",
-        "rea-claude-t-0090",
-        "rea-claude-t-0091",
-        "rea-claude-t-0092",
-        "rea-claude-t-0093",
-        "rea-claude-t-0094"
-      ]
-    },
-    {
-      "id": "REA-claude:REA-C-BRG-artifacts:0",
-      "question": "What is the client actually responsible for, and which parts remain outside the observed source?",
-      "context": "Artifact and MCP app presentation · How does Claude present interactive artifacts and tool interfaces?",
-      "answer": [
-        "Follow recorded lexical landmarks; implementation remains unverified."
-      ],
-      "target_ids": [
-        "REA-C-artifacts"
-      ],
-      "term_ids": [
-        "rea-claude-t-0095",
-        "rea-claude-t-0096",
-        "rea-claude-t-0097",
-        "rea-claude-t-0098",
-        "rea-claude-t-0099"
-      ]
-    },
-    {
-      "id": "REA-claude:REA-C-BRG-account:0",
-      "question": "What is the client actually responsible for, and which parts remain outside the observed source?",
-      "context": "Account transitions and draft isolation · How does Claude keep drafts separate across accounts and private conversations?",
-      "answer": [
-        "Follow recorded lexical landmarks; implementation remains unverified."
-      ],
       "target_ids": [
         "REA-C-account"
       ],
@@ -1579,15 +1213,28 @@
         "rea-claude-t-0018",
         "rea-claude-t-0103",
         "rea-claude-t-0047"
-      ]
-    },
-    {
-      "id": "REA-claude:REA-C-BRG-billing:0",
-      "question": "What is the client actually responsible for, and which parts remain outside the observed source?",
-      "context": "Credit, spend limits and model access · How does Claude expose usage limits and additional spending?",
+      ],
+      "entry": true,
       "answer": [
         "Follow recorded lexical landmarks; implementation remains unverified."
       ],
+      "parent_id": "REA-claude"
+    },
+    {
+      "id": "REA-C-CURI-billing",
+      "family_id": "economics",
+      "question": "How does Claude expose usage limits and additional spending?",
+      "aliases": [
+        "payment",
+        "billing",
+        "run out of usage",
+        "spending cap",
+        "credits",
+        "Usage limits and billing"
+      ],
+      "context": "The atlas contains claudified_extra_usage_no_default_spend_limit, creditsOnlyModelOff, askAdminHigherLimit and MobileOveragesPaymentSetupModal. These are leads to UI and policy distinctions, not a statement of pricing, current entitlement, or billing enforcement.",
+      "question_type": "explanation",
+      "task_scope": "conceptual",
       "target_ids": [
         "REA-C-billing"
       ],
@@ -1598,7 +1245,12 @@
         "rea-claude-t-0107",
         "rea-claude-t-0108",
         "rea-claude-t-0109"
-      ]
+      ],
+      "entry": true,
+      "answer": [
+        "Follow recorded lexical landmarks; implementation remains unverified."
+      ],
+      "parent_id": "REA-claude"
     }
   ],
   "sources": [
@@ -1710,31 +1362,51 @@
       }
     ],
     "redirects": {
-      "REA-C-CURI-markdown:REA-C-BRG-markdown:0": "REA-claude:REA-C-BRG-markdown:0",
-      "REA-C-CURI-scroll:REA-C-BRG-scroll:0": "REA-claude:REA-C-BRG-scroll:0",
-      "REA-C-CURI-persist:REA-C-BRG-persist:0": "REA-claude:REA-C-BRG-persist:0",
-      "REA-C-CURI-optimistic:REA-C-BRG-optimistic:0": "REA-claude:REA-C-BRG-optimistic:0",
-      "REA-C-CURI-provisional:REA-C-BRG-provisional:0": "REA-claude:REA-C-BRG-provisional:0",
-      "REA-C-CURI-worker:REA-C-BRG-worker:0": "REA-claude:REA-C-BRG-worker:0",
-      "REA-C-CURI-latency:REA-C-BRG-latency:0": "REA-claude:REA-C-BRG-latency:0",
-      "REA-C-CURI-branches:REA-C-BRG-branches:0": "REA-claude:REA-C-BRG-branches:0",
-      "REA-C-CURI-network:REA-C-BRG-network:0": "REA-claude:REA-C-BRG-network:0",
-      "REA-C-CURI-voice:REA-C-BRG-voice:0": "REA-claude:REA-C-BRG-voice:0",
-      "REA-C-CURI-audio-clock:REA-C-BRG-audio-clock:0": "REA-claude:REA-C-BRG-audio-clock:0",
-      "REA-C-CURI-attachments:REA-C-BRG-attachments:0": "REA-claude:REA-C-BRG-attachments:0",
-      "REA-C-CURI-tool-consent:REA-C-BRG-tool-consent:0": "REA-claude:REA-C-BRG-tool-consent:0",
-      "REA-C-CURI-artifacts:REA-C-BRG-artifacts:0": "REA-claude:REA-C-BRG-artifacts:0",
-      "REA-C-CURI-account:REA-C-BRG-account:0": "REA-claude:REA-C-BRG-account:0",
-      "REA-C-CURI-billing:REA-C-BRG-billing:0": "REA-claude:REA-C-BRG-billing:0",
-      "set:conversation": "REA-claude-conversation",
+      "REA-C-CURI-markdown:REA-C-BRG-markdown:0": "REA-C-markdown",
+      "REA-C-CURI-scroll:REA-C-BRG-scroll:0": "REA-C-scroll",
+      "REA-C-CURI-persist:REA-C-BRG-persist:0": "REA-C-persist",
+      "REA-C-CURI-optimistic:REA-C-BRG-optimistic:0": "REA-C-optimistic",
+      "REA-C-CURI-provisional:REA-C-BRG-provisional:0": "REA-C-provisional",
+      "REA-C-CURI-worker:REA-C-BRG-worker:0": "REA-C-worker",
+      "REA-C-CURI-latency:REA-C-BRG-latency:0": "REA-C-latency",
+      "REA-C-CURI-branches:REA-C-BRG-branches:0": "REA-C-branches",
+      "REA-C-CURI-network:REA-C-BRG-network:0": "REA-C-network",
+      "REA-C-CURI-voice:REA-C-BRG-voice:0": "REA-C-voice",
+      "REA-C-CURI-audio-clock:REA-C-BRG-audio-clock:0": "REA-C-audio-clock",
+      "REA-C-CURI-attachments:REA-C-BRG-attachments:0": "REA-C-attachments",
+      "REA-C-CURI-tool-consent:REA-C-BRG-tool-consent:0": "REA-C-tool-consent",
+      "REA-C-CURI-artifacts:REA-C-BRG-artifacts:0": "REA-C-artifacts",
+      "REA-C-CURI-account:REA-C-BRG-account:0": "REA-C-account",
+      "REA-C-CURI-billing:REA-C-BRG-billing:0": "REA-C-billing",
+      "set:conversation": "REA-C-CURI-branches",
       "set:delivery": "REA-claude-delivery",
       "set:render": "REA-claude-render",
       "set:media": "REA-claude-media",
       "set:tools": "REA-claude-tools",
       "set:state": "REA-claude-state",
-      "set:identity": "REA-claude-identity",
-      "set:work": "REA-claude-work",
-      "set:economics": "REA-claude-economics"
+      "set:identity": "REA-C-CURI-account",
+      "set:work": "REA-C-CURI-latency",
+      "set:economics": "REA-C-CURI-billing",
+      "REA-claude:REA-C-BRG-markdown:0": "REA-C-markdown",
+      "REA-claude:REA-C-BRG-scroll:0": "REA-C-scroll",
+      "REA-claude:REA-C-BRG-persist:0": "REA-C-persist",
+      "REA-claude:REA-C-BRG-optimistic:0": "REA-C-optimistic",
+      "REA-claude:REA-C-BRG-provisional:0": "REA-C-provisional",
+      "REA-claude:REA-C-BRG-worker:0": "REA-C-worker",
+      "REA-claude:REA-C-BRG-latency:0": "REA-C-latency",
+      "REA-claude:REA-C-BRG-branches:0": "REA-C-branches",
+      "REA-claude:REA-C-BRG-network:0": "REA-C-network",
+      "REA-claude:REA-C-BRG-voice:0": "REA-C-voice",
+      "REA-claude:REA-C-BRG-audio-clock:0": "REA-C-audio-clock",
+      "REA-claude:REA-C-BRG-attachments:0": "REA-C-attachments",
+      "REA-claude:REA-C-BRG-tool-consent:0": "REA-C-tool-consent",
+      "REA-claude:REA-C-BRG-artifacts:0": "REA-C-artifacts",
+      "REA-claude:REA-C-BRG-account:0": "REA-C-account",
+      "REA-claude:REA-C-BRG-billing:0": "REA-C-billing",
+      "REA-claude-conversation": "REA-C-CURI-branches",
+      "REA-claude-identity": "REA-C-CURI-account",
+      "REA-claude-work": "REA-C-CURI-latency",
+      "REA-claude-economics": "REA-C-CURI-billing"
     }
   },
   "glossary_path": "glossary.json",
