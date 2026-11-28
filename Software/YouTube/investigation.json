@@ -7,7 +7,7 @@
       "id": "REA-youtube-delivery",
       "parent_id": "REA-youtube",
       "kind": "question",
-      "question": "How YouTube delivers video",
+      "question": "How can YouTube keep video playing when my network speed or browser capabilities change?",
       "why": "Adaptive delivery, response formats, decompression and media fetch recovery.",
       "entry": true,
       "context": "Adaptive delivery, response formats, decompression and media fetch recovery.",
@@ -34,33 +34,10 @@
       ]
     },
     {
-      "id": "REA-youtube-timeline",
-      "parent_id": "REA-youtube",
-      "kind": "question",
-      "question": "The video player's media timeline",
-      "why": "Container formats, segment timing, audio/video synchronization and discontinuities.",
-      "entry": true,
-      "context": "Container formats, segment timing, audio/video synchronization and discontinuities.",
-      "target_ids": [
-        "REA-Y-CURI-timeline",
-        "REA-Y-timeline"
-      ],
-      "term_ids": [
-        "rea-youtube-t-0014",
-        "rea-youtube-t-0015",
-        "rea-youtube-t-0016",
-        "rea-youtube-t-0017",
-        "rea-youtube-t-0018",
-        "rea-youtube-t-0019",
-        "rea-youtube-t-0020",
-        "rea-youtube-t-0021"
-      ]
-    },
-    {
       "id": "REA-youtube-architecture",
       "parent_id": "REA-youtube",
       "kind": "question",
-      "question": "YouTube's modular web client",
+      "question": "How can YouTube add or load player features without rebuilding the entire web client?",
       "why": "Dependency resolution, feature loading, framework lifecycle and resource scheduling.",
       "entry": true,
       "context": "Dependency resolution, feature loading, framework lifecycle and resource scheduling.",
@@ -98,53 +75,10 @@
       ]
     },
     {
-      "id": "REA-youtube-experience",
-      "parent_id": "REA-youtube",
-      "kind": "question",
-      "question": "The viewing experience beyond playback",
-      "why": "Captions, remote playback, offline viewing, miniplayer and interactive features.",
-      "entry": true,
-      "context": "Captions, remote playback, offline viewing, miniplayer and interactive features.",
-      "target_ids": [
-        "REA-Y-CURI-viewing",
-        "REA-Y-viewing"
-      ],
-      "term_ids": [
-        "rea-youtube-t-0044",
-        "rea-youtube-t-0045",
-        "rea-youtube-t-0046",
-        "rea-youtube-t-0047",
-        "rea-youtube-t-0048",
-        "rea-youtube-t-0049",
-        "rea-youtube-t-0050"
-      ]
-    },
-    {
-      "id": "REA-youtube-ads",
-      "parent_id": "REA-youtube",
-      "kind": "question",
-      "question": "Advertising as part of the playback timeline",
-      "why": "Cue positions, prefetching and the distinction between content and advertising state.",
-      "entry": true,
-      "context": "Cue positions, prefetching and the distinction between content and advertising state.",
-      "target_ids": [
-        "REA-Y-CURI-ads",
-        "REA-Y-ads"
-      ],
-      "term_ids": [
-        "rea-youtube-t-0051",
-        "rea-youtube-t-0052",
-        "rea-youtube-t-0053",
-        "rea-youtube-t-0054",
-        "rea-youtube-t-0055",
-        "rea-youtube-t-0056"
-      ]
-    },
-    {
       "id": "REA-youtube-integrity",
       "parent_id": "REA-youtube",
       "kind": "question",
-      "question": "Playback integrity and client attestation",
+      "question": "How does YouTube decide whether the data returned for a video is usable before it begins playback?",
       "why": "Validation, trust boundaries, bounded failures, browser compatibility and diagnostic observations.",
       "entry": true,
       "context": "Validation, trust boundaries, bounded failures, browser compatibility and diagnostic observations.",
@@ -185,50 +119,6 @@
         "rea-youtube-t-0080",
         "rea-youtube-t-0081",
         "rea-youtube-t-0082"
-      ]
-    },
-    {
-      "id": "REA-youtube-observability",
-      "parent_id": "REA-youtube",
-      "kind": "question",
-      "question": "Diagnosing failures at YouTube scale",
-      "why": "Classifying external exceptions, instrumentation and managing noisy signals.",
-      "entry": true,
-      "context": "Classifying external exceptions, instrumentation and managing noisy signals.",
-      "target_ids": [
-        "REA-Y-CURI-errors",
-        "REA-Y-errors"
-      ],
-      "term_ids": [
-        "rea-youtube-t-0083",
-        "rea-youtube-t-0084",
-        "rea-youtube-t-0085",
-        "rea-youtube-t-0086",
-        "rea-youtube-t-0087",
-        "rea-youtube-t-0088",
-        "rea-youtube-t-0089"
-      ]
-    },
-    {
-      "id": "REA-youtube-navigation",
-      "parent_id": "REA-youtube",
-      "kind": "question",
-      "question": "Server-driven navigation and recommendations",
-      "why": "Response shapes, commands and the distinction between received data and UI actions.",
-      "entry": true,
-      "context": "Response shapes, commands and the distinction between received data and UI actions.",
-      "target_ids": [
-        "REA-Y-CURI-commands",
-        "REA-Y-commands"
-      ],
-      "term_ids": [
-        "rea-youtube-t-0090",
-        "rea-youtube-t-0091",
-        "rea-youtube-t-0092",
-        "rea-youtube-t-0093",
-        "rea-youtube-t-0094",
-        "rea-youtube-t-0095",
-        "rea-youtube-t-0096"
       ]
     },
     {
@@ -301,7 +191,7 @@
     },
     {
       "id": "REA-Y-timeline",
-      "parent_id": "REA-youtube-timeline",
+      "parent_id": "REA-Y-CURI-timeline",
       "kind": "question",
       "question": "Segment timing and discontinuity reconciliation",
       "status": "source_inspected",
@@ -461,7 +351,7 @@
     },
     {
       "id": "REA-Y-viewing",
-      "parent_id": "REA-youtube-experience",
+      "parent_id": "REA-Y-CURI-viewing",
       "kind": "question",
       "question": "Independent viewing capabilities",
       "status": "pending_investigation",
@@ -485,7 +375,7 @@
     },
     {
       "id": "REA-Y-ads",
-      "parent_id": "REA-youtube-ads",
+      "parent_id": "REA-Y-CURI-ads",
       "kind": "question",
       "question": "Ad placement and prefetch",
       "status": "source_inspected",
@@ -717,7 +607,7 @@
     },
     {
       "id": "REA-Y-errors",
-      "parent_id": "REA-youtube-observability",
+      "parent_id": "REA-Y-CURI-errors",
       "kind": "question",
       "question": "Exception attribution and weighted sampling",
       "status": "source_inspected",
@@ -756,7 +646,7 @@
     },
     {
       "id": "REA-Y-commands",
-      "parent_id": "REA-youtube-navigation",
+      "parent_id": "REA-Y-CURI-commands",
       "kind": "question",
       "question": "Response renderers and command dispatch",
       "status": "pending_investigation",
@@ -792,7 +682,7 @@
       "question_type": "explanation",
       "task_scope": "conceptual",
       "target_ids": [
-        "REA-youtube:REA-Y-BRG-gzip:0"
+        "REA-Y-gzip"
       ],
       "term_ids": [
         "rea-youtube-t-0001",
@@ -819,7 +709,7 @@
       "question_type": "explanation",
       "task_scope": "conceptual",
       "target_ids": [
-        "REA-youtube:REA-Y-BRG-sabr:0"
+        "REA-Y-sabr"
       ],
       "term_ids": [
         "rea-youtube-t-0008",
@@ -839,13 +729,14 @@
         "audio out of sync",
         "video jumps after a segment",
         "drift over playback",
-        "different clip timestamps"
+        "different clip timestamps",
+        "The video player's media timeline"
       ],
       "context": "The player parses and conditionally rewrites media-container metadata, compares expected and actual segment timing, reports drift and can reset after repeated rewrites. It includes separate paths for WebM and MP4-family data.",
       "question_type": "explanation",
       "task_scope": "conceptual",
       "target_ids": [
-        "REA-youtube:REA-Y-BRG-timeline:0"
+        "REA-Y-timeline"
       ],
       "term_ids": [
         "rea-youtube-t-0014",
@@ -857,7 +748,8 @@
         "rea-youtube-t-0020",
         "rea-youtube-t-0021"
       ],
-      "entry": true
+      "entry": true,
+      "parent_id": "REA-youtube"
     },
     {
       "id": "REA-Y-CURI-modules",
@@ -873,7 +765,7 @@
       "question_type": "explanation",
       "task_scope": "conceptual",
       "target_ids": [
-        "REA-youtube:REA-Y-BRG-modules:0"
+        "REA-Y-modules"
       ],
       "term_ids": [
         "rea-youtube-t-0022",
@@ -902,7 +794,7 @@
       "question_type": "explanation",
       "task_scope": "conceptual",
       "target_ids": [
-        "REA-youtube:REA-Y-BRG-features:0"
+        "REA-Y-features"
       ],
       "term_ids": [
         "rea-youtube-t-0031",
@@ -927,7 +819,7 @@
       "question_type": "explanation",
       "task_scope": "conceptual",
       "target_ids": [
-        "REA-youtube:REA-Y-BRG-lifecycle:0"
+        "REA-Y-lifecycle"
       ],
       "term_ids": [
         "rea-youtube-t-0037",
@@ -948,13 +840,14 @@
         "captions timing",
         "watch offline",
         "control TV",
-        "small floating player"
+        "small floating player",
+        "The viewing experience beyond playback"
       ],
       "context": "The captured asset inventory and player module map expose separate captions, offline, remote and miniplayer resources. These are starting points for independent investigations of rendering, local media persistence and playback control.",
       "question_type": "explanation",
       "task_scope": "conceptual",
       "target_ids": [
-        "REA-youtube:REA-Y-BRG-viewing:0"
+        "REA-Y-viewing"
       ],
       "term_ids": [
         "rea-youtube-t-0044",
@@ -965,7 +858,8 @@
         "rea-youtube-t-0049",
         "rea-youtube-t-0050"
       ],
-      "entry": true
+      "entry": true,
+      "parent_id": "REA-youtube"
     },
     {
       "id": "REA-Y-CURI-ads",
@@ -974,13 +868,14 @@
       "aliases": [
         "where breaks appear",
         "prepare a break ahead of time",
-        "advertising timeline"
+        "advertising timeline",
+        "Advertising as part of the playback timeline"
       ],
       "context": "Observed response construction contains millisecond placement offsets, cue-range visibility and advance-fetch configuration, together with serialized placement/logging metadata.",
       "question_type": "explanation",
       "task_scope": "conceptual",
       "target_ids": [
-        "REA-youtube:REA-Y-BRG-ads:0"
+        "REA-Y-ads"
       ],
       "term_ids": [
         "rea-youtube-t-0051",
@@ -990,7 +885,8 @@
         "rea-youtube-t-0055",
         "rea-youtube-t-0056"
       ],
-      "entry": true
+      "entry": true,
+      "parent_id": "REA-youtube"
     },
     {
       "id": "REA-Y-CURI-response",
@@ -1006,7 +902,7 @@
       "question_type": "explanation",
       "task_scope": "conceptual",
       "target_ids": [
-        "REA-youtube:REA-Y-BRG-response:0"
+        "REA-Y-response"
       ],
       "term_ids": [
         "rea-youtube-t-0057",
@@ -1031,7 +927,7 @@
       "question_type": "explanation",
       "task_scope": "conceptual",
       "target_ids": [
-        "REA-youtube:REA-Y-BRG-integrity:0"
+        "REA-Y-integrity"
       ],
       "term_ids": [
         "rea-youtube-t-0063",
@@ -1057,7 +953,7 @@
       "question_type": "explanation",
       "task_scope": "conceptual",
       "target_ids": [
-        "REA-youtube:REA-Y-BRG-attestation:0"
+        "REA-Y-attestation"
       ],
       "term_ids": [
         "rea-youtube-t-0069",
@@ -1084,7 +980,7 @@
       "question_type": "explanation",
       "task_scope": "conceptual",
       "target_ids": [
-        "REA-youtube:REA-Y-BRG-probes:0"
+        "REA-Y-probes"
       ],
       "term_ids": [
         "rea-youtube-t-0076",
@@ -1105,297 +1001,12 @@
         "extension caused error",
         "browser plugin exception",
         "too many error reports",
-        "classify stack origin"
+        "classify stack origin",
+        "Diagnosing failures at YouTube scale"
       ],
       "context": "Observed error classifiers use stack origins, message patterns, browser-specific conditions and configurable weights. Some outside-script patterns are recognized, but the code is not proof of active extension enumeration.",
       "question_type": "explanation",
       "task_scope": "conceptual",
-      "target_ids": [
-        "REA-youtube:REA-Y-BRG-errors:0"
-      ],
-      "term_ids": [
-        "rea-youtube-t-0083",
-        "rea-youtube-t-0084",
-        "rea-youtube-t-0085",
-        "rea-youtube-t-0086",
-        "rea-youtube-t-0087",
-        "rea-youtube-t-0088",
-        "rea-youtube-t-0089"
-      ],
-      "entry": true
-    },
-    {
-      "id": "REA-Y-CURI-commands",
-      "family_id": "navigation",
-      "question": "How does YouTube connect server-provided response data to interface actions?",
-      "aliases": [
-        "click server supplied button",
-        "next video renderer",
-        "navigation commands",
-        "recommendations display"
-      ],
-      "context": "Search located 54 lexical occurrences of innertubeCommand and nearby names for navigation, logging and optimistic updates. A separate inspected excerpt extracts playlist/autoplay and related-video renderer data from a response.",
-      "question_type": "explanation",
-      "task_scope": "conceptual",
-      "target_ids": [
-        "REA-youtube:REA-Y-BRG-commands:0"
-      ],
-      "term_ids": [
-        "rea-youtube-t-0090",
-        "rea-youtube-t-0091",
-        "rea-youtube-t-0092",
-        "rea-youtube-t-0093",
-        "rea-youtube-t-0094",
-        "rea-youtube-t-0095",
-        "rea-youtube-t-0096"
-      ],
-      "entry": true
-    },
-    {
-      "id": "REA-youtube:REA-Y-BRG-gzip:0",
-      "question": "The implementation of the accelerated module is not included; no throughput comparison or live fallback test.",
-      "context": "Native, Wasm and JavaScript decompression · How does YouTube decompress streamed player responses across browsers?",
-      "answer": [
-        "Choose a capability ladder whose tiers share one functional contract; measure actual fallback rates and distinguish unsupported APIs from failure at runtime."
-      ],
-      "target_ids": [
-        "REA-Y-gzip"
-      ],
-      "term_ids": [
-        "rea-youtube-t-0001",
-        "rea-youtube-t-0002",
-        "rea-youtube-t-0003",
-        "rea-youtube-t-0004",
-        "rea-youtube-t-0005",
-        "rea-youtube-t-0006",
-        "rea-youtube-t-0007"
-      ]
-    },
-    {
-      "id": "REA-youtube:REA-Y-BRG-sabr:0",
-      "question": "Lexical lead only; no actual adaptation policy or network trace has been inspected.",
-      "context": "Adaptive streaming and host recovery · How does YouTube adapt video delivery to changing network conditions?",
-      "answer": [
-        "Separate bitrate choice, request scheduling, server-directed host changes and the media timeline."
-      ],
-      "target_ids": [
-        "REA-Y-sabr"
-      ],
-      "term_ids": [
-        "rea-youtube-t-0008",
-        "rea-youtube-t-0009",
-        "rea-youtube-t-0010",
-        "rea-youtube-t-0011",
-        "rea-youtube-t-0012",
-        "rea-youtube-t-0013"
-      ]
-    },
-    {
-      "id": "REA-youtube:REA-Y-BRG-timeline:0",
-      "question": "No complete container specification, runtime A/V drift measurement or DRM implementation established. The original run description calling this a Wasm bridge is inaccurate.",
-      "context": "Segment timing and discontinuity reconciliation · How does YouTube keep audio and video synchronized across media segments?",
-      "answer": [
-        "A media timeline is not just wall-clock time: keep source segment timing, accumulated duration and effective playback position distinct; treat corrections as guarded operations."
-      ],
-      "target_ids": [
-        "REA-Y-timeline"
-      ],
-      "term_ids": [
-        "rea-youtube-t-0014",
-        "rea-youtube-t-0015",
-        "rea-youtube-t-0016",
-        "rea-youtube-t-0017",
-        "rea-youtube-t-0018",
-        "rea-youtube-t-0019",
-        "rea-youtube-t-0020",
-        "rea-youtube-t-0021"
-      ]
-    },
-    {
-      "id": "REA-youtube:REA-Y-BRG-modules:0",
-      "question": "The full loader and server protocol are outside the excerpt; no actual module reload experiment.",
-      "context": "Module dependency closure and graph refresh · How does YouTube load a changing graph of client modules?",
-      "answer": [
-        "Distinguish network success from semantic readiness; maintain requested, in-flight and loaded sets independently and account for graph revisions."
-      ],
-      "target_ids": [
-        "REA-Y-modules"
-      ],
-      "term_ids": [
-        "rea-youtube-t-0022",
-        "rea-youtube-t-0023",
-        "rea-youtube-t-0024",
-        "rea-youtube-t-0025",
-        "rea-youtube-t-0026",
-        "rea-youtube-t-0027",
-        "rea-youtube-t-0028",
-        "rea-youtube-t-0029",
-        "rea-youtube-t-0030"
-      ]
-    },
-    {
-      "id": "REA-youtube:REA-Y-BRG-features:0",
-      "question": "The successful dependency collection establishes asset existence, not runtime import or execution. No annotation implementation inspected.",
-      "context": "Player feature module boundaries · How does YouTube divide the player into independently loaded features?",
-      "answer": [
-        "Module naming is useful for economical code navigation; verify fetch, registration and use separately rather than treating a bundle name as a feature implementation."
-      ],
-      "target_ids": [
-        "REA-Y-features"
-      ],
-      "term_ids": [
-        "rea-youtube-t-0031",
-        "rea-youtube-t-0032",
-        "rea-youtube-t-0033",
-        "rea-youtube-t-0034",
-        "rea-youtube-t-0035",
-        "rea-youtube-t-0036"
-      ]
-    },
-    {
-      "id": "REA-youtube:REA-Y-BRG-lifecycle:0",
-      "question": "Scope and installation conditions only partially visible; not evidence of a React error boundary or full framework behavior.",
-      "context": "Framework lifecycle exception boundaries · How does YouTube contain failures in UI component lifecycle callbacks?",
-      "answer": [
-        "When wrapping a callback, preserve identity-dependent cleanup and the original call context; exception containment must not make listeners impossible to remove."
-      ],
-      "target_ids": [
-        "REA-Y-lifecycle"
-      ],
-      "term_ids": [
-        "rea-youtube-t-0037",
-        "rea-youtube-t-0038",
-        "rea-youtube-t-0039",
-        "rea-youtube-t-0040",
-        "rea-youtube-t-0041",
-        "rea-youtube-t-0042",
-        "rea-youtube-t-0043"
-      ]
-    },
-    {
-      "id": "REA-youtube:REA-Y-BRG-viewing:0",
-      "question": "Asset names are evidence of collected code, not detailed functionality. No feature internals inspected.",
-      "context": "Independent viewing capabilities · How does YouTube extend playback into captions, offline viewing and other viewing modes?",
-      "answer": [
-        "A feature landscape should distinguish UI, data persistence and device control rather than treat all as playback variants."
-      ],
-      "target_ids": [
-        "REA-Y-viewing"
-      ],
-      "term_ids": [
-        "rea-youtube-t-0044",
-        "rea-youtube-t-0045",
-        "rea-youtube-t-0046",
-        "rea-youtube-t-0047",
-        "rea-youtube-t-0048",
-        "rea-youtube-t-0049",
-        "rea-youtube-t-0050"
-      ]
-    },
-    {
-      "id": "REA-youtube:REA-Y-BRG-ads:0",
-      "question": "This does not establish ad-selection policy, real-time scheduling behavior, revenue or user-specific decisions.",
-      "context": "Ad placement and prefetch · How does YouTube represent advertising breaks within a video timeline?",
-      "answer": [
-        "Model scheduled interruptions as timeline data with explicit boundaries and preparation windows; separate schedule, fetch and rendered state."
-      ],
-      "target_ids": [
-        "REA-Y-ads"
-      ],
-      "term_ids": [
-        "rea-youtube-t-0051",
-        "rea-youtube-t-0052",
-        "rea-youtube-t-0053",
-        "rea-youtube-t-0054",
-        "rea-youtube-t-0055",
-        "rea-youtube-t-0056"
-      ]
-    },
-    {
-      "id": "REA-youtube:REA-Y-BRG-response:0",
-      "question": "Only client-side branches observed, not complete protocol or server enforcement. No response modification experiment.",
-      "context": "Response envelopes and validation · How does YouTube handle different player response formats and failure states?",
-      "answer": [
-        "Transport, structural decoding, domain validation and user-visible failure are separate layers; keep their outcomes legible."
-      ],
-      "target_ids": [
-        "REA-Y-response"
-      ],
-      "term_ids": [
-        "rea-youtube-t-0057",
-        "rea-youtube-t-0058",
-        "rea-youtube-t-0059",
-        "rea-youtube-t-0060",
-        "rea-youtube-t-0061",
-        "rea-youtube-t-0062"
-      ]
-    },
-    {
-      "id": "REA-youtube:REA-Y-BRG-integrity:0",
-      "question": "No cryptographic verification guarantee, key management, server decision or bypass demonstrated.",
-      "context": "Response consistency and failure classification · How does YouTube distinguish a malformed or inconsistent playback response?",
-      "answer": [
-        "Separate the ability to parse a response from its consistency with reference data. Preserve uncertainty and classify failure rather than collapsing every case into a boolean."
-      ],
-      "target_ids": [
-        "REA-Y-integrity"
-      ],
-      "term_ids": [
-        "rea-youtube-t-0063",
-        "rea-youtube-t-0064",
-        "rea-youtube-t-0065",
-        "rea-youtube-t-0066",
-        "rea-youtube-t-0067",
-        "rea-youtube-t-0068"
-      ]
-    },
-    {
-      "id": "REA-youtube:REA-Y-BRG-attestation:0",
-      "question": "No proof of the underlying VM algorithm, token generation, secret material, server checks or security efficacy.",
-      "context": "Client attestation and bounded asynchronous work · How does YouTube integrate client attestation into playback requests?",
-      "answer": [
-        "Treat trust-producing work as a bounded service with explicit unavailable and timeout states rather than assuming that a response is always obtainable."
-      ],
-      "target_ids": [
-        "REA-Y-attestation"
-      ],
-      "term_ids": [
-        "rea-youtube-t-0069",
-        "rea-youtube-t-0070",
-        "rea-youtube-t-0071",
-        "rea-youtube-t-0072",
-        "rea-youtube-t-0073",
-        "rea-youtube-t-0074",
-        "rea-youtube-t-0075"
-      ]
-    },
-    {
-      "id": "REA-youtube:REA-Y-BRG-probes:0",
-      "question": "No live trials, population statistics or actual extension identification established. This study describes methodology, not evasion or modification of the service.",
-      "context": "Differential observations and diagnostic confidence · How does YouTube reason about uncertain browser-side observations?",
-      "answer": [
-        "Use matched controls, repeated trials and an explicit inconclusive state. A heuristic observation is not a proof of causation or a guarantee of a detector's accuracy."
-      ],
-      "target_ids": [
-        "REA-Y-probes"
-      ],
-      "term_ids": [
-        "rea-youtube-t-0076",
-        "rea-youtube-t-0077",
-        "rea-youtube-t-0078",
-        "rea-youtube-t-0079",
-        "rea-youtube-t-0080",
-        "rea-youtube-t-0081",
-        "rea-youtube-t-0082"
-      ]
-    },
-    {
-      "id": "REA-youtube:REA-Y-BRG-errors:0",
-      "question": "No server sampling rate, complete classifier or runtime effectiveness verified. Pattern recognition is not extension detection.",
-      "context": "Exception attribution and weighted sampling · How does YouTube distinguish its own client failures from external script noise?",
-      "answer": [
-        "At large scale, classify and sample diagnostics before drawing conclusions from error volume. Retain uncertainty: suppression can hide actionable errors."
-      ],
       "target_ids": [
         "REA-Y-errors"
       ],
@@ -1407,15 +1018,24 @@
         "rea-youtube-t-0087",
         "rea-youtube-t-0088",
         "rea-youtube-t-0089"
-      ]
+      ],
+      "entry": true,
+      "parent_id": "REA-youtube"
     },
     {
-      "id": "REA-youtube:REA-Y-BRG-commands:0",
-      "question": "The command execution mechanism and recommendation algorithm remain uninspected.",
-      "context": "Response renderers and command dispatch · How does YouTube connect server-provided response data to interface actions?",
-      "answer": [
-        "Separate declarative response data, command execution, navigation and local optimistic state; investigate the boundaries rather than inferring dispatch from a field name."
+      "id": "REA-Y-CURI-commands",
+      "family_id": "navigation",
+      "question": "How does YouTube connect server-provided response data to interface actions?",
+      "aliases": [
+        "click server supplied button",
+        "next video renderer",
+        "navigation commands",
+        "recommendations display",
+        "Server-driven navigation and recommendations"
       ],
+      "context": "Search located 54 lexical occurrences of innertubeCommand and nearby names for navigation, logging and optimistic updates. A separate inspected excerpt extracts playlist/autoplay and related-video renderer data from a response.",
+      "question_type": "explanation",
+      "task_scope": "conceptual",
       "target_ids": [
         "REA-Y-commands"
       ],
@@ -1427,7 +1047,9 @@
         "rea-youtube-t-0094",
         "rea-youtube-t-0095",
         "rea-youtube-t-0096"
-      ]
+      ],
+      "entry": true,
+      "parent_id": "REA-youtube"
     }
   ],
   "sources": [
@@ -1500,28 +1122,47 @@
       }
     ],
     "redirects": {
-      "REA-Y-CURI-gzip:REA-Y-BRG-gzip:0": "REA-youtube:REA-Y-BRG-gzip:0",
-      "REA-Y-CURI-sabr:REA-Y-BRG-sabr:0": "REA-youtube:REA-Y-BRG-sabr:0",
-      "REA-Y-CURI-timeline:REA-Y-BRG-timeline:0": "REA-youtube:REA-Y-BRG-timeline:0",
-      "REA-Y-CURI-modules:REA-Y-BRG-modules:0": "REA-youtube:REA-Y-BRG-modules:0",
-      "REA-Y-CURI-features:REA-Y-BRG-features:0": "REA-youtube:REA-Y-BRG-features:0",
-      "REA-Y-CURI-lifecycle:REA-Y-BRG-lifecycle:0": "REA-youtube:REA-Y-BRG-lifecycle:0",
-      "REA-Y-CURI-viewing:REA-Y-BRG-viewing:0": "REA-youtube:REA-Y-BRG-viewing:0",
-      "REA-Y-CURI-ads:REA-Y-BRG-ads:0": "REA-youtube:REA-Y-BRG-ads:0",
-      "REA-Y-CURI-response:REA-Y-BRG-response:0": "REA-youtube:REA-Y-BRG-response:0",
-      "REA-Y-CURI-integrity:REA-Y-BRG-integrity:0": "REA-youtube:REA-Y-BRG-integrity:0",
-      "REA-Y-CURI-attestation:REA-Y-BRG-attestation:0": "REA-youtube:REA-Y-BRG-attestation:0",
-      "REA-Y-CURI-probes:REA-Y-BRG-probes:0": "REA-youtube:REA-Y-BRG-probes:0",
-      "REA-Y-CURI-errors:REA-Y-BRG-errors:0": "REA-youtube:REA-Y-BRG-errors:0",
-      "REA-Y-CURI-commands:REA-Y-BRG-commands:0": "REA-youtube:REA-Y-BRG-commands:0",
+      "REA-Y-CURI-gzip:REA-Y-BRG-gzip:0": "REA-Y-gzip",
+      "REA-Y-CURI-sabr:REA-Y-BRG-sabr:0": "REA-Y-sabr",
+      "REA-Y-CURI-timeline:REA-Y-BRG-timeline:0": "REA-Y-timeline",
+      "REA-Y-CURI-modules:REA-Y-BRG-modules:0": "REA-Y-modules",
+      "REA-Y-CURI-features:REA-Y-BRG-features:0": "REA-Y-features",
+      "REA-Y-CURI-lifecycle:REA-Y-BRG-lifecycle:0": "REA-Y-lifecycle",
+      "REA-Y-CURI-viewing:REA-Y-BRG-viewing:0": "REA-Y-viewing",
+      "REA-Y-CURI-ads:REA-Y-BRG-ads:0": "REA-Y-ads",
+      "REA-Y-CURI-response:REA-Y-BRG-response:0": "REA-Y-response",
+      "REA-Y-CURI-integrity:REA-Y-BRG-integrity:0": "REA-Y-integrity",
+      "REA-Y-CURI-attestation:REA-Y-BRG-attestation:0": "REA-Y-attestation",
+      "REA-Y-CURI-probes:REA-Y-BRG-probes:0": "REA-Y-probes",
+      "REA-Y-CURI-errors:REA-Y-BRG-errors:0": "REA-Y-errors",
+      "REA-Y-CURI-commands:REA-Y-BRG-commands:0": "REA-Y-commands",
       "set:delivery": "REA-youtube-delivery",
-      "set:timeline": "REA-youtube-timeline",
+      "set:timeline": "REA-Y-CURI-timeline",
       "set:architecture": "REA-youtube-architecture",
-      "set:experience": "REA-youtube-experience",
-      "set:ads": "REA-youtube-ads",
+      "set:experience": "REA-Y-CURI-viewing",
+      "set:ads": "REA-Y-CURI-ads",
       "set:integrity": "REA-youtube-integrity",
-      "set:observability": "REA-youtube-observability",
-      "set:navigation": "REA-youtube-navigation"
+      "set:observability": "REA-Y-CURI-errors",
+      "set:navigation": "REA-Y-CURI-commands",
+      "REA-youtube:REA-Y-BRG-gzip:0": "REA-Y-gzip",
+      "REA-youtube:REA-Y-BRG-sabr:0": "REA-Y-sabr",
+      "REA-youtube:REA-Y-BRG-timeline:0": "REA-Y-timeline",
+      "REA-youtube:REA-Y-BRG-modules:0": "REA-Y-modules",
+      "REA-youtube:REA-Y-BRG-features:0": "REA-Y-features",
+      "REA-youtube:REA-Y-BRG-lifecycle:0": "REA-Y-lifecycle",
+      "REA-youtube:REA-Y-BRG-viewing:0": "REA-Y-viewing",
+      "REA-youtube:REA-Y-BRG-ads:0": "REA-Y-ads",
+      "REA-youtube:REA-Y-BRG-response:0": "REA-Y-response",
+      "REA-youtube:REA-Y-BRG-integrity:0": "REA-Y-integrity",
+      "REA-youtube:REA-Y-BRG-attestation:0": "REA-Y-attestation",
+      "REA-youtube:REA-Y-BRG-probes:0": "REA-Y-probes",
+      "REA-youtube:REA-Y-BRG-errors:0": "REA-Y-errors",
+      "REA-youtube:REA-Y-BRG-commands:0": "REA-Y-commands",
+      "REA-youtube-timeline": "REA-Y-CURI-timeline",
+      "REA-youtube-experience": "REA-Y-CURI-viewing",
+      "REA-youtube-ads": "REA-Y-CURI-ads",
+      "REA-youtube-observability": "REA-Y-CURI-errors",
+      "REA-youtube-navigation": "REA-Y-CURI-commands"
     }
   },
   "glossary_path": "glossary.json",
