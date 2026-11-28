@@ -4,74 +4,239 @@
   "root": "REA-chatgpt",
   "nodes": [
     {
-      "id": "REA-chatgpt",
-      "parent_id": null,
-      "kind": "question",
-      "question": "ChatGPT — Anatomy of an AI conversation client",
-      "why": "A prospective book of client-side engineering, with observed mechanisms and explicitly open directions."
-    },
-    {
       "id": "REA-chatgpt-compose",
       "parent_id": "REA-chatgpt",
       "kind": "question",
       "question": "The conversation composer",
-      "why": "How a message becomes a valid, current submission rather than an arbitrary text string."
+      "why": "How a message becomes a valid, current submission rather than an arbitrary text string.",
+      "entry": true,
+      "context": "How a message becomes a valid, current submission rather than an arbitrary text string.",
+      "target_ids": [
+        "REA-G-CURI-intent",
+        "REA-G-CURI-submission",
+        "REA-G-intent",
+        "REA-G-submission"
+      ],
+      "term_ids": [
+        "rea-chatgpt-t-0001",
+        "rea-chatgpt-t-0002",
+        "rea-chatgpt-t-0003",
+        "rea-chatgpt-t-0004",
+        "rea-chatgpt-t-0005",
+        "rea-chatgpt-t-0006",
+        "rea-chatgpt-t-0007",
+        "rea-chatgpt-t-0008",
+        "rea-chatgpt-t-0009",
+        "rea-chatgpt-t-0010",
+        "rea-chatgpt-t-0011",
+        "rea-chatgpt-t-0012",
+        "rea-chatgpt-t-0013"
+      ]
     },
     {
       "id": "REA-chatgpt-delivery",
       "parent_id": "REA-chatgpt",
       "kind": "question",
       "question": "Conversation delivery and continuity",
-      "why": "Maintaining the conversation through stream interruptions, background recovery and changing client identities."
+      "why": "Maintaining the conversation through stream interruptions, background recovery and changing client identities.",
+      "entry": true,
+      "context": "Maintaining the conversation through stream interruptions, background recovery and changing client identities.",
+      "target_ids": [
+        "REA-G-CURI-polling",
+        "REA-G-CURI-events",
+        "REA-G-polling",
+        "REA-G-events"
+      ],
+      "term_ids": [
+        "rea-chatgpt-t-0014",
+        "rea-chatgpt-t-0015",
+        "rea-chatgpt-t-0016",
+        "rea-chatgpt-t-0017",
+        "rea-chatgpt-t-0018",
+        "rea-chatgpt-t-0019",
+        "rea-chatgpt-t-0020",
+        "rea-chatgpt-t-0021",
+        "rea-chatgpt-t-0022",
+        "rea-chatgpt-t-0023",
+        "rea-chatgpt-t-0024",
+        "rea-chatgpt-t-0025",
+        "rea-chatgpt-t-0026"
+      ]
     },
     {
       "id": "REA-chatgpt-representation",
       "parent_id": "REA-chatgpt",
       "kind": "question",
       "question": "From conversation data to readable messages",
-      "why": "Message ancestry, visible turns, structured data and efficient view construction."
+      "why": "Message ancestry, visible turns, structured data and efficient view construction.",
+      "entry": true,
+      "context": "Message ancestry, visible turns, structured data and efficient view construction.",
+      "target_ids": [
+        "REA-G-CURI-projection",
+        "REA-G-projection"
+      ],
+      "term_ids": [
+        "rea-chatgpt-t-0027",
+        "rea-chatgpt-t-0028",
+        "rea-chatgpt-t-0029",
+        "rea-chatgpt-t-0030",
+        "rea-chatgpt-t-0031",
+        "rea-chatgpt-t-0032",
+        "rea-chatgpt-t-0033",
+        "rea-chatgpt-t-0034"
+      ]
     },
     {
       "id": "REA-chatgpt-drafts",
       "parent_id": "REA-chatgpt",
       "kind": "question",
       "question": "Drafts, prediction and local persistence",
-      "why": "Managing user-owned text across navigation, suggestions and asynchronous restoration."
+      "why": "Managing user-owned text across navigation, suggestions and asynchronous restoration.",
+      "entry": true,
+      "context": "Managing user-owned text across navigation, suggestions and asynchronous restoration.",
+      "target_ids": [
+        "REA-G-CURI-prefill",
+        "REA-G-CURI-storage",
+        "REA-G-prefill",
+        "REA-G-storage"
+      ],
+      "term_ids": [
+        "rea-chatgpt-t-0035",
+        "rea-chatgpt-t-0036",
+        "rea-chatgpt-t-0037",
+        "rea-chatgpt-t-0038",
+        "rea-chatgpt-t-0039",
+        "rea-chatgpt-t-0040",
+        "rea-chatgpt-t-0041",
+        "rea-chatgpt-t-0042",
+        "rea-chatgpt-t-0043",
+        "rea-chatgpt-t-0044",
+        "rea-chatgpt-t-0045",
+        "rea-chatgpt-t-0046",
+        "rea-chatgpt-t-0047"
+      ]
     },
     {
       "id": "REA-chatgpt-files",
       "parent_id": "REA-chatgpt",
       "kind": "question",
       "question": "Files, attachments and external resources",
-      "why": "Admission, upload readiness, ownership and failure handling."
+      "why": "Admission, upload readiness, ownership and failure handling.",
+      "entry": true,
+      "context": "Admission, upload readiness, ownership and failure handling.",
+      "target_ids": [
+        "REA-G-CURI-uploads",
+        "REA-G-uploads"
+      ],
+      "term_ids": [
+        "rea-chatgpt-t-0048",
+        "rea-chatgpt-t-0049",
+        "rea-chatgpt-t-0050",
+        "rea-chatgpt-t-0051",
+        "rea-chatgpt-t-0052",
+        "rea-chatgpt-t-0053",
+        "rea-chatgpt-t-0054"
+      ]
     },
     {
       "id": "REA-chatgpt-interaction",
       "parent_id": "REA-chatgpt",
       "kind": "question",
       "question": "Copying, sharing and interacting with responses",
-      "why": "Clipboard formats, selection, export and user-visible action boundaries."
+      "why": "Clipboard formats, selection, export and user-visible action boundaries.",
+      "entry": true,
+      "context": "Clipboard formats, selection, export and user-visible action boundaries.",
+      "target_ids": [
+        "REA-G-CURI-copy",
+        "REA-G-CURI-formats",
+        "REA-G-copy",
+        "REA-G-formats"
+      ],
+      "term_ids": [
+        "rea-chatgpt-t-0055",
+        "rea-chatgpt-t-0056",
+        "rea-chatgpt-t-0057",
+        "rea-chatgpt-t-0058",
+        "rea-chatgpt-t-0059",
+        "rea-chatgpt-t-0060",
+        "rea-chatgpt-t-0061",
+        "rea-chatgpt-t-0062",
+        "rea-chatgpt-t-0063",
+        "rea-chatgpt-t-0064",
+        "rea-chatgpt-t-0065",
+        "rea-chatgpt-t-0066"
+      ]
     },
     {
       "id": "REA-chatgpt-voice",
       "parent_id": "REA-chatgpt",
       "kind": "question",
       "question": "Voice and audio processing",
-      "why": "Media capture, audio processing, playback and transport lifecycle."
+      "why": "Media capture, audio processing, playback and transport lifecycle.",
+      "entry": true,
+      "context": "Media capture, audio processing, playback and transport lifecycle.",
+      "target_ids": [
+        "REA-G-CURI-audio",
+        "REA-G-audio"
+      ],
+      "term_ids": [
+        "rea-chatgpt-t-0067",
+        "rea-chatgpt-t-0068",
+        "rea-chatgpt-t-0069",
+        "rea-chatgpt-t-0070",
+        "rea-chatgpt-t-0071",
+        "rea-chatgpt-t-0072",
+        "rea-chatgpt-t-0073"
+      ]
     },
     {
       "id": "REA-chatgpt-work",
       "parent_id": "REA-chatgpt",
       "kind": "question",
       "question": "Connected tools and longer-running work",
-      "why": "Independent directions for external resources and asynchronous tasks."
+      "why": "Independent directions for external resources and asynchronous tasks.",
+      "entry": true,
+      "context": "Independent directions for external resources and asynchronous tasks.",
+      "target_ids": [
+        "REA-G-CURI-resources",
+        "REA-G-resources"
+      ],
+      "term_ids": [
+        "rea-chatgpt-t-0074",
+        "rea-chatgpt-t-0050",
+        "rea-chatgpt-t-0075",
+        "rea-chatgpt-t-0076",
+        "rea-chatgpt-t-0077",
+        "rea-chatgpt-t-0078"
+      ]
     },
     {
       "id": "REA-chatgpt-diagnostics",
       "parent_id": "REA-chatgpt",
       "kind": "question",
       "question": "Reliability and operational evidence",
-      "why": "Network transitions, client failures and meaningful instrumentation."
+      "why": "Network transitions, client failures and meaningful instrumentation.",
+      "entry": true,
+      "context": "Network transitions, client failures and meaningful instrumentation.",
+      "target_ids": [
+        "REA-G-CURI-network",
+        "REA-G-network"
+      ],
+      "term_ids": [
+        "rea-chatgpt-t-0079",
+        "rea-chatgpt-t-0080",
+        "rea-chatgpt-t-0081",
+        "rea-chatgpt-t-0082",
+        "rea-chatgpt-t-0083",
+        "rea-chatgpt-t-0084"
+      ]
+    },
+    {
+      "id": "REA-chatgpt",
+      "parent_id": null,
+      "kind": "question",
+      "question": "ChatGPT — Anatomy of an AI conversation client",
+      "why": "A prospective book of client-side engineering, with observed mechanisms and explicitly open directions."
     },
     {
       "id": "REA-G-intent",
@@ -537,11 +702,8 @@
       "context": "A deferred send carries a currentness predicate. Callers retain editor document identity and relevant account/navigation state; when readiness changes, the pending action is accepted only if those captured conditions remain true. The guarded send path combines multiple currentness checks rather than treating readiness as blanket permission.",
       "question_type": "explanation",
       "task_scope": "conceptual",
-      "bridge_ids": [
-        "REA-G-BRG-intent"
-      ],
       "target_ids": [
-        "REA-G-intent"
+        "REA-chatgpt:REA-G-BRG-intent:0"
       ],
       "term_ids": [
         "rea-chatgpt-t-0001",
@@ -566,11 +728,8 @@
       "context": "The submit path distinguishes original editor content, text to be restored, submitted editor document, selected uploads and whether to preserve the draft. It assembles the intended prompt and attachment state separately from transient interface state.",
       "question_type": "explanation",
       "task_scope": "conceptual",
-      "bridge_ids": [
-        "REA-G-BRG-submission"
-      ],
       "target_ids": [
-        "REA-G-submission"
+        "REA-chatgpt:REA-G-BRG-submission:0"
       ],
       "term_ids": [
         "rea-chatgpt-t-0008",
@@ -595,11 +754,8 @@
       "context": "A recovery loop is bound to the account, conversation and active message/request identity. It monitors inactivity and pauses, uses bounded requests and a deadline, limits repeated unsuccessful attempts, and reconciles a refreshed conversation snapshot. A state change can cancel obsolete requests or reset recovery timing.",
       "question_type": "explanation",
       "task_scope": "conceptual",
-      "bridge_ids": [
-        "REA-G-BRG-polling"
-      ],
       "target_ids": [
-        "REA-G-polling"
+        "REA-chatgpt:REA-G-BRG-polling:0"
       ],
       "term_ids": [
         "rea-chatgpt-t-0014",
@@ -625,11 +781,8 @@
       "context": "The module index finds turn-completion listener names, conversation-state callbacks, history attachment and stream-delta listeners. This provides evidence of candidate event-oriented boundaries, not a demonstrated event dispatch contract.",
       "question_type": "explanation",
       "task_scope": "conceptual",
-      "bridge_ids": [
-        "REA-G-BRG-events"
-      ],
       "target_ids": [
-        "REA-G-events"
+        "REA-chatgpt:REA-G-BRG-events:0"
       ],
       "term_ids": [
         "rea-chatgpt-t-0021",
@@ -654,11 +807,8 @@
       "context": "The inspected code derives display items and turns from message records, distinguishes source records from derived representations, gathers content references and reuses derived results when the relevant inputs and identities have not changed. A WeakMap caches one derived representation by message object.",
       "question_type": "explanation",
       "task_scope": "conceptual",
-      "bridge_ids": [
-        "REA-G-BRG-projection"
-      ],
       "target_ids": [
-        "REA-G-projection"
+        "REA-chatgpt:REA-G-BRG-projection:0"
       ],
       "term_ids": [
         "rea-chatgpt-t-0027",
@@ -684,11 +834,8 @@
       "context": "A suggested-text path records the document and persisted text it introduced. Input, paste, drop, composition and submit events retire its ownership. Cleanup clears text only while the tracked document and persisted content remain current; it avoids active composition. A separate route-prefill path consumes a location key once.",
       "question_type": "explanation",
       "task_scope": "conceptual",
-      "bridge_ids": [
-        "REA-G-BRG-prefill"
-      ],
       "target_ids": [
-        "REA-G-prefill"
+        "REA-chatgpt:REA-G-BRG-prefill:0"
       ],
       "term_ids": [
         "rea-chatgpt-t-0035",
@@ -713,11 +860,8 @@
       "context": "The module index eventually recovers IndexedDB and visibility-change references in one parsed module. This is a direction for inspecting persistence and lifecycle coordination, not evidence of a particular write-on-hide algorithm.",
       "question_type": "explanation",
       "task_scope": "conceptual",
-      "bridge_ids": [
-        "REA-G-BRG-storage"
-      ],
       "target_ids": [
-        "REA-G-storage"
+        "REA-chatgpt:REA-G-BRG-storage:0"
       ],
       "term_ids": [
         "rea-chatgpt-t-0042",
@@ -742,11 +886,8 @@
       "context": "The composer distinguishes pending drops, uploading attachments, prepared files and loading admission information. A path waits for upload-limit data and subsequently verifies cancellation, editor survival, original text, account/navigation state, currentness and continued presence of the intended upload IDs.",
       "question_type": "explanation",
       "task_scope": "conceptual",
-      "bridge_ids": [
-        "REA-G-BRG-uploads"
-      ],
       "target_ids": [
-        "REA-G-uploads"
+        "REA-chatgpt:REA-G-BRG-uploads:0"
       ],
       "term_ids": [
         "rea-chatgpt-t-0048",
@@ -772,11 +913,8 @@
       "context": "One callback associates a successful copy with message context and reports selected-text length and action source. Another path observes a copy event only for an eligible noncollapsed selection inside the relevant message and excludes editable fields and temporary chats in that path. The listener has paired cleanup; event deduplication is present.",
       "question_type": "explanation",
       "task_scope": "conceptual",
-      "bridge_ids": [
-        "REA-G-BRG-copy"
-      ],
       "target_ids": [
-        "REA-G-copy"
+        "REA-chatgpt:REA-G-BRG-copy:0"
       ],
       "term_ids": [
         "rea-chatgpt-t-0055",
@@ -800,11 +938,8 @@
       "context": "The search returned candidate clipboard paths for Markdown, text, HTML and rich-editor fragments, plus a shared clipboard helper. Native response copying was the original research goal, but the exact whole-turn serializer remains open.",
       "question_type": "explanation",
       "task_scope": "conceptual",
-      "bridge_ids": [
-        "REA-G-BRG-formats"
-      ],
       "target_ids": [
-        "REA-G-formats"
+        "REA-chatgpt:REA-G-BRG-formats:0"
       ],
       "term_ids": [
         "rea-chatgpt-t-0061",
@@ -829,11 +964,8 @@
       "context": "A positive-control search found an AudioWorkletNode construction candidate within an identified module. This establishes a specific source landmark for future audio investigations, not the implemented processing graph.",
       "question_type": "explanation",
       "task_scope": "conceptual",
-      "bridge_ids": [
-        "REA-G-BRG-audio"
-      ],
       "target_ids": [
-        "REA-G-audio"
+        "REA-chatgpt:REA-G-BRG-audio:0"
       ],
       "term_ids": [
         "rea-chatgpt-t-0067",
@@ -858,11 +990,8 @@
       "context": "Discovery includes external resource references, connector-related payload names and resource/template vocabulary. These are leads toward resource identity and the boundary between an attachment and a live reference.",
       "question_type": "explanation",
       "task_scope": "conceptual",
-      "bridge_ids": [
-        "REA-G-BRG-resources"
-      ],
       "target_ids": [
-        "REA-G-resources"
+        "REA-chatgpt:REA-G-BRG-resources:0"
       ],
       "term_ids": [
         "rea-chatgpt-t-0074",
@@ -886,8 +1015,260 @@
       "context": "The discovery index contains network-state change and restart-disconnect counters alongside visibility-related references. They offer a direction for examining diagnostic state transitions distinct from actual response recovery.",
       "question_type": "explanation",
       "task_scope": "conceptual",
-      "bridge_ids": [
-        "REA-G-BRG-network"
+      "target_ids": [
+        "REA-chatgpt:REA-G-BRG-network:0"
+      ],
+      "term_ids": [
+        "rea-chatgpt-t-0079",
+        "rea-chatgpt-t-0080",
+        "rea-chatgpt-t-0081",
+        "rea-chatgpt-t-0082",
+        "rea-chatgpt-t-0083",
+        "rea-chatgpt-t-0084"
+      ],
+      "entry": true
+    },
+    {
+      "id": "REA-chatgpt:REA-G-BRG-intent:0",
+      "question": "Observed client call sites and guard checks, not the complete controller implementation or live behavior.",
+      "context": "Guarded deferred submission · How does ChatGPT send a message only while the user's original intent is still current?",
+      "answer": [
+        "A queued action should carry a functional intent and a validity predicate. Capture identity at the beginning of an operation, then revalidate at the side-effect boundary."
+      ],
+      "target_ids": [
+        "REA-G-intent"
+      ],
+      "term_ids": [
+        "rea-chatgpt-t-0001",
+        "rea-chatgpt-t-0002",
+        "rea-chatgpt-t-0003",
+        "rea-chatgpt-t-0004",
+        "rea-chatgpt-t-0005",
+        "rea-chatgpt-t-0006",
+        "rea-chatgpt-t-0007"
+      ]
+    },
+    {
+      "id": "REA-chatgpt:REA-G-BRG-submission:0",
+      "question": "Partial client preparation path; no complete transport request or rejection recovery implementation established.",
+      "context": "Authored prompt and submission snapshot · How does ChatGPT assemble a submitted conversation turn?",
+      "answer": [
+        "Treat a submission as a snapshot of user-authored content and associated resources; restoration requires knowing what was submitted, not merely retaining whatever text happens to be in the editor."
+      ],
+      "target_ids": [
+        "REA-G-submission"
+      ],
+      "term_ids": [
+        "rea-chatgpt-t-0008",
+        "rea-chatgpt-t-0009",
+        "rea-chatgpt-t-0010",
+        "rea-chatgpt-t-0011",
+        "rea-chatgpt-t-0012",
+        "rea-chatgpt-t-0013"
+      ]
+    },
+    {
+      "id": "REA-chatgpt:REA-G-BRG-polling:0",
+      "question": "Static recovery loop only; no test of transport delivery, exact server state transitions or behavior in a suspended Safari tab.",
+      "context": "Bounded background conversation recovery · How does ChatGPT recover a conversation when the live response stops arriving?",
+      "answer": [
+        "A live stream and an independently recoverable authoritative snapshot are complementary. Recovery should be gated by inactivity, identity and a finite retry budget, not an unconditional polling timer."
+      ],
+      "target_ids": [
+        "REA-G-polling"
+      ],
+      "term_ids": [
+        "rea-chatgpt-t-0014",
+        "rea-chatgpt-t-0015",
+        "rea-chatgpt-t-0016",
+        "rea-chatgpt-t-0017",
+        "rea-chatgpt-t-0018",
+        "rea-chatgpt-t-0019",
+        "rea-chatgpt-t-0020"
+      ]
+    },
+    {
+      "id": "REA-chatgpt:REA-G-BRG-events:0",
+      "question": "Lexical evidence only. No callback implementation or public automation API established.",
+      "context": "Turn completion and conversation event boundaries · How does ChatGPT represent conversation and turn lifecycle events?",
+      "answer": [
+        "Distinguish lifecycle events from DOM changes and from persisted message state; use stable event semantics only after confirming their actual contract."
+      ],
+      "target_ids": [
+        "REA-G-events"
+      ],
+      "term_ids": [
+        "rea-chatgpt-t-0021",
+        "rea-chatgpt-t-0022",
+        "rea-chatgpt-t-0023",
+        "rea-chatgpt-t-0024",
+        "rea-chatgpt-t-0025",
+        "rea-chatgpt-t-0026"
+      ]
+    },
+    {
+      "id": "REA-chatgpt:REA-G-BRG-projection:0",
+      "question": "Only client conversion excerpts; no full conversation schema or internal rendering protocol established.",
+      "context": "Message projection and cached derived views · How does ChatGPT turn conversation records into a coherent readable history?",
+      "answer": [
+        "Separate canonical data from its projections. A rich application can construct multiple views without duplicating or mutating the source representation. Invalidation must follow meaningful input changes."
+      ],
+      "target_ids": [
+        "REA-G-projection"
+      ],
+      "term_ids": [
+        "rea-chatgpt-t-0027",
+        "rea-chatgpt-t-0028",
+        "rea-chatgpt-t-0029",
+        "rea-chatgpt-t-0030",
+        "rea-chatgpt-t-0031",
+        "rea-chatgpt-t-0032",
+        "rea-chatgpt-t-0033",
+        "rea-chatgpt-t-0034"
+      ]
+    },
+    {
+      "id": "REA-chatgpt:REA-G-BRG-prefill:0",
+      "question": "No claim that all suggestions follow the same path or that every navigation scenario is covered.",
+      "context": "Prediction ownership and conditional draft cleanup · How does ChatGPT offer suggested text without overwriting what I am typing?",
+      "answer": [
+        "Treat machine-suggested text as a revocable contribution to a user-owned document. Cleanup must check ownership, not merely whether the suggestion previously existed."
+      ],
+      "target_ids": [
+        "REA-G-prefill"
+      ],
+      "term_ids": [
+        "rea-chatgpt-t-0035",
+        "rea-chatgpt-t-0036",
+        "rea-chatgpt-t-0037",
+        "rea-chatgpt-t-0038",
+        "rea-chatgpt-t-0039",
+        "rea-chatgpt-t-0040",
+        "rea-chatgpt-t-0041"
+      ]
+    },
+    {
+      "id": "REA-chatgpt:REA-G-BRG-storage:0",
+      "question": "No implementation excerpt returned for this module; corrected index boundaries do not establish causal relationships.",
+      "context": "Browser storage and page lifecycle · How does ChatGPT retain local state when a tab becomes hidden or is reopened?",
+      "answer": [
+        "Investigate storage ownership, flush timing, recovery and browser lifecycle as separate dimensions."
+      ],
+      "target_ids": [
+        "REA-G-storage"
+      ],
+      "term_ids": [
+        "rea-chatgpt-t-0042",
+        "rea-chatgpt-t-0043",
+        "rea-chatgpt-t-0044",
+        "rea-chatgpt-t-0045",
+        "rea-chatgpt-t-0046",
+        "rea-chatgpt-t-0047"
+      ]
+    },
+    {
+      "id": "REA-chatgpt:REA-G-BRG-uploads:0",
+      "question": "Upload transport and server-side validation not inspected. No claim that all submissions follow this exact path.",
+      "context": "Attachment readiness and post-await revalidation · How does ChatGPT coordinate attachment preparation with sending a message?",
+      "answer": [
+        "An attachment becoming ready is not sufficient to authorize its use. Validate the relationship between the resource and the still-current user action after asynchronous work."
+      ],
+      "target_ids": [
+        "REA-G-uploads"
+      ],
+      "term_ids": [
+        "rea-chatgpt-t-0048",
+        "rea-chatgpt-t-0049",
+        "rea-chatgpt-t-0050",
+        "rea-chatgpt-t-0051",
+        "rea-chatgpt-t-0052",
+        "rea-chatgpt-t-0053",
+        "rea-chatgpt-t-0054"
+      ]
+    },
+    {
+      "id": "REA-chatgpt:REA-G-BRG-copy:0",
+      "question": "These excerpts concern feedback and event handling, not the exact complete-response serialization, all data collection or privacy policy.",
+      "context": "Copy actions and selection feedback · How does ChatGPT distinguish copying a response from selecting part of its text?",
+      "answer": [
+        "Separate the actual clipboard operation from instrumentation of the user's action. Scope feedback to the right document and message; do not infer copied contents from a length metric."
+      ],
+      "target_ids": [
+        "REA-G-copy"
+      ],
+      "term_ids": [
+        "rea-chatgpt-t-0055",
+        "rea-chatgpt-t-0056",
+        "rea-chatgpt-t-0057",
+        "rea-chatgpt-t-0058",
+        "rea-chatgpt-t-0059",
+        "rea-chatgpt-t-0060"
+      ]
+    },
+    {
+      "id": "REA-chatgpt:REA-G-BRG-formats:0",
+      "question": "Lexical leads only for these format paths; not proof of MIME support for every copy action.",
+      "context": "Clipboard representations and rich text transfer · How does ChatGPT preserve formatting when text moves between the chat and other apps?",
+      "answer": [
+        "Separate content representation, selection extraction and clipboard delivery; each may have different failure conditions."
+      ],
+      "target_ids": [
+        "REA-G-formats"
+      ],
+      "term_ids": [
+        "rea-chatgpt-t-0061",
+        "rea-chatgpt-t-0062",
+        "rea-chatgpt-t-0063",
+        "rea-chatgpt-t-0064",
+        "rea-chatgpt-t-0065",
+        "rea-chatgpt-t-0066"
+      ]
+    },
+    {
+      "id": "REA-chatgpt:REA-G-BRG-audio:0",
+      "question": "No inspected audio implementation, background microphone behavior or WebRTC details established.",
+      "context": "Browser audio worklets and media lifecycle · How does ChatGPT process audio in a browser independently of its interface?",
+      "answer": [
+        "Separate capture permissions, audio processing, transport and playback; they fail independently."
+      ],
+      "target_ids": [
+        "REA-G-audio"
+      ],
+      "term_ids": [
+        "rea-chatgpt-t-0067",
+        "rea-chatgpt-t-0068",
+        "rea-chatgpt-t-0069",
+        "rea-chatgpt-t-0070",
+        "rea-chatgpt-t-0071",
+        "rea-chatgpt-t-0072",
+        "rea-chatgpt-t-0073"
+      ]
+    },
+    {
+      "id": "REA-chatgpt:REA-G-BRG-resources:0",
+      "question": "Prospective territory informed by lexical discovery. No underlying tool execution or access control implementation established.",
+      "context": "Connected resources and contextual attachments · How does ChatGPT represent external resources in a conversation?",
+      "answer": [
+        "Preserve resource provenance, access scope and identity separately from visible text; don't infer authorization from a client representation."
+      ],
+      "target_ids": [
+        "REA-G-resources"
+      ],
+      "term_ids": [
+        "rea-chatgpt-t-0074",
+        "rea-chatgpt-t-0050",
+        "rea-chatgpt-t-0075",
+        "rea-chatgpt-t-0076",
+        "rea-chatgpt-t-0077",
+        "rea-chatgpt-t-0078"
+      ]
+    },
+    {
+      "id": "REA-chatgpt:REA-G-BRG-network:0",
+      "question": "Lexical leads only for this diagnostic module; no measured failure rates or complete instrumentation semantics.",
+      "context": "Network transitions and recovery observability · How does ChatGPT distinguish network interruption from other client failures?",
+      "answer": [
+        "Instrument lifecycle transitions and failure classes rather than merely logging exceptions; correlate signals with user-visible outcomes before claiming causality."
       ],
       "target_ids": [
         "REA-G-network"
@@ -899,8 +1280,7 @@
         "rea-chatgpt-t-0082",
         "rea-chatgpt-t-0083",
         "rea-chatgpt-t-0084"
-      ],
-      "entry": true
+      ]
     }
   ],
   "sources": [
@@ -1039,555 +1419,32 @@
         "label": "Reliability and operational evidence",
         "description": "Network transitions, client failures and meaningful instrumentation."
       }
-    ]
+    ],
+    "redirects": {
+      "REA-G-CURI-intent:REA-G-BRG-intent:0": "REA-chatgpt:REA-G-BRG-intent:0",
+      "REA-G-CURI-submission:REA-G-BRG-submission:0": "REA-chatgpt:REA-G-BRG-submission:0",
+      "REA-G-CURI-polling:REA-G-BRG-polling:0": "REA-chatgpt:REA-G-BRG-polling:0",
+      "REA-G-CURI-events:REA-G-BRG-events:0": "REA-chatgpt:REA-G-BRG-events:0",
+      "REA-G-CURI-projection:REA-G-BRG-projection:0": "REA-chatgpt:REA-G-BRG-projection:0",
+      "REA-G-CURI-prefill:REA-G-BRG-prefill:0": "REA-chatgpt:REA-G-BRG-prefill:0",
+      "REA-G-CURI-storage:REA-G-BRG-storage:0": "REA-chatgpt:REA-G-BRG-storage:0",
+      "REA-G-CURI-uploads:REA-G-BRG-uploads:0": "REA-chatgpt:REA-G-BRG-uploads:0",
+      "REA-G-CURI-copy:REA-G-BRG-copy:0": "REA-chatgpt:REA-G-BRG-copy:0",
+      "REA-G-CURI-formats:REA-G-BRG-formats:0": "REA-chatgpt:REA-G-BRG-formats:0",
+      "REA-G-CURI-audio:REA-G-BRG-audio:0": "REA-chatgpt:REA-G-BRG-audio:0",
+      "REA-G-CURI-resources:REA-G-BRG-resources:0": "REA-chatgpt:REA-G-BRG-resources:0",
+      "REA-G-CURI-network:REA-G-BRG-network:0": "REA-chatgpt:REA-G-BRG-network:0",
+      "set:compose": "REA-chatgpt-compose",
+      "set:delivery": "REA-chatgpt-delivery",
+      "set:representation": "REA-chatgpt-representation",
+      "set:drafts": "REA-chatgpt-drafts",
+      "set:files": "REA-chatgpt-files",
+      "set:interaction": "REA-chatgpt-interaction",
+      "set:voice": "REA-chatgpt-voice",
+      "set:work": "REA-chatgpt-work",
+      "set:diagnostics": "REA-chatgpt-diagnostics"
+    }
   },
-  "navigation_bridges": [
-    {
-      "id": "REA-G-BRG-intent",
-      "question": "How does ChatGPT send a message only while the user's original intent is still current?",
-      "choices": [
-        {
-          "label": "Guarded deferred submission",
-          "technical_title": "Guarded deferred submission",
-          "distinguishing_question": "Observed client call sites and guard checks, not the complete controller implementation or live behavior.",
-          "why": "A queued action should carry a functional intent and a validity predicate. Capture identity at the beginning of an operation, then revalidate at the side-effect boundary.",
-          "targets": [
-            "REA-G-intent"
-          ],
-          "term_ids": [
-            "rea-chatgpt-t-0001",
-            "rea-chatgpt-t-0002",
-            "rea-chatgpt-t-0003",
-            "rea-chatgpt-t-0004",
-            "rea-chatgpt-t-0005",
-            "rea-chatgpt-t-0006",
-            "rea-chatgpt-t-0007"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "REA-G-BRG-submission",
-      "question": "How does ChatGPT assemble a submitted conversation turn?",
-      "choices": [
-        {
-          "label": "Authored prompt and submission snapshot",
-          "technical_title": "Authored prompt and submission snapshot",
-          "distinguishing_question": "Partial client preparation path; no complete transport request or rejection recovery implementation established.",
-          "why": "Treat a submission as a snapshot of user-authored content and associated resources; restoration requires knowing what was submitted, not merely retaining whatever text happens to be in the editor.",
-          "targets": [
-            "REA-G-submission"
-          ],
-          "term_ids": [
-            "rea-chatgpt-t-0008",
-            "rea-chatgpt-t-0009",
-            "rea-chatgpt-t-0010",
-            "rea-chatgpt-t-0011",
-            "rea-chatgpt-t-0012",
-            "rea-chatgpt-t-0013"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "REA-G-BRG-polling",
-      "question": "How does ChatGPT recover a conversation when the live response stops arriving?",
-      "choices": [
-        {
-          "label": "Bounded background conversation recovery",
-          "technical_title": "Bounded background conversation recovery",
-          "distinguishing_question": "Static recovery loop only; no test of transport delivery, exact server state transitions or behavior in a suspended Safari tab.",
-          "why": "A live stream and an independently recoverable authoritative snapshot are complementary. Recovery should be gated by inactivity, identity and a finite retry budget, not an unconditional polling timer.",
-          "targets": [
-            "REA-G-polling"
-          ],
-          "term_ids": [
-            "rea-chatgpt-t-0014",
-            "rea-chatgpt-t-0015",
-            "rea-chatgpt-t-0016",
-            "rea-chatgpt-t-0017",
-            "rea-chatgpt-t-0018",
-            "rea-chatgpt-t-0019",
-            "rea-chatgpt-t-0020"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "REA-G-BRG-events",
-      "question": "How does ChatGPT represent conversation and turn lifecycle events?",
-      "choices": [
-        {
-          "label": "Turn completion and conversation event boundaries",
-          "technical_title": "Turn completion and conversation event boundaries",
-          "distinguishing_question": "Lexical evidence only. No callback implementation or public automation API established.",
-          "why": "Distinguish lifecycle events from DOM changes and from persisted message state; use stable event semantics only after confirming their actual contract.",
-          "targets": [
-            "REA-G-events"
-          ],
-          "term_ids": [
-            "rea-chatgpt-t-0021",
-            "rea-chatgpt-t-0022",
-            "rea-chatgpt-t-0023",
-            "rea-chatgpt-t-0024",
-            "rea-chatgpt-t-0025",
-            "rea-chatgpt-t-0026"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "REA-G-BRG-projection",
-      "question": "How does ChatGPT turn conversation records into a coherent readable history?",
-      "choices": [
-        {
-          "label": "Message projection and cached derived views",
-          "technical_title": "Message projection and cached derived views",
-          "distinguishing_question": "Only client conversion excerpts; no full conversation schema or internal rendering protocol established.",
-          "why": "Separate canonical data from its projections. A rich application can construct multiple views without duplicating or mutating the source representation. Invalidation must follow meaningful input changes.",
-          "targets": [
-            "REA-G-projection"
-          ],
-          "term_ids": [
-            "rea-chatgpt-t-0027",
-            "rea-chatgpt-t-0028",
-            "rea-chatgpt-t-0029",
-            "rea-chatgpt-t-0030",
-            "rea-chatgpt-t-0031",
-            "rea-chatgpt-t-0032",
-            "rea-chatgpt-t-0033",
-            "rea-chatgpt-t-0034"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "REA-G-BRG-prefill",
-      "question": "How does ChatGPT offer suggested text without overwriting what I am typing?",
-      "choices": [
-        {
-          "label": "Prediction ownership and conditional draft cleanup",
-          "technical_title": "Prediction ownership and conditional draft cleanup",
-          "distinguishing_question": "No claim that all suggestions follow the same path or that every navigation scenario is covered.",
-          "why": "Treat machine-suggested text as a revocable contribution to a user-owned document. Cleanup must check ownership, not merely whether the suggestion previously existed.",
-          "targets": [
-            "REA-G-prefill"
-          ],
-          "term_ids": [
-            "rea-chatgpt-t-0035",
-            "rea-chatgpt-t-0036",
-            "rea-chatgpt-t-0037",
-            "rea-chatgpt-t-0038",
-            "rea-chatgpt-t-0039",
-            "rea-chatgpt-t-0040",
-            "rea-chatgpt-t-0041"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "REA-G-BRG-storage",
-      "question": "How does ChatGPT retain local state when a tab becomes hidden or is reopened?",
-      "choices": [
-        {
-          "label": "Browser storage and page lifecycle",
-          "technical_title": "Browser storage and page lifecycle",
-          "distinguishing_question": "No implementation excerpt returned for this module; corrected index boundaries do not establish causal relationships.",
-          "why": "Investigate storage ownership, flush timing, recovery and browser lifecycle as separate dimensions.",
-          "targets": [
-            "REA-G-storage"
-          ],
-          "term_ids": [
-            "rea-chatgpt-t-0042",
-            "rea-chatgpt-t-0043",
-            "rea-chatgpt-t-0044",
-            "rea-chatgpt-t-0045",
-            "rea-chatgpt-t-0046",
-            "rea-chatgpt-t-0047"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "REA-G-BRG-uploads",
-      "question": "How does ChatGPT coordinate attachment preparation with sending a message?",
-      "choices": [
-        {
-          "label": "Attachment readiness and post-await revalidation",
-          "technical_title": "Attachment readiness and post-await revalidation",
-          "distinguishing_question": "Upload transport and server-side validation not inspected. No claim that all submissions follow this exact path.",
-          "why": "An attachment becoming ready is not sufficient to authorize its use. Validate the relationship between the resource and the still-current user action after asynchronous work.",
-          "targets": [
-            "REA-G-uploads"
-          ],
-          "term_ids": [
-            "rea-chatgpt-t-0048",
-            "rea-chatgpt-t-0049",
-            "rea-chatgpt-t-0050",
-            "rea-chatgpt-t-0051",
-            "rea-chatgpt-t-0052",
-            "rea-chatgpt-t-0053",
-            "rea-chatgpt-t-0054"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "REA-G-BRG-copy",
-      "question": "How does ChatGPT distinguish copying a response from selecting part of its text?",
-      "choices": [
-        {
-          "label": "Copy actions and selection feedback",
-          "technical_title": "Copy actions and selection feedback",
-          "distinguishing_question": "These excerpts concern feedback and event handling, not the exact complete-response serialization, all data collection or privacy policy.",
-          "why": "Separate the actual clipboard operation from instrumentation of the user's action. Scope feedback to the right document and message; do not infer copied contents from a length metric.",
-          "targets": [
-            "REA-G-copy"
-          ],
-          "term_ids": [
-            "rea-chatgpt-t-0055",
-            "rea-chatgpt-t-0056",
-            "rea-chatgpt-t-0057",
-            "rea-chatgpt-t-0058",
-            "rea-chatgpt-t-0059",
-            "rea-chatgpt-t-0060"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "REA-G-BRG-formats",
-      "question": "How does ChatGPT preserve formatting when text moves between the chat and other apps?",
-      "choices": [
-        {
-          "label": "Clipboard representations and rich text transfer",
-          "technical_title": "Clipboard representations and rich text transfer",
-          "distinguishing_question": "Lexical leads only for these format paths; not proof of MIME support for every copy action.",
-          "why": "Separate content representation, selection extraction and clipboard delivery; each may have different failure conditions.",
-          "targets": [
-            "REA-G-formats"
-          ],
-          "term_ids": [
-            "rea-chatgpt-t-0061",
-            "rea-chatgpt-t-0062",
-            "rea-chatgpt-t-0063",
-            "rea-chatgpt-t-0064",
-            "rea-chatgpt-t-0065",
-            "rea-chatgpt-t-0066"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "REA-G-BRG-audio",
-      "question": "How does ChatGPT process audio in a browser independently of its interface?",
-      "choices": [
-        {
-          "label": "Browser audio worklets and media lifecycle",
-          "technical_title": "Browser audio worklets and media lifecycle",
-          "distinguishing_question": "No inspected audio implementation, background microphone behavior or WebRTC details established.",
-          "why": "Separate capture permissions, audio processing, transport and playback; they fail independently.",
-          "targets": [
-            "REA-G-audio"
-          ],
-          "term_ids": [
-            "rea-chatgpt-t-0067",
-            "rea-chatgpt-t-0068",
-            "rea-chatgpt-t-0069",
-            "rea-chatgpt-t-0070",
-            "rea-chatgpt-t-0071",
-            "rea-chatgpt-t-0072",
-            "rea-chatgpt-t-0073"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "REA-G-BRG-resources",
-      "question": "How does ChatGPT represent external resources in a conversation?",
-      "choices": [
-        {
-          "label": "Connected resources and contextual attachments",
-          "technical_title": "Connected resources and contextual attachments",
-          "distinguishing_question": "Prospective territory informed by lexical discovery. No underlying tool execution or access control implementation established.",
-          "why": "Preserve resource provenance, access scope and identity separately from visible text; don't infer authorization from a client representation.",
-          "targets": [
-            "REA-G-resources"
-          ],
-          "term_ids": [
-            "rea-chatgpt-t-0074",
-            "rea-chatgpt-t-0050",
-            "rea-chatgpt-t-0075",
-            "rea-chatgpt-t-0076",
-            "rea-chatgpt-t-0077",
-            "rea-chatgpt-t-0078"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "REA-G-BRG-network",
-      "question": "How does ChatGPT distinguish network interruption from other client failures?",
-      "choices": [
-        {
-          "label": "Network transitions and recovery observability",
-          "technical_title": "Network transitions and recovery observability",
-          "distinguishing_question": "Lexical leads only for this diagnostic module; no measured failure rates or complete instrumentation semantics.",
-          "why": "Instrument lifecycle transitions and failure classes rather than merely logging exceptions; correlate signals with user-visible outcomes before claiming causality.",
-          "targets": [
-            "REA-G-network"
-          ],
-          "term_ids": [
-            "rea-chatgpt-t-0079",
-            "rea-chatgpt-t-0080",
-            "rea-chatgpt-t-0081",
-            "rea-chatgpt-t-0082",
-            "rea-chatgpt-t-0083",
-            "rea-chatgpt-t-0084"
-          ]
-        }
-      ]
-    }
-  ],
-  "landscape_views": [
-    {
-      "id": "compose",
-      "title": "The conversation composer",
-      "short_label": "The conversation composer",
-      "root_id": "REA-chatgpt-compose",
-      "node_ids": [
-        "REA-chatgpt-compose",
-        "REA-G-intent",
-        "REA-G-submission"
-      ],
-      "entry_ids": [
-        "REA-G-CURI-intent",
-        "REA-G-CURI-submission"
-      ],
-      "rationale": "How a message becomes a valid, current submission rather than an arbitrary text string.",
-      "term_ids": [
-        "rea-chatgpt-t-0001",
-        "rea-chatgpt-t-0002",
-        "rea-chatgpt-t-0003",
-        "rea-chatgpt-t-0004",
-        "rea-chatgpt-t-0005",
-        "rea-chatgpt-t-0006",
-        "rea-chatgpt-t-0007",
-        "rea-chatgpt-t-0008",
-        "rea-chatgpt-t-0009",
-        "rea-chatgpt-t-0010",
-        "rea-chatgpt-t-0011",
-        "rea-chatgpt-t-0012",
-        "rea-chatgpt-t-0013"
-      ]
-    },
-    {
-      "id": "delivery",
-      "title": "Conversation delivery and continuity",
-      "short_label": "Conversation delivery and continuity",
-      "root_id": "REA-chatgpt-delivery",
-      "node_ids": [
-        "REA-chatgpt-delivery",
-        "REA-G-polling",
-        "REA-G-events"
-      ],
-      "entry_ids": [
-        "REA-G-CURI-polling",
-        "REA-G-CURI-events"
-      ],
-      "rationale": "Maintaining the conversation through stream interruptions, background recovery and changing client identities.",
-      "term_ids": [
-        "rea-chatgpt-t-0014",
-        "rea-chatgpt-t-0015",
-        "rea-chatgpt-t-0016",
-        "rea-chatgpt-t-0017",
-        "rea-chatgpt-t-0018",
-        "rea-chatgpt-t-0019",
-        "rea-chatgpt-t-0020",
-        "rea-chatgpt-t-0021",
-        "rea-chatgpt-t-0022",
-        "rea-chatgpt-t-0023",
-        "rea-chatgpt-t-0024",
-        "rea-chatgpt-t-0025",
-        "rea-chatgpt-t-0026"
-      ]
-    },
-    {
-      "id": "representation",
-      "title": "From conversation data to readable messages",
-      "short_label": "From conversation data to readable messages",
-      "root_id": "REA-chatgpt-representation",
-      "node_ids": [
-        "REA-chatgpt-representation",
-        "REA-G-projection"
-      ],
-      "entry_ids": [
-        "REA-G-CURI-projection"
-      ],
-      "rationale": "Message ancestry, visible turns, structured data and efficient view construction.",
-      "term_ids": [
-        "rea-chatgpt-t-0027",
-        "rea-chatgpt-t-0028",
-        "rea-chatgpt-t-0029",
-        "rea-chatgpt-t-0030",
-        "rea-chatgpt-t-0031",
-        "rea-chatgpt-t-0032",
-        "rea-chatgpt-t-0033",
-        "rea-chatgpt-t-0034"
-      ]
-    },
-    {
-      "id": "drafts",
-      "title": "Drafts, prediction and local persistence",
-      "short_label": "Drafts, prediction and local persistence",
-      "root_id": "REA-chatgpt-drafts",
-      "node_ids": [
-        "REA-chatgpt-drafts",
-        "REA-G-prefill",
-        "REA-G-storage"
-      ],
-      "entry_ids": [
-        "REA-G-CURI-prefill",
-        "REA-G-CURI-storage"
-      ],
-      "rationale": "Managing user-owned text across navigation, suggestions and asynchronous restoration.",
-      "term_ids": [
-        "rea-chatgpt-t-0035",
-        "rea-chatgpt-t-0036",
-        "rea-chatgpt-t-0037",
-        "rea-chatgpt-t-0038",
-        "rea-chatgpt-t-0039",
-        "rea-chatgpt-t-0040",
-        "rea-chatgpt-t-0041",
-        "rea-chatgpt-t-0042",
-        "rea-chatgpt-t-0043",
-        "rea-chatgpt-t-0044",
-        "rea-chatgpt-t-0045",
-        "rea-chatgpt-t-0046",
-        "rea-chatgpt-t-0047"
-      ]
-    },
-    {
-      "id": "files",
-      "title": "Files, attachments and external resources",
-      "short_label": "Files, attachments and external resources",
-      "root_id": "REA-chatgpt-files",
-      "node_ids": [
-        "REA-chatgpt-files",
-        "REA-G-uploads"
-      ],
-      "entry_ids": [
-        "REA-G-CURI-uploads"
-      ],
-      "rationale": "Admission, upload readiness, ownership and failure handling.",
-      "term_ids": [
-        "rea-chatgpt-t-0048",
-        "rea-chatgpt-t-0049",
-        "rea-chatgpt-t-0050",
-        "rea-chatgpt-t-0051",
-        "rea-chatgpt-t-0052",
-        "rea-chatgpt-t-0053",
-        "rea-chatgpt-t-0054"
-      ]
-    },
-    {
-      "id": "interaction",
-      "title": "Copying, sharing and interacting with responses",
-      "short_label": "Copying, sharing and interacting with responses",
-      "root_id": "REA-chatgpt-interaction",
-      "node_ids": [
-        "REA-chatgpt-interaction",
-        "REA-G-copy",
-        "REA-G-formats"
-      ],
-      "entry_ids": [
-        "REA-G-CURI-copy",
-        "REA-G-CURI-formats"
-      ],
-      "rationale": "Clipboard formats, selection, export and user-visible action boundaries.",
-      "term_ids": [
-        "rea-chatgpt-t-0055",
-        "rea-chatgpt-t-0056",
-        "rea-chatgpt-t-0057",
-        "rea-chatgpt-t-0058",
-        "rea-chatgpt-t-0059",
-        "rea-chatgpt-t-0060",
-        "rea-chatgpt-t-0061",
-        "rea-chatgpt-t-0062",
-        "rea-chatgpt-t-0063",
-        "rea-chatgpt-t-0064",
-        "rea-chatgpt-t-0065",
-        "rea-chatgpt-t-0066"
-      ]
-    },
-    {
-      "id": "voice",
-      "title": "Voice and audio processing",
-      "short_label": "Voice and audio processing",
-      "root_id": "REA-chatgpt-voice",
-      "node_ids": [
-        "REA-chatgpt-voice",
-        "REA-G-audio"
-      ],
-      "entry_ids": [
-        "REA-G-CURI-audio"
-      ],
-      "rationale": "Media capture, audio processing, playback and transport lifecycle.",
-      "term_ids": [
-        "rea-chatgpt-t-0067",
-        "rea-chatgpt-t-0068",
-        "rea-chatgpt-t-0069",
-        "rea-chatgpt-t-0070",
-        "rea-chatgpt-t-0071",
-        "rea-chatgpt-t-0072",
-        "rea-chatgpt-t-0073"
-      ]
-    },
-    {
-      "id": "work",
-      "title": "Connected tools and longer-running work",
-      "short_label": "Connected tools and longer-running work",
-      "root_id": "REA-chatgpt-work",
-      "node_ids": [
-        "REA-chatgpt-work",
-        "REA-G-resources"
-      ],
-      "entry_ids": [
-        "REA-G-CURI-resources"
-      ],
-      "rationale": "Independent directions for external resources and asynchronous tasks.",
-      "term_ids": [
-        "rea-chatgpt-t-0074",
-        "rea-chatgpt-t-0050",
-        "rea-chatgpt-t-0075",
-        "rea-chatgpt-t-0076",
-        "rea-chatgpt-t-0077",
-        "rea-chatgpt-t-0078"
-      ]
-    },
-    {
-      "id": "diagnostics",
-      "title": "Reliability and operational evidence",
-      "short_label": "Reliability and operational evidence",
-      "root_id": "REA-chatgpt-diagnostics",
-      "node_ids": [
-        "REA-chatgpt-diagnostics",
-        "REA-G-network"
-      ],
-      "entry_ids": [
-        "REA-G-CURI-network"
-      ],
-      "rationale": "Network transitions, client failures and meaningful instrumentation.",
-      "term_ids": [
-        "rea-chatgpt-t-0079",
-        "rea-chatgpt-t-0080",
-        "rea-chatgpt-t-0081",
-        "rea-chatgpt-t-0082",
-        "rea-chatgpt-t-0083",
-        "rea-chatgpt-t-0084"
-      ]
-    }
-  ],
   "glossary_path": "glossary.json",
   "glossary_schema": "1.0",
   "search_profile": "descriptive"
