@@ -11,3 +11,5 @@ Read [Software/README.md](Software/README.md) before changing software case stud
 - Public education is not exhaustive goal-directed reverse engineering. Preserve compact replay plans, source identity, observations, interpretation and limits. Do not publish private reports, personal state or proprietary bundles.
 - HTMlets illustrate mechanisms; use the existing canonical viewer and shared styling. Add machinery only when repeated educational need justifies it.
 - Verify real question-to-source and source-to-question traversability. A JSON/schema check is not a successful learner interaction.
+
+Use the ordinary knowledge-record contract: a chapter question is itself a question with linked constituents. Express conditional alternatives as ordinary linked questions and explanations. Do not author `navigation_bridges`, `bridge_ids`, or `landscape_views`. Keep undeveloped questions open rather than inventing answers.
