@@ -79,20 +79,7 @@
       ],
       "qualification": "Restoration implementation outside excerpt.",
       "certificate": {
-        "status": "static_source_inspected",
-        "references": [
-          {
-            "source_id": "D-scroll",
-            "section": "a6449ce72c7f8ddd.js",
-            "offsets": {
-              "start": 168960,
-              "end": 172960,
-              "unit": "UTF-16",
-              "end_exclusive": true
-            },
-            "role": "Static inspected source; not runtime proof"
-          }
-        ]
+        "status": "static_source_inspected"
       },
       "evidence_run_ids": [
         "D-read"
@@ -107,6 +94,20 @@
         "rea-discord-t-0032",
         "rea-discord-t-0033",
         "rea-discord-t-0034"
+      ],
+      "references": [
+        {
+          "source_id": "D-scroll",
+          "section": "a6449ce72c7f8ddd.js",
+          "offsets": {
+            "start": 168960,
+            "end": 172960,
+            "unit": "UTF-16",
+            "end_exclusive": true
+          },
+          "role": "Static inspected source; not runtime proof",
+          "kind": "certificate"
+        }
       ]
     },
     {
@@ -122,31 +123,7 @@
       ],
       "qualification": "Slate-related vendor code, active configuration not established.",
       "certificate": {
-        "status": "static_source_inspected",
-        "references": [
-          {
-            "source_id": "D-editor",
-            "section": "187398.e745b22c0e2a3ce3.js",
-            "offsets": {
-              "start": 32256,
-              "end": 36256,
-              "unit": "UTF-16",
-              "end_exclusive": true
-            },
-            "role": "Static inspected source; not runtime proof"
-          },
-          {
-            "source_id": "D-editor",
-            "section": "187398.e745b22c0e2a3ce3.js",
-            "offsets": {
-              "start": 38400,
-              "end": 42400,
-              "unit": "UTF-16",
-              "end_exclusive": true
-            },
-            "role": "Static inspected source; not runtime proof"
-          }
-        ]
+        "status": "static_source_inspected"
       },
       "evidence_run_ids": [
         "D-read"
@@ -161,6 +138,32 @@
         "rea-discord-t-0036",
         "rea-discord-t-0037",
         "rea-discord-t-0038"
+      ],
+      "references": [
+        {
+          "source_id": "D-editor",
+          "section": "187398.e745b22c0e2a3ce3.js",
+          "offsets": {
+            "start": 32256,
+            "end": 36256,
+            "unit": "UTF-16",
+            "end_exclusive": true
+          },
+          "role": "Static inspected source; not runtime proof",
+          "kind": "certificate"
+        },
+        {
+          "source_id": "D-editor",
+          "section": "187398.e745b22c0e2a3ce3.js",
+          "offsets": {
+            "start": 38400,
+            "end": 42400,
+            "unit": "UTF-16",
+            "end_exclusive": true
+          },
+          "role": "Static inspected source; not runtime proof",
+          "kind": "certificate"
+        }
       ]
     },
     {
@@ -176,31 +179,7 @@
       ],
       "qualification": "Exact backoff class not yet read; parsed module links are lexical candidates.",
       "certificate": {
-        "status": "static_source_inspected",
-        "references": [
-          {
-            "source_id": "D-main",
-            "section": "web.1732a939a32a5e17.js",
-            "offsets": {
-              "start": 6002688,
-              "end": 6006688,
-              "unit": "UTF-16",
-              "end_exclusive": true
-            },
-            "role": "Static inspected source; not runtime proof"
-          },
-          {
-            "source_id": "D-hook",
-            "section": "d98faba192fc7e37.js",
-            "offsets": {
-              "start": 0,
-              "end": 713,
-              "unit": "UTF-16",
-              "end_exclusive": true
-            },
-            "role": "Static inspected source; not runtime proof"
-          }
-        ]
+        "status": "static_source_inspected"
       },
       "evidence_run_ids": [
         "D-read",
@@ -214,6 +193,32 @@
         "rea-discord-t-0040",
         "rea-discord-t-0041",
         "rea-discord-t-0042"
+      ],
+      "references": [
+        {
+          "source_id": "D-main",
+          "section": "web.1732a939a32a5e17.js",
+          "offsets": {
+            "start": 6002688,
+            "end": 6006688,
+            "unit": "UTF-16",
+            "end_exclusive": true
+          },
+          "role": "Static inspected source; not runtime proof",
+          "kind": "certificate"
+        },
+        {
+          "source_id": "D-hook",
+          "section": "d98faba192fc7e37.js",
+          "offsets": {
+            "start": 0,
+            "end": 713,
+            "unit": "UTF-16",
+            "end_exclusive": true
+          },
+          "role": "Static inspected source; not runtime proof",
+          "kind": "certificate"
+        }
       ]
     },
     {
@@ -229,31 +234,7 @@
       ],
       "qualification": "Actual proxy implementation not recovered.",
       "certificate": {
-        "status": "static_source_inspected",
-        "references": [
-          {
-            "source_id": "D-intl",
-            "section": "698610.174da93ccb01bd4a.js",
-            "offsets": {
-              "start": 13824,
-              "end": 17824,
-              "unit": "UTF-16",
-              "end_exclusive": true
-            },
-            "role": "Static inspected source; not runtime proof"
-          },
-          {
-            "source_id": "D-chunk",
-            "section": "0867b5a62d48e35b.js",
-            "offsets": {
-              "start": 0,
-              "end": 331,
-              "unit": "UTF-16",
-              "end_exclusive": true
-            },
-            "role": "Static inspected source; not runtime proof"
-          }
-        ]
+        "status": "static_source_inspected"
       },
       "evidence_run_ids": [
         "D-read"
@@ -270,6 +251,32 @@
         "rea-discord-t-0044",
         "rea-discord-t-0045",
         "rea-discord-t-0046"
+      ],
+      "references": [
+        {
+          "source_id": "D-intl",
+          "section": "698610.174da93ccb01bd4a.js",
+          "offsets": {
+            "start": 13824,
+            "end": 17824,
+            "unit": "UTF-16",
+            "end_exclusive": true
+          },
+          "role": "Static inspected source; not runtime proof",
+          "kind": "certificate"
+        },
+        {
+          "source_id": "D-chunk",
+          "section": "0867b5a62d48e35b.js",
+          "offsets": {
+            "start": 0,
+            "end": 331,
+            "unit": "UTF-16",
+            "end_exclusive": true
+          },
+          "role": "Static inspected source; not runtime proof",
+          "kind": "certificate"
+        }
       ]
     },
     {
@@ -285,20 +292,7 @@
       ],
       "qualification": "Vendor code; active Discord configuration unknown.",
       "certificate": {
-        "status": "static_source_inspected",
-        "references": [
-          {
-            "source_id": "D-errors",
-            "section": "619666.09dd54383afdd816.js",
-            "offsets": {
-              "start": 33792,
-              "end": 37792,
-              "unit": "UTF-16",
-              "end_exclusive": true
-            },
-            "role": "Static inspected source; not runtime proof"
-          }
-        ]
+        "status": "static_source_inspected"
       },
       "evidence_run_ids": [
         "D-read"
@@ -312,6 +306,20 @@
         "rea-discord-t-0048",
         "rea-discord-t-0049",
         "rea-discord-t-0050"
+      ],
+      "references": [
+        {
+          "source_id": "D-errors",
+          "section": "619666.09dd54383afdd816.js",
+          "offsets": {
+            "start": 33792,
+            "end": 37792,
+            "unit": "UTF-16",
+            "end_exclusive": true
+          },
+          "role": "Static inspected source; not runtime proof",
+          "kind": "certificate"
+        }
       ]
     },
     {
@@ -500,6 +508,445 @@
         "D-structure",
         "D-next-bundles"
       ]
+    },
+    {
+      "id": "REA-D-CURI-scroll",
+      "family_id": "render",
+      "question": "How does Discord load and scroll through message history?",
+      "aliases": [
+        "prepend history",
+        "chat scroll jump",
+        "load older messages",
+        "How can older chat messages load without making the messages I am reading jump?",
+        "How can chat history load without making visible messages jump?",
+        "keep my place when loading history",
+        "older messages jump",
+        "prepend chat history"
+      ],
+      "context": "When older messages arrive, preserve the reader's location independently of the fetch frontier.",
+      "question_type": "explanation",
+      "task_scope": "conceptual",
+      "bridge_ids": [
+        "REA-D-BRG-scroll"
+      ],
+      "target_ids": [
+        "REA-D-scroll"
+      ],
+      "term_ids": [
+        "rea-discord-t-0001",
+        "rea-discord-t-0002",
+        "rea-discord-t-0003",
+        "rea-discord-t-0024",
+        "rea-discord-t-0026",
+        "rea-discord-t-0031",
+        "rea-discord-t-0032",
+        "rea-discord-t-0033",
+        "rea-discord-t-0034"
+      ],
+      "entry": true
+    },
+    {
+      "id": "REA-D-CURI-editor",
+      "family_id": "render",
+      "question": "How does Discord's message editor handle typing and composition?",
+      "aliases": [
+        "native input",
+        "IME composition",
+        "selection",
+        "Why does a rich text editor sometimes allow the browser to type directly and sometimes intercept typing?",
+        "How can an editor retain native input while maintaining a logical document model?",
+        "Japanese keyboard composition",
+        "Chinese IME",
+        "native text editing",
+        "caret moves during typing"
+      ],
+      "context": "The editor must preserve a logical model while allowing native input, especially during composed text and caret changes.",
+      "question_type": "explanation",
+      "task_scope": "conceptual",
+      "bridge_ids": [
+        "REA-D-BRG-editor"
+      ],
+      "target_ids": [
+        "REA-D-editor"
+      ],
+      "term_ids": [
+        "rea-discord-t-0005",
+        "rea-discord-t-0006",
+        "rea-discord-t-0007",
+        "rea-discord-t-0008",
+        "rea-discord-t-0030",
+        "rea-discord-t-0035",
+        "rea-discord-t-0036",
+        "rea-discord-t-0037",
+        "rea-discord-t-0038"
+      ],
+      "entry": true
+    },
+    {
+      "id": "REA-D-CURI-backoff",
+      "family_id": "economics",
+      "question": "How does Discord handle failed collectible requests?",
+      "aliases": [
+        "retry storm",
+        "per item retries",
+        "backoff",
+        "How can failing requests avoid repeatedly hammering the network without blocking unrelated requests?",
+        "How can independent failing requests avoid creating network pressure?",
+        "one item fails repeatedly",
+        "retry a failed product",
+        "shop catalog unavailable"
+      ],
+      "context": "A failed collectible request should not block unrelated items; caller guards consult per-item state.",
+      "question_type": "explanation",
+      "task_scope": "conceptual",
+      "bridge_ids": [
+        "REA-D-BRG-backoff"
+      ],
+      "target_ids": [
+        "REA-D-backoff"
+      ],
+      "term_ids": [
+        "rea-discord-t-0010",
+        "rea-discord-t-0011",
+        "rea-discord-t-0039",
+        "rea-discord-t-0040",
+        "rea-discord-t-0041",
+        "rea-discord-t-0042"
+      ],
+      "entry": true
+    },
+    {
+      "id": "REA-D-CURI-intl",
+      "family_id": "resources",
+      "question": "How does Discord load translations when languages change?",
+      "aliases": [
+        "locale change",
+        "lazy translation",
+        "missing messages",
+        "How can changing language load only the needed text without exposing incomplete translations?",
+        "How can a language change load only needed resources without partially ready state?",
+        "change language without reload",
+        "translations arrive late",
+        "missing translated text"
+      ],
+      "context": "Locale-specific resources load asynchronously; readiness and fallback must be coordinated before rendering translated text.",
+      "question_type": "explanation",
+      "task_scope": "conceptual",
+      "bridge_ids": [
+        "REA-D-BRG-intl"
+      ],
+      "target_ids": [
+        "REA-D-intl"
+      ],
+      "term_ids": [
+        "rea-discord-t-0012",
+        "rea-discord-t-0013",
+        "rea-discord-t-0014",
+        "rea-discord-t-0015",
+        "rea-discord-t-0016",
+        "rea-discord-t-0020",
+        "rea-discord-t-0022",
+        "rea-discord-t-0043",
+        "rea-discord-t-0044",
+        "rea-discord-t-0045",
+        "rea-discord-t-0046"
+      ],
+      "entry": true
+    },
+    {
+      "id": "REA-D-CURI-errors",
+      "family_id": "work",
+      "question": "How does Discord's client distinguish third-party script errors?",
+      "aliases": [
+        "third party exceptions",
+        "noisy console",
+        "error attribution",
+        "How can an app tell which errors were introduced by outside scripts?",
+        "How can software distinguish its own errors from third-party errors?",
+        "extension caused error",
+        "browser add-on exception",
+        "third party errors"
+      ],
+      "context": "A browser extension can introduce exceptions; stack metadata can distinguish outside code from application frames.",
+      "question_type": "explanation",
+      "task_scope": "conceptual",
+      "bridge_ids": [
+        "REA-D-BRG-errors"
+      ],
+      "target_ids": [
+        "REA-D-errors"
+      ],
+      "term_ids": [
+        "rea-discord-t-0017",
+        "rea-discord-t-0018",
+        "rea-discord-t-0019",
+        "rea-discord-t-0029",
+        "rea-discord-t-0047",
+        "rea-discord-t-0048",
+        "rea-discord-t-0049",
+        "rea-discord-t-0050"
+      ],
+      "entry": true
+    },
+    {
+      "id": "REA-D-CURI-gateway",
+      "family_id": "realtime",
+      "question": "How does Discord synchronize real-time client state?",
+      "aliases": [
+        "connection drops",
+        "missed real time messages",
+        "reconnect gateway",
+        "message arrives twice"
+      ],
+      "context": "Prospective chapter: separate gateway event delivery, resume, REST reconciliation and connection state. No specific gateway implementation recovered in the available discovery excerpts; use candidate lexical queries and official gateway documentation to orient a client-side investigation.",
+      "question_type": "explanation",
+      "task_scope": "conceptual",
+      "bridge_ids": [
+        "REA-D-BRG-gateway"
+      ],
+      "target_ids": [
+        "REA-D-gateway"
+      ],
+      "term_ids": [
+        "rea-discord-t-0051",
+        "rea-discord-t-0052",
+        "rea-discord-t-0053",
+        "rea-discord-t-0054",
+        "rea-discord-t-0055",
+        "rea-discord-t-0056",
+        "rea-discord-t-0057"
+      ],
+      "entry": true
+    },
+    {
+      "id": "REA-D-CURI-decode",
+      "family_id": "media",
+      "question": "How does Discord play media across different browsers?",
+      "aliases": [
+        "video will not play",
+        "browser codec",
+        "decode media",
+        "unsupported video"
+      ],
+      "context": "The explored region exposes ogvjsVideoFrameRate, ogvjsAudioSampleRate, _lastFrameDecodeTime, MEDIA_ERR_SRC_NOT_SUPPORTED and WebAssembly. This is likely media-library code; inspect whether and when Discord invokes it. Do not conflate media playback with live call transport.",
+      "question_type": "explanation",
+      "task_scope": "conceptual",
+      "bridge_ids": [
+        "REA-D-BRG-decode"
+      ],
+      "target_ids": [
+        "REA-D-decode"
+      ],
+      "term_ids": [
+        "rea-discord-t-0058",
+        "rea-discord-t-0059",
+        "rea-discord-t-0060",
+        "rea-discord-t-0061",
+        "rea-discord-t-0062",
+        "rea-discord-t-0063"
+      ],
+      "entry": true
+    },
+    {
+      "id": "REA-D-CURI-voice",
+      "family_id": "media",
+      "question": "How does Discord establish voice and screen-sharing sessions?",
+      "aliases": [
+        "voice connection drops",
+        "microphone not working",
+        "share screen",
+        "voice call lag"
+      ],
+      "context": "Prospective territory, not an inspected implementation. Distinguish microphone and camera capture, signaling, transport, codec negotiation and display capture; do not infer voice behavior from the discovered playback library.",
+      "question_type": "explanation",
+      "task_scope": "conceptual",
+      "bridge_ids": [
+        "REA-D-BRG-voice"
+      ],
+      "target_ids": [
+        "REA-D-voice"
+      ],
+      "term_ids": [
+        "rea-discord-t-0064",
+        "rea-discord-t-0065",
+        "rea-discord-t-0066",
+        "rea-discord-t-0067",
+        "rea-discord-t-0068",
+        "rea-discord-t-0069",
+        "rea-discord-t-0070"
+      ],
+      "entry": true
+    },
+    {
+      "id": "REA-D-CURI-moderation",
+      "family_id": "community",
+      "question": "How does Discord represent server moderation and membership state?",
+      "aliases": [
+        "security",
+        "moderate a server",
+        "blocked username",
+        "server join approval",
+        "permissions"
+      ],
+      "context": "Discovery found AUTOMOD_QUARANTINED_USERNAME_OR_GUILD_NICKNAME and getSubmittedGuildJoinRequestTotal in separate regions. They are possible moderation and join-request UI/state leads, not evidence of how permissions are enforced.",
+      "question_type": "explanation",
+      "task_scope": "conceptual",
+      "bridge_ids": [
+        "REA-D-BRG-moderation"
+      ],
+      "target_ids": [
+        "REA-D-moderation"
+      ],
+      "term_ids": [
+        "rea-discord-t-0071",
+        "rea-discord-t-0072",
+        "rea-discord-t-0073",
+        "rea-discord-t-0074",
+        "rea-discord-t-0075",
+        "rea-discord-t-0076"
+      ],
+      "entry": true
+    },
+    {
+      "id": "REA-D-CURI-channels",
+      "family_id": "community",
+      "question": "How does Discord manage channel and thread lifecycles?",
+      "aliases": [
+        "archive a thread",
+        "follow announcement channel",
+        "thread expiration"
+      ],
+      "context": "The discovered autoArchiveDurationHook and CHANNEL_FOLLOWER_STATS_FETCH_* identifiers point toward distinct lifecycle and following mechanisms. Trace actual definitions and separate client controls from server policy.",
+      "question_type": "explanation",
+      "task_scope": "conceptual",
+      "bridge_ids": [
+        "REA-D-BRG-channels"
+      ],
+      "target_ids": [
+        "REA-D-channels"
+      ],
+      "term_ids": [
+        "rea-discord-t-0077",
+        "rea-discord-t-0078",
+        "rea-discord-t-0079",
+        "rea-discord-t-0080",
+        "rea-discord-t-0081"
+      ],
+      "entry": true
+    },
+    {
+      "id": "REA-D-CURI-embedded",
+      "family_id": "activities",
+      "question": "How does Discord host shared activities inside channels?",
+      "aliases": [
+        "play a game together",
+        "embedded game in channel",
+        "pop out activity",
+        "activity discovery"
+      ],
+      "context": "The atlas reveals getEmbeddedActivitiesForLocationIncludingHidden, getSelfEmbeddedActivityForLocation, ACTIVITY_POPOUT_POP_OUT_BUTTON_CLICKED and getAnyStreamForUser. Explore activity discovery, placement and pop-out behavior, without assuming an authorization or sandbox model.",
+      "question_type": "explanation",
+      "task_scope": "conceptual",
+      "bridge_ids": [
+        "REA-D-BRG-embedded"
+      ],
+      "target_ids": [
+        "REA-D-embedded"
+      ],
+      "term_ids": [
+        "rea-discord-t-0082",
+        "rea-discord-t-0083",
+        "rea-discord-t-0084",
+        "rea-discord-t-0085",
+        "rea-discord-t-0086"
+      ],
+      "entry": true
+    },
+    {
+      "id": "REA-D-CURI-animation",
+      "family_id": "activities",
+      "question": "How does Discord render animated interactive content?",
+      "aliases": [
+        "animated sticker",
+        "animation feels slow",
+        "worker draws animation"
+      ],
+      "context": "A discovered region contains setCurrentRawFrameValue, waitForFontsLoaded, _useWebWorker and Worker/Blob lexical motifs. Identify the animation library, rendering scheduler and whether Discord uses worker execution.",
+      "question_type": "explanation",
+      "task_scope": "conceptual",
+      "bridge_ids": [
+        "REA-D-BRG-animation"
+      ],
+      "target_ids": [
+        "REA-D-animation"
+      ],
+      "term_ids": [
+        "rea-discord-t-0087",
+        "rea-discord-t-0088",
+        "rea-discord-t-0089",
+        "rea-discord-t-0090",
+        "rea-discord-t-0091"
+      ],
+      "entry": true
+    },
+    {
+      "id": "REA-D-CURI-checkout",
+      "family_id": "economics",
+      "question": "How does Discord manage payment selection and checkout?",
+      "aliases": [
+        "payment",
+        "billing",
+        "choose a card",
+        "checkout remembers payment method",
+        "subscription purchase"
+      ],
+      "context": "The observed region contains hasAddedPaymentSourceThisSession, hasPaymentSourcesFromCheckoutStore, hasCheckedInitialPaymentSourceRef and checkAndResolveInitialPaymentSourceId. Recover the UI state machine, not payment credentials or private account information. Server-side transaction correctness is outside this evidence.",
+      "question_type": "explanation",
+      "task_scope": "conceptual",
+      "bridge_ids": [
+        "REA-D-BRG-checkout"
+      ],
+      "target_ids": [
+        "REA-D-checkout"
+      ],
+      "term_ids": [
+        "rea-discord-t-0092",
+        "rea-discord-t-0093",
+        "rea-discord-t-0094",
+        "rea-discord-t-0095",
+        "rea-discord-t-0096",
+        "rea-discord-t-0097"
+      ],
+      "entry": true
+    },
+    {
+      "id": "REA-D-CURI-bundles",
+      "family_id": "resources",
+      "question": "How is Discord's web client divided into loadable modules?",
+      "aliases": [
+        "javascript bundles",
+        "find implementation in minified client",
+        "lazy loaded feature"
+      ],
+      "context": "AI Pill's parsed registry recovered 13,976 factories across 1,429 retained assets; the observed consumer 674658, store 590180 and backoff 158390 are useful examples of direct module candidates. Distinguish registry recognition, actual imports and runtime execution. The locale chunk is another example.",
+      "question_type": "explanation",
+      "task_scope": "conceptual",
+      "bridge_ids": [
+        "REA-D-BRG-bundles"
+      ],
+      "target_ids": [
+        "REA-D-bundles"
+      ],
+      "term_ids": [
+        "rea-discord-t-0020",
+        "rea-discord-t-0021",
+        "rea-discord-t-0022",
+        "rea-discord-t-0098",
+        "rea-discord-t-0099",
+        "rea-discord-t-0100",
+        "rea-discord-t-0101"
+      ],
+      "entry": true
     }
   ],
   "sources": [
@@ -597,433 +1044,6 @@
         "id": "work",
         "label": "Diagnostics and operational reliability",
         "description": "Error provenance and evidence for client-side failures."
-      }
-    ],
-    "entries": [
-      {
-        "id": "REA-D-CURI-scroll",
-        "family_id": "render",
-        "question": "How does Discord load and scroll through message history?",
-        "aliases": [
-          "prepend history",
-          "chat scroll jump",
-          "load older messages",
-          "How can older chat messages load without making the messages I am reading jump?",
-          "How can chat history load without making visible messages jump?",
-          "keep my place when loading history",
-          "older messages jump",
-          "prepend chat history"
-        ],
-        "context": "When older messages arrive, preserve the reader's location independently of the fetch frontier.",
-        "question_type": "explanation",
-        "task_scope": "conceptual",
-        "bridge_ids": [
-          "REA-D-BRG-scroll"
-        ],
-        "target_ids": [
-          "REA-D-scroll"
-        ],
-        "term_ids": [
-          "rea-discord-t-0001",
-          "rea-discord-t-0002",
-          "rea-discord-t-0003",
-          "rea-discord-t-0024",
-          "rea-discord-t-0026",
-          "rea-discord-t-0031",
-          "rea-discord-t-0032",
-          "rea-discord-t-0033",
-          "rea-discord-t-0034"
-        ]
-      },
-      {
-        "id": "REA-D-CURI-editor",
-        "family_id": "render",
-        "question": "How does Discord's message editor handle typing and composition?",
-        "aliases": [
-          "native input",
-          "IME composition",
-          "selection",
-          "Why does a rich text editor sometimes allow the browser to type directly and sometimes intercept typing?",
-          "How can an editor retain native input while maintaining a logical document model?",
-          "Japanese keyboard composition",
-          "Chinese IME",
-          "native text editing",
-          "caret moves during typing"
-        ],
-        "context": "The editor must preserve a logical model while allowing native input, especially during composed text and caret changes.",
-        "question_type": "explanation",
-        "task_scope": "conceptual",
-        "bridge_ids": [
-          "REA-D-BRG-editor"
-        ],
-        "target_ids": [
-          "REA-D-editor"
-        ],
-        "term_ids": [
-          "rea-discord-t-0005",
-          "rea-discord-t-0006",
-          "rea-discord-t-0007",
-          "rea-discord-t-0008",
-          "rea-discord-t-0030",
-          "rea-discord-t-0035",
-          "rea-discord-t-0036",
-          "rea-discord-t-0037",
-          "rea-discord-t-0038"
-        ]
-      },
-      {
-        "id": "REA-D-CURI-backoff",
-        "family_id": "economics",
-        "question": "How does Discord handle failed collectible requests?",
-        "aliases": [
-          "retry storm",
-          "per item retries",
-          "backoff",
-          "How can failing requests avoid repeatedly hammering the network without blocking unrelated requests?",
-          "How can independent failing requests avoid creating network pressure?",
-          "one item fails repeatedly",
-          "retry a failed product",
-          "shop catalog unavailable"
-        ],
-        "context": "A failed collectible request should not block unrelated items; caller guards consult per-item state.",
-        "question_type": "explanation",
-        "task_scope": "conceptual",
-        "bridge_ids": [
-          "REA-D-BRG-backoff"
-        ],
-        "target_ids": [
-          "REA-D-backoff"
-        ],
-        "term_ids": [
-          "rea-discord-t-0010",
-          "rea-discord-t-0011",
-          "rea-discord-t-0039",
-          "rea-discord-t-0040",
-          "rea-discord-t-0041",
-          "rea-discord-t-0042"
-        ]
-      },
-      {
-        "id": "REA-D-CURI-intl",
-        "family_id": "resources",
-        "question": "How does Discord load translations when languages change?",
-        "aliases": [
-          "locale change",
-          "lazy translation",
-          "missing messages",
-          "How can changing language load only the needed text without exposing incomplete translations?",
-          "How can a language change load only needed resources without partially ready state?",
-          "change language without reload",
-          "translations arrive late",
-          "missing translated text"
-        ],
-        "context": "Locale-specific resources load asynchronously; readiness and fallback must be coordinated before rendering translated text.",
-        "question_type": "explanation",
-        "task_scope": "conceptual",
-        "bridge_ids": [
-          "REA-D-BRG-intl"
-        ],
-        "target_ids": [
-          "REA-D-intl"
-        ],
-        "term_ids": [
-          "rea-discord-t-0012",
-          "rea-discord-t-0013",
-          "rea-discord-t-0014",
-          "rea-discord-t-0015",
-          "rea-discord-t-0016",
-          "rea-discord-t-0020",
-          "rea-discord-t-0022",
-          "rea-discord-t-0043",
-          "rea-discord-t-0044",
-          "rea-discord-t-0045",
-          "rea-discord-t-0046"
-        ]
-      },
-      {
-        "id": "REA-D-CURI-errors",
-        "family_id": "work",
-        "question": "How does Discord's client distinguish third-party script errors?",
-        "aliases": [
-          "third party exceptions",
-          "noisy console",
-          "error attribution",
-          "How can an app tell which errors were introduced by outside scripts?",
-          "How can software distinguish its own errors from third-party errors?",
-          "extension caused error",
-          "browser add-on exception",
-          "third party errors"
-        ],
-        "context": "A browser extension can introduce exceptions; stack metadata can distinguish outside code from application frames.",
-        "question_type": "explanation",
-        "task_scope": "conceptual",
-        "bridge_ids": [
-          "REA-D-BRG-errors"
-        ],
-        "target_ids": [
-          "REA-D-errors"
-        ],
-        "term_ids": [
-          "rea-discord-t-0017",
-          "rea-discord-t-0018",
-          "rea-discord-t-0019",
-          "rea-discord-t-0029",
-          "rea-discord-t-0047",
-          "rea-discord-t-0048",
-          "rea-discord-t-0049",
-          "rea-discord-t-0050"
-        ]
-      },
-      {
-        "id": "REA-D-CURI-gateway",
-        "family_id": "realtime",
-        "question": "How does Discord synchronize real-time client state?",
-        "aliases": [
-          "connection drops",
-          "missed real time messages",
-          "reconnect gateway",
-          "message arrives twice"
-        ],
-        "context": "Prospective chapter: separate gateway event delivery, resume, REST reconciliation and connection state. No specific gateway implementation recovered in the available discovery excerpts; use candidate lexical queries and official gateway documentation to orient a client-side investigation.",
-        "question_type": "explanation",
-        "task_scope": "conceptual",
-        "bridge_ids": [
-          "REA-D-BRG-gateway"
-        ],
-        "target_ids": [
-          "REA-D-gateway"
-        ],
-        "term_ids": [
-          "rea-discord-t-0051",
-          "rea-discord-t-0052",
-          "rea-discord-t-0053",
-          "rea-discord-t-0054",
-          "rea-discord-t-0055",
-          "rea-discord-t-0056",
-          "rea-discord-t-0057"
-        ]
-      },
-      {
-        "id": "REA-D-CURI-decode",
-        "family_id": "media",
-        "question": "How does Discord play media across different browsers?",
-        "aliases": [
-          "video will not play",
-          "browser codec",
-          "decode media",
-          "unsupported video"
-        ],
-        "context": "The explored region exposes ogvjsVideoFrameRate, ogvjsAudioSampleRate, _lastFrameDecodeTime, MEDIA_ERR_SRC_NOT_SUPPORTED and WebAssembly. This is likely media-library code; inspect whether and when Discord invokes it. Do not conflate media playback with live call transport.",
-        "question_type": "explanation",
-        "task_scope": "conceptual",
-        "bridge_ids": [
-          "REA-D-BRG-decode"
-        ],
-        "target_ids": [
-          "REA-D-decode"
-        ],
-        "term_ids": [
-          "rea-discord-t-0058",
-          "rea-discord-t-0059",
-          "rea-discord-t-0060",
-          "rea-discord-t-0061",
-          "rea-discord-t-0062",
-          "rea-discord-t-0063"
-        ]
-      },
-      {
-        "id": "REA-D-CURI-voice",
-        "family_id": "media",
-        "question": "How does Discord establish voice and screen-sharing sessions?",
-        "aliases": [
-          "voice connection drops",
-          "microphone not working",
-          "share screen",
-          "voice call lag"
-        ],
-        "context": "Prospective territory, not an inspected implementation. Distinguish microphone and camera capture, signaling, transport, codec negotiation and display capture; do not infer voice behavior from the discovered playback library.",
-        "question_type": "explanation",
-        "task_scope": "conceptual",
-        "bridge_ids": [
-          "REA-D-BRG-voice"
-        ],
-        "target_ids": [
-          "REA-D-voice"
-        ],
-        "term_ids": [
-          "rea-discord-t-0064",
-          "rea-discord-t-0065",
-          "rea-discord-t-0066",
-          "rea-discord-t-0067",
-          "rea-discord-t-0068",
-          "rea-discord-t-0069",
-          "rea-discord-t-0070"
-        ]
-      },
-      {
-        "id": "REA-D-CURI-moderation",
-        "family_id": "community",
-        "question": "How does Discord represent server moderation and membership state?",
-        "aliases": [
-          "security",
-          "moderate a server",
-          "blocked username",
-          "server join approval",
-          "permissions"
-        ],
-        "context": "Discovery found AUTOMOD_QUARANTINED_USERNAME_OR_GUILD_NICKNAME and getSubmittedGuildJoinRequestTotal in separate regions. They are possible moderation and join-request UI/state leads, not evidence of how permissions are enforced.",
-        "question_type": "explanation",
-        "task_scope": "conceptual",
-        "bridge_ids": [
-          "REA-D-BRG-moderation"
-        ],
-        "target_ids": [
-          "REA-D-moderation"
-        ],
-        "term_ids": [
-          "rea-discord-t-0071",
-          "rea-discord-t-0072",
-          "rea-discord-t-0073",
-          "rea-discord-t-0074",
-          "rea-discord-t-0075",
-          "rea-discord-t-0076"
-        ]
-      },
-      {
-        "id": "REA-D-CURI-channels",
-        "family_id": "community",
-        "question": "How does Discord manage channel and thread lifecycles?",
-        "aliases": [
-          "archive a thread",
-          "follow announcement channel",
-          "thread expiration"
-        ],
-        "context": "The discovered autoArchiveDurationHook and CHANNEL_FOLLOWER_STATS_FETCH_* identifiers point toward distinct lifecycle and following mechanisms. Trace actual definitions and separate client controls from server policy.",
-        "question_type": "explanation",
-        "task_scope": "conceptual",
-        "bridge_ids": [
-          "REA-D-BRG-channels"
-        ],
-        "target_ids": [
-          "REA-D-channels"
-        ],
-        "term_ids": [
-          "rea-discord-t-0077",
-          "rea-discord-t-0078",
-          "rea-discord-t-0079",
-          "rea-discord-t-0080",
-          "rea-discord-t-0081"
-        ]
-      },
-      {
-        "id": "REA-D-CURI-embedded",
-        "family_id": "activities",
-        "question": "How does Discord host shared activities inside channels?",
-        "aliases": [
-          "play a game together",
-          "embedded game in channel",
-          "pop out activity",
-          "activity discovery"
-        ],
-        "context": "The atlas reveals getEmbeddedActivitiesForLocationIncludingHidden, getSelfEmbeddedActivityForLocation, ACTIVITY_POPOUT_POP_OUT_BUTTON_CLICKED and getAnyStreamForUser. Explore activity discovery, placement and pop-out behavior, without assuming an authorization or sandbox model.",
-        "question_type": "explanation",
-        "task_scope": "conceptual",
-        "bridge_ids": [
-          "REA-D-BRG-embedded"
-        ],
-        "target_ids": [
-          "REA-D-embedded"
-        ],
-        "term_ids": [
-          "rea-discord-t-0082",
-          "rea-discord-t-0083",
-          "rea-discord-t-0084",
-          "rea-discord-t-0085",
-          "rea-discord-t-0086"
-        ]
-      },
-      {
-        "id": "REA-D-CURI-animation",
-        "family_id": "activities",
-        "question": "How does Discord render animated interactive content?",
-        "aliases": [
-          "animated sticker",
-          "animation feels slow",
-          "worker draws animation"
-        ],
-        "context": "A discovered region contains setCurrentRawFrameValue, waitForFontsLoaded, _useWebWorker and Worker/Blob lexical motifs. Identify the animation library, rendering scheduler and whether Discord uses worker execution.",
-        "question_type": "explanation",
-        "task_scope": "conceptual",
-        "bridge_ids": [
-          "REA-D-BRG-animation"
-        ],
-        "target_ids": [
-          "REA-D-animation"
-        ],
-        "term_ids": [
-          "rea-discord-t-0087",
-          "rea-discord-t-0088",
-          "rea-discord-t-0089",
-          "rea-discord-t-0090",
-          "rea-discord-t-0091"
-        ]
-      },
-      {
-        "id": "REA-D-CURI-checkout",
-        "family_id": "economics",
-        "question": "How does Discord manage payment selection and checkout?",
-        "aliases": [
-          "payment",
-          "billing",
-          "choose a card",
-          "checkout remembers payment method",
-          "subscription purchase"
-        ],
-        "context": "The observed region contains hasAddedPaymentSourceThisSession, hasPaymentSourcesFromCheckoutStore, hasCheckedInitialPaymentSourceRef and checkAndResolveInitialPaymentSourceId. Recover the UI state machine, not payment credentials or private account information. Server-side transaction correctness is outside this evidence.",
-        "question_type": "explanation",
-        "task_scope": "conceptual",
-        "bridge_ids": [
-          "REA-D-BRG-checkout"
-        ],
-        "target_ids": [
-          "REA-D-checkout"
-        ],
-        "term_ids": [
-          "rea-discord-t-0092",
-          "rea-discord-t-0093",
-          "rea-discord-t-0094",
-          "rea-discord-t-0095",
-          "rea-discord-t-0096",
-          "rea-discord-t-0097"
-        ]
-      },
-      {
-        "id": "REA-D-CURI-bundles",
-        "family_id": "resources",
-        "question": "How is Discord's web client divided into loadable modules?",
-        "aliases": [
-          "javascript bundles",
-          "find implementation in minified client",
-          "lazy loaded feature"
-        ],
-        "context": "AI Pill's parsed registry recovered 13,976 factories across 1,429 retained assets; the observed consumer 674658, store 590180 and backoff 158390 are useful examples of direct module candidates. Distinguish registry recognition, actual imports and runtime execution. The locale chunk is another example.",
-        "question_type": "explanation",
-        "task_scope": "conceptual",
-        "bridge_ids": [
-          "REA-D-BRG-bundles"
-        ],
-        "target_ids": [
-          "REA-D-bundles"
-        ],
-        "term_ids": [
-          "rea-discord-t-0020",
-          "rea-discord-t-0021",
-          "rea-discord-t-0022",
-          "rea-discord-t-0098",
-          "rea-discord-t-0099",
-          "rea-discord-t-0100",
-          "rea-discord-t-0101"
-        ]
       }
     ]
   },
@@ -1375,10 +1395,6 @@
         "REA-D-scroll",
         "REA-D-editor"
       ],
-      "parent_overrides": {
-        "REA-D-scroll": "REA-discord-render",
-        "REA-D-editor": "REA-discord-render"
-      },
       "entry_ids": [
         "REA-D-CURI-scroll",
         "REA-D-CURI-editor"
@@ -1414,9 +1430,6 @@
         "REA-discord-realtime",
         "REA-D-gateway"
       ],
-      "parent_overrides": {
-        "REA-D-gateway": "REA-discord-realtime"
-      },
       "entry_ids": [
         "REA-D-CURI-gateway"
       ],
@@ -1441,10 +1454,6 @@
         "REA-D-decode",
         "REA-D-voice"
       ],
-      "parent_overrides": {
-        "REA-D-decode": "REA-discord-media",
-        "REA-D-voice": "REA-discord-media"
-      },
       "entry_ids": [
         "REA-D-CURI-decode",
         "REA-D-CURI-voice"
@@ -1476,10 +1485,6 @@
         "REA-D-moderation",
         "REA-D-channels"
       ],
-      "parent_overrides": {
-        "REA-D-moderation": "REA-discord-community",
-        "REA-D-channels": "REA-discord-community"
-      },
       "entry_ids": [
         "REA-D-CURI-moderation",
         "REA-D-CURI-channels"
@@ -1509,10 +1514,6 @@
         "REA-D-embedded",
         "REA-D-animation"
       ],
-      "parent_overrides": {
-        "REA-D-embedded": "REA-discord-activities",
-        "REA-D-animation": "REA-discord-activities"
-      },
       "entry_ids": [
         "REA-D-CURI-embedded",
         "REA-D-CURI-animation"
@@ -1541,10 +1542,6 @@
         "REA-D-backoff",
         "REA-D-checkout"
       ],
-      "parent_overrides": {
-        "REA-D-backoff": "REA-discord-economics",
-        "REA-D-checkout": "REA-discord-economics"
-      },
       "entry_ids": [
         "REA-D-CURI-backoff",
         "REA-D-CURI-checkout"
@@ -1575,10 +1572,6 @@
         "REA-D-intl",
         "REA-D-bundles"
       ],
-      "parent_overrides": {
-        "REA-D-intl": "REA-discord-resources",
-        "REA-D-bundles": "REA-discord-resources"
-      },
       "entry_ids": [
         "REA-D-CURI-intl",
         "REA-D-CURI-bundles"
@@ -1612,9 +1605,6 @@
         "REA-discord-work",
         "REA-D-errors"
       ],
-      "parent_overrides": {
-        "REA-D-errors": "REA-discord-work"
-      },
       "entry_ids": [
         "REA-D-CURI-errors"
       ],

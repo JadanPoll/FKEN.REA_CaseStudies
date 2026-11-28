@@ -86,31 +86,7 @@
       ],
       "qualification": "List/paragraph implementations only partially inspected; runtime savings unmeasured.",
       "certificate": {
-        "status": "static_source_inspected",
-        "references": [
-          {
-            "source_id": "C-markdown",
-            "section": "shared-31-k46qfpBX.js",
-            "offsets": {
-              "start": 173000,
-              "end": 179000,
-              "unit": "UTF-16",
-              "end_exclusive": true
-            },
-            "role": "Static inspected source; not runtime proof"
-          },
-          {
-            "source_id": "C-markdown",
-            "section": "shared-31-k46qfpBX.js",
-            "offsets": {
-              "start": 183500,
-              "end": 189500,
-              "unit": "UTF-16",
-              "end_exclusive": true
-            },
-            "role": "Static inspected source; not runtime proof"
-          }
-        ]
+        "status": "static_source_inspected"
       },
       "evidence_run_ids": [
         "C-read"
@@ -131,6 +107,32 @@
         "rea-claude-t-0038",
         "rea-claude-t-0039",
         "rea-claude-t-0040"
+      ],
+      "references": [
+        {
+          "source_id": "C-markdown",
+          "section": "shared-31-k46qfpBX.js",
+          "offsets": {
+            "start": 173000,
+            "end": 179000,
+            "unit": "UTF-16",
+            "end_exclusive": true
+          },
+          "role": "Static inspected source; not runtime proof",
+          "kind": "certificate"
+        },
+        {
+          "source_id": "C-markdown",
+          "section": "shared-31-k46qfpBX.js",
+          "offsets": {
+            "start": 183500,
+            "end": 189500,
+            "unit": "UTF-16",
+            "end_exclusive": true
+          },
+          "role": "Static inspected source; not runtime proof",
+          "kind": "certificate"
+        }
       ]
     },
     {
@@ -146,20 +148,7 @@
       ],
       "qualification": "Vendor code; upstream attribution and transfer to custom canvas not verified.",
       "certificate": {
-        "status": "static_source_inspected",
-        "references": [
-          {
-            "source_id": "C-scroll",
-            "section": "vendor-frame-BVlhyxBh.js",
-            "offsets": {
-              "start": 259000,
-              "end": 265500,
-              "unit": "UTF-16",
-              "end_exclusive": true
-            },
-            "role": "Static inspected source; not runtime proof"
-          }
-        ]
+        "status": "static_source_inspected"
       },
       "evidence_run_ids": [
         "C-read"
@@ -179,6 +168,20 @@
         "rea-claude-t-0042",
         "rea-claude-t-0043",
         "rea-claude-t-0044"
+      ],
+      "references": [
+        {
+          "source_id": "C-scroll",
+          "section": "vendor-frame-BVlhyxBh.js",
+          "offsets": {
+            "start": 259000,
+            "end": 265500,
+            "unit": "UTF-16",
+            "end_exclusive": true
+          },
+          "role": "Static inspected source; not runtime proof",
+          "kind": "certificate"
+        }
       ]
     },
     {
@@ -194,31 +197,7 @@
       ],
       "qualification": "Helpers and runtime behavior not fully examined.",
       "certificate": {
-        "status": "static_source_inspected",
-        "references": [
-          {
-            "source_id": "C-store",
-            "section": "shared-l-p-m-w-8-CFELbFb2.js",
-            "offsets": {
-              "start": 173000,
-              "end": 181000,
-              "unit": "UTF-16",
-              "end_exclusive": true
-            },
-            "role": "Static inspected source; not runtime proof"
-          },
-          {
-            "source_id": "C-store",
-            "section": "shared-l-p-m-w-8-CFELbFb2.js",
-            "offsets": {
-              "start": 185000,
-              "end": 192000,
-              "unit": "UTF-16",
-              "end_exclusive": true
-            },
-            "role": "Static inspected source; not runtime proof"
-          }
-        ]
+        "status": "static_source_inspected"
       },
       "evidence_run_ids": [
         "C-read"
@@ -234,6 +213,32 @@
         "rea-claude-t-0046",
         "rea-claude-t-0047",
         "rea-claude-t-0048"
+      ],
+      "references": [
+        {
+          "source_id": "C-store",
+          "section": "shared-l-p-m-w-8-CFELbFb2.js",
+          "offsets": {
+            "start": 173000,
+            "end": 181000,
+            "unit": "UTF-16",
+            "end_exclusive": true
+          },
+          "role": "Static inspected source; not runtime proof",
+          "kind": "certificate"
+        },
+        {
+          "source_id": "C-store",
+          "section": "shared-l-p-m-w-8-CFELbFb2.js",
+          "offsets": {
+            "start": 185000,
+            "end": 192000,
+            "unit": "UTF-16",
+            "end_exclusive": true
+          },
+          "role": "Static inspected source; not runtime proof",
+          "kind": "certificate"
+        }
       ]
     },
     {
@@ -249,31 +254,7 @@
       ],
       "qualification": "Demo illustrates invariant rather than exact product implementation.",
       "certificate": {
-        "status": "static_source_inspected",
-        "references": [
-          {
-            "source_id": "C-settings",
-            "section": "shared-l-p-m-w-3-Ba6-SV97.js",
-            "offsets": {
-              "start": 258000,
-              "end": 264000,
-              "unit": "UTF-16",
-              "end_exclusive": true
-            },
-            "role": "Static inspected source; not runtime proof"
-          },
-          {
-            "source_id": "C-settings",
-            "section": "shared-l-p-m-w-3-Ba6-SV97.js",
-            "offsets": {
-              "start": 105500,
-              "end": 110500,
-              "unit": "UTF-16",
-              "end_exclusive": true
-            },
-            "role": "Static inspected source; not runtime proof"
-          }
-        ]
+        "status": "static_source_inspected"
       },
       "evidence_run_ids": [
         "C-read"
@@ -291,6 +272,32 @@
         "rea-claude-t-0049",
         "rea-claude-t-0050",
         "rea-claude-t-0051"
+      ],
+      "references": [
+        {
+          "source_id": "C-settings",
+          "section": "shared-l-p-m-w-3-Ba6-SV97.js",
+          "offsets": {
+            "start": 258000,
+            "end": 264000,
+            "unit": "UTF-16",
+            "end_exclusive": true
+          },
+          "role": "Static inspected source; not runtime proof",
+          "kind": "certificate"
+        },
+        {
+          "source_id": "C-settings",
+          "section": "shared-l-p-m-w-3-Ba6-SV97.js",
+          "offsets": {
+            "start": 105500,
+            "end": 110500,
+            "unit": "UTF-16",
+            "end_exclusive": true
+          },
+          "role": "Static inspected source; not runtime proof",
+          "kind": "certificate"
+        }
       ]
     },
     {
@@ -306,31 +313,7 @@
       ],
       "qualification": "Backend semantics unverified; removing provisional status is not necessarily deleting a session.",
       "certificate": {
-        "status": "static_source_inspected",
-        "references": [
-          {
-            "source_id": "C-settings",
-            "section": "shared-l-p-m-w-3-Ba6-SV97.js",
-            "offsets": {
-              "start": 258000,
-              "end": 264000,
-              "unit": "UTF-16",
-              "end_exclusive": true
-            },
-            "role": "Static inspected source; not runtime proof"
-          },
-          {
-            "source_id": "C-settings",
-            "section": "shared-l-p-m-w-3-Ba6-SV97.js",
-            "offsets": {
-              "start": 105500,
-              "end": 110500,
-              "unit": "UTF-16",
-              "end_exclusive": true
-            },
-            "role": "Static inspected source; not runtime proof"
-          }
-        ]
+        "status": "static_source_inspected"
       },
       "evidence_run_ids": [
         "C-read"
@@ -342,6 +325,32 @@
         "rea-claude-t-0052",
         "rea-claude-t-0053",
         "rea-claude-t-0054"
+      ],
+      "references": [
+        {
+          "source_id": "C-settings",
+          "section": "shared-l-p-m-w-3-Ba6-SV97.js",
+          "offsets": {
+            "start": 258000,
+            "end": 264000,
+            "unit": "UTF-16",
+            "end_exclusive": true
+          },
+          "role": "Static inspected source; not runtime proof",
+          "kind": "certificate"
+        },
+        {
+          "source_id": "C-settings",
+          "section": "shared-l-p-m-w-3-Ba6-SV97.js",
+          "offsets": {
+            "start": 105500,
+            "end": 110500,
+            "unit": "UTF-16",
+            "end_exclusive": true
+          },
+          "role": "Static inspected source; not runtime proof",
+          "kind": "certificate"
+        }
       ]
     },
     {
@@ -357,20 +366,7 @@
       ],
       "qualification": "Parent scheduling, input transfer and backpressure not inspected.",
       "certificate": {
-        "status": "static_source_inspected",
-        "references": [
-          {
-            "source_id": "C-worker",
-            "section": "completionGzipWorker-Q_JtDKxH.js",
-            "offsets": {
-              "start": 0,
-              "end": 591,
-              "unit": "UTF-16",
-              "end_exclusive": true
-            },
-            "role": "Static inspected source; not runtime proof"
-          }
-        ]
+        "status": "static_source_inspected"
       },
       "evidence_run_ids": [
         "C-discover"
@@ -384,6 +380,20 @@
         "rea-claude-t-0055",
         "rea-claude-t-0056",
         "rea-claude-t-0057"
+      ],
+      "references": [
+        {
+          "source_id": "C-worker",
+          "section": "completionGzipWorker-Q_JtDKxH.js",
+          "offsets": {
+            "start": 0,
+            "end": 591,
+            "unit": "UTF-16",
+            "end_exclusive": true
+          },
+          "role": "Static inspected source; not runtime proof",
+          "kind": "certificate"
+        }
       ]
     },
     {
@@ -399,20 +409,7 @@
       ],
       "qualification": "Heuristic decomposition; browser support varies, no measured product performance.",
       "certificate": {
-        "status": "static_source_inspected",
-        "references": [
-          {
-            "source_id": "C-perf",
-            "section": "cca471d3a-C4dKEi_-.js",
-            "offsets": {
-              "start": 31000,
-              "end": 35500,
-              "unit": "UTF-16",
-              "end_exclusive": true
-            },
-            "role": "Static inspected source; not runtime proof"
-          }
-        ]
+        "status": "static_source_inspected"
       },
       "evidence_run_ids": [
         "C-read"
@@ -425,6 +422,20 @@
         "rea-claude-t-0059",
         "rea-claude-t-0060",
         "rea-claude-t-0061"
+      ],
+      "references": [
+        {
+          "source_id": "C-perf",
+          "section": "cca471d3a-C4dKEi_-.js",
+          "offsets": {
+            "start": 31000,
+            "end": 35500,
+            "unit": "UTF-16",
+            "end_exclusive": true
+          },
+          "role": "Static inspected source; not runtime proof",
+          "kind": "certificate"
+        }
       ]
     },
     {
@@ -615,6 +626,511 @@
         "C-atlas",
         "C-next-billing"
       ]
+    },
+    {
+      "id": "REA-C-CURI-markdown",
+      "family_id": "render",
+      "question": "How does Claude render a streaming response?",
+      "aliases": [
+        "streaming table",
+        "growing code block",
+        "markdown rendering",
+        "Why does a long streamed response not need to be rendered from scratch every time?",
+        "Can streaming Markdown grow without reparsing everything?",
+        "stable prefix",
+        "partially written table",
+        "unfinished code fence",
+        "reuse parsed rows"
+      ],
+      "context": "A response arrives one piece at a time; the existing document must remain correct while an incomplete block changes.",
+      "question_type": "explanation",
+      "task_scope": "conceptual",
+      "bridge_ids": [
+        "REA-C-BRG-markdown"
+      ],
+      "target_ids": [
+        "REA-C-markdown"
+      ],
+      "term_ids": [
+        "rea-claude-t-0001",
+        "rea-claude-t-0002",
+        "rea-claude-t-0003",
+        "rea-claude-t-0004",
+        "rea-claude-t-0005",
+        "rea-claude-t-0033",
+        "rea-claude-t-0037",
+        "rea-claude-t-0038",
+        "rea-claude-t-0039",
+        "rea-claude-t-0040"
+      ],
+      "entry": true
+    },
+    {
+      "id": "REA-C-CURI-scroll",
+      "family_id": "render",
+      "question": "How does Claude keep a growing conversation scrollable on iOS?",
+      "aliases": [
+        "iPad scroll interruption",
+        "changing row height",
+        "momentum scrolling",
+        "Why does my list jump or stop moving when new content arrives during a swipe?",
+        "Why can correcting scroll position during a gesture make scrolling worse?",
+        "scroll jumps while touching",
+        "finger swipes list",
+        "page moves when reply grows",
+        "scroll position drifts"
+      ],
+      "context": "A growing transcript or changing item height can move the viewport during a finger gesture; distinguish momentum from programmatic correction.",
+      "question_type": "explanation",
+      "task_scope": "conceptual",
+      "bridge_ids": [
+        "REA-C-BRG-scroll"
+      ],
+      "target_ids": [
+        "REA-C-scroll"
+      ],
+      "term_ids": [
+        "rea-claude-t-0006",
+        "rea-claude-t-0007",
+        "rea-claude-t-0008",
+        "rea-claude-t-0009",
+        "rea-claude-t-0010",
+        "rea-claude-t-0041",
+        "rea-claude-t-0042",
+        "rea-claude-t-0043",
+        "rea-claude-t-0044"
+      ],
+      "entry": true
+    },
+    {
+      "id": "REA-C-CURI-persist",
+      "family_id": "state",
+      "question": "How does Claude preserve unsent conversation drafts?",
+      "aliases": [
+        "stale draft",
+        "multiple tabs",
+        "failed save retry",
+        "How do I stop a late restored draft from overwriting what I just typed?",
+        "What if a delayed storage read arrives after a user has edited a draft?",
+        "old text reappears after reload",
+        "typed draft in two tabs",
+        "draft overwritten after reopening"
+      ],
+      "context": "Unsent text may be restored after a reload or edited in another tab; a slow read must not overwrite newer intent.",
+      "question_type": "explanation",
+      "task_scope": "conceptual",
+      "bridge_ids": [
+        "REA-C-BRG-persist"
+      ],
+      "target_ids": [
+        "REA-C-persist"
+      ],
+      "term_ids": [
+        "rea-claude-t-0011",
+        "rea-claude-t-0012",
+        "rea-claude-t-0013",
+        "rea-claude-t-0030",
+        "rea-claude-t-0034",
+        "rea-claude-t-0035",
+        "rea-claude-t-0045",
+        "rea-claude-t-0046",
+        "rea-claude-t-0047",
+        "rea-claude-t-0048"
+      ],
+      "entry": true
+    },
+    {
+      "id": "REA-C-CURI-optimistic",
+      "family_id": "state",
+      "question": "How does Claude save settings without losing newer edits?",
+      "aliases": [
+        "optimistic UI",
+        "concurrent saves",
+        "How can settings feel instant without a failed save undoing newer changes?",
+        "Can an earlier failed save undo a later successful edit?",
+        "failed save erases another setting",
+        "preferences revert after later edit"
+      ],
+      "context": "An earlier failed save arrives after another setting has succeeded; rollback should not erase the later successful change.",
+      "question_type": "explanation",
+      "task_scope": "conceptual",
+      "bridge_ids": [
+        "REA-C-BRG-optimistic"
+      ],
+      "target_ids": [
+        "REA-C-optimistic"
+      ],
+      "term_ids": [
+        "rea-claude-t-0014",
+        "rea-claude-t-0015",
+        "rea-claude-t-0016",
+        "rea-claude-t-0036",
+        "rea-claude-t-0049",
+        "rea-claude-t-0050",
+        "rea-claude-t-0051"
+      ],
+      "entry": true
+    },
+    {
+      "id": "REA-C-CURI-provisional",
+      "family_id": "state",
+      "question": "How does Claude keep track of local sessions?",
+      "aliases": [
+        "missing device",
+        "session listing",
+        "not found",
+        "Why might a previously known session temporarily disappear?",
+        "If a remembered session is missing from a listing, does it no longer exist?",
+        "missing local session",
+        "device vanished from list",
+        "session not yet loaded"
+      ],
+      "context": "A remembered session may be absent from an incomplete listing; distinguish confirmed deletion from loading and temporary unavailability.",
+      "question_type": "explanation",
+      "task_scope": "conceptual",
+      "bridge_ids": [
+        "REA-C-BRG-provisional"
+      ],
+      "target_ids": [
+        "REA-C-provisional"
+      ],
+      "term_ids": [
+        "rea-claude-t-0017",
+        "rea-claude-t-0018",
+        "rea-claude-t-0019",
+        "rea-claude-t-0052",
+        "rea-claude-t-0053",
+        "rea-claude-t-0054"
+      ],
+      "entry": true
+    },
+    {
+      "id": "REA-C-CURI-worker",
+      "family_id": "delivery",
+      "question": "How does Claude compress completion data in the browser?",
+      "aliases": [
+        "compress bytes",
+        "worker communication",
+        "How can I move compression work off the main thread cheaply?",
+        "Can a worker compress bytes without copying its output?",
+        "browser compression off main thread",
+        "gzip worker",
+        "compress bytes without copying"
+      ],
+      "context": "Compression can run in a worker using native browser streams, with a request ID, byte transfer and timing result.",
+      "question_type": "explanation",
+      "task_scope": "conceptual",
+      "bridge_ids": [
+        "REA-C-BRG-worker"
+      ],
+      "target_ids": [
+        "REA-C-worker"
+      ],
+      "term_ids": [
+        "rea-claude-t-0020",
+        "rea-claude-t-0021",
+        "rea-claude-t-0022",
+        "rea-claude-t-0031",
+        "rea-claude-t-0032",
+        "rea-claude-t-0055",
+        "rea-claude-t-0056",
+        "rea-claude-t-0057"
+      ],
+      "entry": true
+    },
+    {
+      "id": "REA-C-CURI-latency",
+      "family_id": "work",
+      "question": "How does Claude diagnose a slow chat interface?",
+      "aliases": [
+        "slow interaction",
+        "paint delay",
+        "long animation frame",
+        "What is actually making a click feel slow?",
+        "How can we distinguish slow JavaScript from waiting for paint?",
+        "click delay",
+        "slow click response",
+        "page feels sluggish",
+        "script versus paint"
+      ],
+      "context": "A click may be slow because of JavaScript, waiting for an animation frame or rendering work; separate these causes.",
+      "question_type": "explanation",
+      "task_scope": "conceptual",
+      "bridge_ids": [
+        "REA-C-BRG-latency"
+      ],
+      "target_ids": [
+        "REA-C-latency"
+      ],
+      "term_ids": [
+        "rea-claude-t-0023",
+        "rea-claude-t-0024",
+        "rea-claude-t-0025",
+        "rea-claude-t-0058",
+        "rea-claude-t-0059",
+        "rea-claude-t-0060",
+        "rea-claude-t-0061"
+      ],
+      "entry": true
+    },
+    {
+      "id": "REA-C-CURI-branches",
+      "family_id": "conversation",
+      "question": "How are Claude conversations represented and branched?",
+      "aliases": [
+        "conversation history branches",
+        "edit earlier prompt",
+        "switch generated response"
+      ],
+      "context": "current_leaf_message_uuid and LATEST_ASSISTANT_OUTPUT_KIND_ occur in the discovery atlas. Investigate identity, parent/child relationships, editing and regeneration; the representation itself has not been inspected.",
+      "question_type": "explanation",
+      "task_scope": "conceptual",
+      "bridge_ids": [
+        "REA-C-BRG-branches"
+      ],
+      "target_ids": [
+        "REA-C-branches"
+      ],
+      "term_ids": [
+        "rea-claude-t-0062",
+        "rea-claude-t-0063",
+        "rea-claude-t-0064",
+        "rea-claude-t-0065",
+        "rea-claude-t-0066"
+      ],
+      "entry": true
+    },
+    {
+      "id": "REA-C-CURI-network",
+      "family_id": "delivery",
+      "question": "How does Claude recover interrupted requests and streamed responses?",
+      "aliases": [
+        "reply stops midstream",
+        "connection drops during response",
+        "cancel a request"
+      ],
+      "context": "The atlas contains first_online_change_after_failure_type, first_online_change_after_failure_ms and AbortController near fetch. These are clues to client-side failure classification, cancellation and recovery—not a proven streaming resume protocol.",
+      "question_type": "explanation",
+      "task_scope": "conceptual",
+      "bridge_ids": [
+        "REA-C-BRG-network"
+      ],
+      "target_ids": [
+        "REA-C-network"
+      ],
+      "term_ids": [
+        "rea-claude-t-0067",
+        "rea-claude-t-0068",
+        "rea-claude-t-0069",
+        "rea-claude-t-0070",
+        "rea-claude-t-0071",
+        "rea-claude-t-0072"
+      ],
+      "entry": true
+    },
+    {
+      "id": "REA-C-CURI-voice",
+      "family_id": "media",
+      "question": "How does Claude establish and recover a voice conversation?",
+      "aliases": [
+        "voice reconnect",
+        "mic not ready",
+        "voice call drops",
+        "audio connection silent"
+      ],
+      "context": "Search found voice_web_no_mic_preconnect_bail alongside webRtcRedialAfterSilence, webRtcSessionRolloverOff and media/socket silence limits. Distinguish microphone permission/track readiness, transport setup and media liveness before interpreting these names.",
+      "question_type": "explanation",
+      "task_scope": "conceptual",
+      "bridge_ids": [
+        "REA-C-BRG-voice"
+      ],
+      "target_ids": [
+        "REA-C-voice"
+      ],
+      "term_ids": [
+        "rea-claude-t-0026",
+        "rea-claude-t-0073",
+        "rea-claude-t-0074",
+        "rea-claude-t-0075",
+        "rea-claude-t-0076",
+        "rea-claude-t-0077"
+      ],
+      "entry": true
+    },
+    {
+      "id": "REA-C-CURI-audio-clock",
+      "family_id": "media",
+      "question": "How does Claude detect audio timing problems?",
+      "aliases": [
+        "voice sound stutters",
+        "audio drifts",
+        "playback buffer runs dry",
+        "microphone sample timing"
+      ],
+      "context": "Search found capture_clock_mismatch_deliveries_per_sec, sample-rate changes, frames per delivery, output latency and playback underrun metrics. The actual clock model and corrective policy remain open.",
+      "question_type": "explanation",
+      "task_scope": "conceptual",
+      "bridge_ids": [
+        "REA-C-BRG-audio-clock"
+      ],
+      "target_ids": [
+        "REA-C-audio-clock"
+      ],
+      "term_ids": [
+        "rea-claude-t-0027",
+        "rea-claude-t-0028",
+        "rea-claude-t-0078",
+        "rea-claude-t-0079",
+        "rea-claude-t-0080",
+        "rea-claude-t-0081"
+      ],
+      "entry": true
+    },
+    {
+      "id": "REA-C-CURI-attachments",
+      "family_id": "media",
+      "question": "How does Claude prepare and queue attachments?",
+      "aliases": [
+        "upload pdf",
+        "large document rejected",
+        "file processing"
+      ],
+      "context": "The discovery atlas exposes file_kept_over_page_limit_direct, file_kept_after_conversion_page_limit and file_kept_after_blank_text. These are clues to admission/conversion decisions; inspect their callers and distinguish local policy from server validation.",
+      "question_type": "explanation",
+      "task_scope": "conceptual",
+      "bridge_ids": [
+        "REA-C-BRG-attachments"
+      ],
+      "target_ids": [
+        "REA-C-attachments"
+      ],
+      "term_ids": [
+        "rea-claude-t-0082",
+        "rea-claude-t-0083",
+        "rea-claude-t-0084",
+        "rea-claude-t-0085",
+        "rea-claude-t-0086",
+        "rea-claude-t-0087"
+      ],
+      "entry": true
+    },
+    {
+      "id": "REA-C-CURI-tool-consent",
+      "family_id": "tools",
+      "question": "How does Claude manage tool calls and user approval?",
+      "aliases": [
+        "allow a tool",
+        "connector asks permission",
+        "tool execution security",
+        "tool call results"
+      ],
+      "context": "Atlas identifiers include toolUseResultPresent, preceding_tool_use_ids, submitToolApproval, sensitive_mcps_per_call_consent and tool_approval_default_always_allow. Inspect the presentation of tool lifecycle and the approval boundary; no server-side enforcement claim.",
+      "question_type": "explanation",
+      "task_scope": "conceptual",
+      "bridge_ids": [
+        "REA-C-BRG-tool-consent"
+      ],
+      "target_ids": [
+        "REA-C-tool-consent"
+      ],
+      "term_ids": [
+        "rea-claude-t-0088",
+        "rea-claude-t-0089",
+        "rea-claude-t-0090",
+        "rea-claude-t-0091",
+        "rea-claude-t-0092",
+        "rea-claude-t-0093",
+        "rea-claude-t-0094"
+      ],
+      "entry": true
+    },
+    {
+      "id": "REA-C-CURI-artifacts",
+      "family_id": "tools",
+      "question": "How does Claude present interactive artifacts and tool interfaces?",
+      "aliases": [
+        "generated interactive app",
+        "tool renders interface",
+        "artifact permissions"
+      ],
+      "context": "Atlas contains tool_cell_artifact_designed_approval, McpAppViewAskPrompt and anyConsentPromptLive. These indicate candidate UI boundaries, not a verified sandbox contract. Investigate how content is handed off and how interaction/permission state is represented.",
+      "question_type": "explanation",
+      "task_scope": "conceptual",
+      "bridge_ids": [
+        "REA-C-BRG-artifacts"
+      ],
+      "target_ids": [
+        "REA-C-artifacts"
+      ],
+      "term_ids": [
+        "rea-claude-t-0095",
+        "rea-claude-t-0096",
+        "rea-claude-t-0097",
+        "rea-claude-t-0098",
+        "rea-claude-t-0099"
+      ],
+      "entry": true
+    },
+    {
+      "id": "REA-C-CURI-account",
+      "family_id": "identity",
+      "question": "How does Claude keep drafts separate across accounts and private conversations?",
+      "aliases": [
+        "security",
+        "privacy",
+        "switch accounts",
+        "private conversation draft",
+        "old account data appears"
+      ],
+      "context": "Search found draftHeldForSessionMismatch with accountSwitchGen, crossedAccount and isIncognitoDraftIsolated. The atlas additionally exposes disableWritesUntilReload and bootstrap_eager_stale_identity. Determine what data is cleared, retained or write-blocked; do not infer actual privacy guarantees from names.",
+      "question_type": "explanation",
+      "task_scope": "conceptual",
+      "bridge_ids": [
+        "REA-C-BRG-account"
+      ],
+      "target_ids": [
+        "REA-C-account"
+      ],
+      "term_ids": [
+        "rea-claude-t-0100",
+        "rea-claude-t-0101",
+        "rea-claude-t-0102",
+        "rea-claude-t-0045",
+        "rea-claude-t-0018",
+        "rea-claude-t-0103",
+        "rea-claude-t-0047"
+      ],
+      "entry": true
+    },
+    {
+      "id": "REA-C-CURI-billing",
+      "family_id": "economics",
+      "question": "How does Claude expose usage limits and additional spending?",
+      "aliases": [
+        "payment",
+        "billing",
+        "run out of usage",
+        "spending cap",
+        "credits"
+      ],
+      "context": "The atlas contains claudified_extra_usage_no_default_spend_limit, creditsOnlyModelOff, askAdminHigherLimit and MobileOveragesPaymentSetupModal. These are leads to UI and policy distinctions, not a statement of pricing, current entitlement, or billing enforcement.",
+      "question_type": "explanation",
+      "task_scope": "conceptual",
+      "bridge_ids": [
+        "REA-C-BRG-billing"
+      ],
+      "target_ids": [
+        "REA-C-billing"
+      ],
+      "term_ids": [
+        "rea-claude-t-0104",
+        "rea-claude-t-0105",
+        "rea-claude-t-0106",
+        "rea-claude-t-0107",
+        "rea-claude-t-0108",
+        "rea-claude-t-0109"
+      ],
+      "entry": true
     }
   ],
   "sources": [
@@ -723,497 +1239,6 @@
         "id": "economics",
         "label": "Usage limits and billing",
         "description": "The product's usage boundaries, credit and spend-limit interfaces."
-      }
-    ],
-    "entries": [
-      {
-        "id": "REA-C-CURI-markdown",
-        "family_id": "render",
-        "question": "How does Claude render a streaming response?",
-        "aliases": [
-          "streaming table",
-          "growing code block",
-          "markdown rendering",
-          "Why does a long streamed response not need to be rendered from scratch every time?",
-          "Can streaming Markdown grow without reparsing everything?",
-          "stable prefix",
-          "partially written table",
-          "unfinished code fence",
-          "reuse parsed rows"
-        ],
-        "context": "A response arrives one piece at a time; the existing document must remain correct while an incomplete block changes.",
-        "question_type": "explanation",
-        "task_scope": "conceptual",
-        "bridge_ids": [
-          "REA-C-BRG-markdown"
-        ],
-        "target_ids": [
-          "REA-C-markdown"
-        ],
-        "term_ids": [
-          "rea-claude-t-0001",
-          "rea-claude-t-0002",
-          "rea-claude-t-0003",
-          "rea-claude-t-0004",
-          "rea-claude-t-0005",
-          "rea-claude-t-0033",
-          "rea-claude-t-0037",
-          "rea-claude-t-0038",
-          "rea-claude-t-0039",
-          "rea-claude-t-0040"
-        ]
-      },
-      {
-        "id": "REA-C-CURI-scroll",
-        "family_id": "render",
-        "question": "How does Claude keep a growing conversation scrollable on iOS?",
-        "aliases": [
-          "iPad scroll interruption",
-          "changing row height",
-          "momentum scrolling",
-          "Why does my list jump or stop moving when new content arrives during a swipe?",
-          "Why can correcting scroll position during a gesture make scrolling worse?",
-          "scroll jumps while touching",
-          "finger swipes list",
-          "page moves when reply grows",
-          "scroll position drifts"
-        ],
-        "context": "A growing transcript or changing item height can move the viewport during a finger gesture; distinguish momentum from programmatic correction.",
-        "question_type": "explanation",
-        "task_scope": "conceptual",
-        "bridge_ids": [
-          "REA-C-BRG-scroll"
-        ],
-        "target_ids": [
-          "REA-C-scroll"
-        ],
-        "term_ids": [
-          "rea-claude-t-0006",
-          "rea-claude-t-0007",
-          "rea-claude-t-0008",
-          "rea-claude-t-0009",
-          "rea-claude-t-0010",
-          "rea-claude-t-0041",
-          "rea-claude-t-0042",
-          "rea-claude-t-0043",
-          "rea-claude-t-0044"
-        ]
-      },
-      {
-        "id": "REA-C-CURI-persist",
-        "family_id": "state",
-        "question": "How does Claude preserve unsent conversation drafts?",
-        "aliases": [
-          "stale draft",
-          "multiple tabs",
-          "failed save retry",
-          "How do I stop a late restored draft from overwriting what I just typed?",
-          "What if a delayed storage read arrives after a user has edited a draft?",
-          "old text reappears after reload",
-          "typed draft in two tabs",
-          "draft overwritten after reopening"
-        ],
-        "context": "Unsent text may be restored after a reload or edited in another tab; a slow read must not overwrite newer intent.",
-        "question_type": "explanation",
-        "task_scope": "conceptual",
-        "bridge_ids": [
-          "REA-C-BRG-persist"
-        ],
-        "target_ids": [
-          "REA-C-persist"
-        ],
-        "term_ids": [
-          "rea-claude-t-0011",
-          "rea-claude-t-0012",
-          "rea-claude-t-0013",
-          "rea-claude-t-0030",
-          "rea-claude-t-0034",
-          "rea-claude-t-0035",
-          "rea-claude-t-0045",
-          "rea-claude-t-0046",
-          "rea-claude-t-0047",
-          "rea-claude-t-0048"
-        ]
-      },
-      {
-        "id": "REA-C-CURI-optimistic",
-        "family_id": "state",
-        "question": "How does Claude save settings without losing newer edits?",
-        "aliases": [
-          "optimistic UI",
-          "concurrent saves",
-          "How can settings feel instant without a failed save undoing newer changes?",
-          "Can an earlier failed save undo a later successful edit?",
-          "failed save erases another setting",
-          "preferences revert after later edit"
-        ],
-        "context": "An earlier failed save arrives after another setting has succeeded; rollback should not erase the later successful change.",
-        "question_type": "explanation",
-        "task_scope": "conceptual",
-        "bridge_ids": [
-          "REA-C-BRG-optimistic"
-        ],
-        "target_ids": [
-          "REA-C-optimistic"
-        ],
-        "term_ids": [
-          "rea-claude-t-0014",
-          "rea-claude-t-0015",
-          "rea-claude-t-0016",
-          "rea-claude-t-0036",
-          "rea-claude-t-0049",
-          "rea-claude-t-0050",
-          "rea-claude-t-0051"
-        ]
-      },
-      {
-        "id": "REA-C-CURI-provisional",
-        "family_id": "state",
-        "question": "How does Claude keep track of local sessions?",
-        "aliases": [
-          "missing device",
-          "session listing",
-          "not found",
-          "Why might a previously known session temporarily disappear?",
-          "If a remembered session is missing from a listing, does it no longer exist?",
-          "missing local session",
-          "device vanished from list",
-          "session not yet loaded"
-        ],
-        "context": "A remembered session may be absent from an incomplete listing; distinguish confirmed deletion from loading and temporary unavailability.",
-        "question_type": "explanation",
-        "task_scope": "conceptual",
-        "bridge_ids": [
-          "REA-C-BRG-provisional"
-        ],
-        "target_ids": [
-          "REA-C-provisional"
-        ],
-        "term_ids": [
-          "rea-claude-t-0017",
-          "rea-claude-t-0018",
-          "rea-claude-t-0019",
-          "rea-claude-t-0052",
-          "rea-claude-t-0053",
-          "rea-claude-t-0054"
-        ]
-      },
-      {
-        "id": "REA-C-CURI-worker",
-        "family_id": "delivery",
-        "question": "How does Claude compress completion data in the browser?",
-        "aliases": [
-          "compress bytes",
-          "worker communication",
-          "How can I move compression work off the main thread cheaply?",
-          "Can a worker compress bytes without copying its output?",
-          "browser compression off main thread",
-          "gzip worker",
-          "compress bytes without copying"
-        ],
-        "context": "Compression can run in a worker using native browser streams, with a request ID, byte transfer and timing result.",
-        "question_type": "explanation",
-        "task_scope": "conceptual",
-        "bridge_ids": [
-          "REA-C-BRG-worker"
-        ],
-        "target_ids": [
-          "REA-C-worker"
-        ],
-        "term_ids": [
-          "rea-claude-t-0020",
-          "rea-claude-t-0021",
-          "rea-claude-t-0022",
-          "rea-claude-t-0031",
-          "rea-claude-t-0032",
-          "rea-claude-t-0055",
-          "rea-claude-t-0056",
-          "rea-claude-t-0057"
-        ]
-      },
-      {
-        "id": "REA-C-CURI-latency",
-        "family_id": "work",
-        "question": "How does Claude diagnose a slow chat interface?",
-        "aliases": [
-          "slow interaction",
-          "paint delay",
-          "long animation frame",
-          "What is actually making a click feel slow?",
-          "How can we distinguish slow JavaScript from waiting for paint?",
-          "click delay",
-          "slow click response",
-          "page feels sluggish",
-          "script versus paint"
-        ],
-        "context": "A click may be slow because of JavaScript, waiting for an animation frame or rendering work; separate these causes.",
-        "question_type": "explanation",
-        "task_scope": "conceptual",
-        "bridge_ids": [
-          "REA-C-BRG-latency"
-        ],
-        "target_ids": [
-          "REA-C-latency"
-        ],
-        "term_ids": [
-          "rea-claude-t-0023",
-          "rea-claude-t-0024",
-          "rea-claude-t-0025",
-          "rea-claude-t-0058",
-          "rea-claude-t-0059",
-          "rea-claude-t-0060",
-          "rea-claude-t-0061"
-        ]
-      },
-      {
-        "id": "REA-C-CURI-branches",
-        "family_id": "conversation",
-        "question": "How are Claude conversations represented and branched?",
-        "aliases": [
-          "conversation history branches",
-          "edit earlier prompt",
-          "switch generated response"
-        ],
-        "context": "current_leaf_message_uuid and LATEST_ASSISTANT_OUTPUT_KIND_ occur in the discovery atlas. Investigate identity, parent/child relationships, editing and regeneration; the representation itself has not been inspected.",
-        "question_type": "explanation",
-        "task_scope": "conceptual",
-        "bridge_ids": [
-          "REA-C-BRG-branches"
-        ],
-        "target_ids": [
-          "REA-C-branches"
-        ],
-        "term_ids": [
-          "rea-claude-t-0062",
-          "rea-claude-t-0063",
-          "rea-claude-t-0064",
-          "rea-claude-t-0065",
-          "rea-claude-t-0066"
-        ]
-      },
-      {
-        "id": "REA-C-CURI-network",
-        "family_id": "delivery",
-        "question": "How does Claude recover interrupted requests and streamed responses?",
-        "aliases": [
-          "reply stops midstream",
-          "connection drops during response",
-          "cancel a request"
-        ],
-        "context": "The atlas contains first_online_change_after_failure_type, first_online_change_after_failure_ms and AbortController near fetch. These are clues to client-side failure classification, cancellation and recovery—not a proven streaming resume protocol.",
-        "question_type": "explanation",
-        "task_scope": "conceptual",
-        "bridge_ids": [
-          "REA-C-BRG-network"
-        ],
-        "target_ids": [
-          "REA-C-network"
-        ],
-        "term_ids": [
-          "rea-claude-t-0067",
-          "rea-claude-t-0068",
-          "rea-claude-t-0069",
-          "rea-claude-t-0070",
-          "rea-claude-t-0071",
-          "rea-claude-t-0072"
-        ]
-      },
-      {
-        "id": "REA-C-CURI-voice",
-        "family_id": "media",
-        "question": "How does Claude establish and recover a voice conversation?",
-        "aliases": [
-          "voice reconnect",
-          "mic not ready",
-          "voice call drops",
-          "audio connection silent"
-        ],
-        "context": "Search found voice_web_no_mic_preconnect_bail alongside webRtcRedialAfterSilence, webRtcSessionRolloverOff and media/socket silence limits. Distinguish microphone permission/track readiness, transport setup and media liveness before interpreting these names.",
-        "question_type": "explanation",
-        "task_scope": "conceptual",
-        "bridge_ids": [
-          "REA-C-BRG-voice"
-        ],
-        "target_ids": [
-          "REA-C-voice"
-        ],
-        "term_ids": [
-          "rea-claude-t-0026",
-          "rea-claude-t-0073",
-          "rea-claude-t-0074",
-          "rea-claude-t-0075",
-          "rea-claude-t-0076",
-          "rea-claude-t-0077"
-        ]
-      },
-      {
-        "id": "REA-C-CURI-audio-clock",
-        "family_id": "media",
-        "question": "How does Claude detect audio timing problems?",
-        "aliases": [
-          "voice sound stutters",
-          "audio drifts",
-          "playback buffer runs dry",
-          "microphone sample timing"
-        ],
-        "context": "Search found capture_clock_mismatch_deliveries_per_sec, sample-rate changes, frames per delivery, output latency and playback underrun metrics. The actual clock model and corrective policy remain open.",
-        "question_type": "explanation",
-        "task_scope": "conceptual",
-        "bridge_ids": [
-          "REA-C-BRG-audio-clock"
-        ],
-        "target_ids": [
-          "REA-C-audio-clock"
-        ],
-        "term_ids": [
-          "rea-claude-t-0027",
-          "rea-claude-t-0028",
-          "rea-claude-t-0078",
-          "rea-claude-t-0079",
-          "rea-claude-t-0080",
-          "rea-claude-t-0081"
-        ]
-      },
-      {
-        "id": "REA-C-CURI-attachments",
-        "family_id": "media",
-        "question": "How does Claude prepare and queue attachments?",
-        "aliases": [
-          "upload pdf",
-          "large document rejected",
-          "file processing"
-        ],
-        "context": "The discovery atlas exposes file_kept_over_page_limit_direct, file_kept_after_conversion_page_limit and file_kept_after_blank_text. These are clues to admission/conversion decisions; inspect their callers and distinguish local policy from server validation.",
-        "question_type": "explanation",
-        "task_scope": "conceptual",
-        "bridge_ids": [
-          "REA-C-BRG-attachments"
-        ],
-        "target_ids": [
-          "REA-C-attachments"
-        ],
-        "term_ids": [
-          "rea-claude-t-0082",
-          "rea-claude-t-0083",
-          "rea-claude-t-0084",
-          "rea-claude-t-0085",
-          "rea-claude-t-0086",
-          "rea-claude-t-0087"
-        ]
-      },
-      {
-        "id": "REA-C-CURI-tool-consent",
-        "family_id": "tools",
-        "question": "How does Claude manage tool calls and user approval?",
-        "aliases": [
-          "allow a tool",
-          "connector asks permission",
-          "tool execution security",
-          "tool call results"
-        ],
-        "context": "Atlas identifiers include toolUseResultPresent, preceding_tool_use_ids, submitToolApproval, sensitive_mcps_per_call_consent and tool_approval_default_always_allow. Inspect the presentation of tool lifecycle and the approval boundary; no server-side enforcement claim.",
-        "question_type": "explanation",
-        "task_scope": "conceptual",
-        "bridge_ids": [
-          "REA-C-BRG-tool-consent"
-        ],
-        "target_ids": [
-          "REA-C-tool-consent"
-        ],
-        "term_ids": [
-          "rea-claude-t-0088",
-          "rea-claude-t-0089",
-          "rea-claude-t-0090",
-          "rea-claude-t-0091",
-          "rea-claude-t-0092",
-          "rea-claude-t-0093",
-          "rea-claude-t-0094"
-        ]
-      },
-      {
-        "id": "REA-C-CURI-artifacts",
-        "family_id": "tools",
-        "question": "How does Claude present interactive artifacts and tool interfaces?",
-        "aliases": [
-          "generated interactive app",
-          "tool renders interface",
-          "artifact permissions"
-        ],
-        "context": "Atlas contains tool_cell_artifact_designed_approval, McpAppViewAskPrompt and anyConsentPromptLive. These indicate candidate UI boundaries, not a verified sandbox contract. Investigate how content is handed off and how interaction/permission state is represented.",
-        "question_type": "explanation",
-        "task_scope": "conceptual",
-        "bridge_ids": [
-          "REA-C-BRG-artifacts"
-        ],
-        "target_ids": [
-          "REA-C-artifacts"
-        ],
-        "term_ids": [
-          "rea-claude-t-0095",
-          "rea-claude-t-0096",
-          "rea-claude-t-0097",
-          "rea-claude-t-0098",
-          "rea-claude-t-0099"
-        ]
-      },
-      {
-        "id": "REA-C-CURI-account",
-        "family_id": "identity",
-        "question": "How does Claude keep drafts separate across accounts and private conversations?",
-        "aliases": [
-          "security",
-          "privacy",
-          "switch accounts",
-          "private conversation draft",
-          "old account data appears"
-        ],
-        "context": "Search found draftHeldForSessionMismatch with accountSwitchGen, crossedAccount and isIncognitoDraftIsolated. The atlas additionally exposes disableWritesUntilReload and bootstrap_eager_stale_identity. Determine what data is cleared, retained or write-blocked; do not infer actual privacy guarantees from names.",
-        "question_type": "explanation",
-        "task_scope": "conceptual",
-        "bridge_ids": [
-          "REA-C-BRG-account"
-        ],
-        "target_ids": [
-          "REA-C-account"
-        ],
-        "term_ids": [
-          "rea-claude-t-0100",
-          "rea-claude-t-0101",
-          "rea-claude-t-0102",
-          "rea-claude-t-0045",
-          "rea-claude-t-0018",
-          "rea-claude-t-0103",
-          "rea-claude-t-0047"
-        ]
-      },
-      {
-        "id": "REA-C-CURI-billing",
-        "family_id": "economics",
-        "question": "How does Claude expose usage limits and additional spending?",
-        "aliases": [
-          "payment",
-          "billing",
-          "run out of usage",
-          "spending cap",
-          "credits"
-        ],
-        "context": "The atlas contains claudified_extra_usage_no_default_spend_limit, creditsOnlyModelOff, askAdminHigherLimit and MobileOveragesPaymentSetupModal. These are leads to UI and policy distinctions, not a statement of pricing, current entitlement, or billing enforcement.",
-        "question_type": "explanation",
-        "task_scope": "conceptual",
-        "bridge_ids": [
-          "REA-C-BRG-billing"
-        ],
-        "target_ids": [
-          "REA-C-billing"
-        ],
-        "term_ids": [
-          "rea-claude-t-0104",
-          "rea-claude-t-0105",
-          "rea-claude-t-0106",
-          "rea-claude-t-0107",
-          "rea-claude-t-0108",
-          "rea-claude-t-0109"
-        ]
       }
     ]
   },
@@ -1612,9 +1637,6 @@
         "REA-claude-conversation",
         "REA-C-branches"
       ],
-      "parent_overrides": {
-        "REA-C-branches": "REA-claude-conversation"
-      },
       "entry_ids": [
         "REA-C-CURI-branches"
       ],
@@ -1637,10 +1659,6 @@
         "REA-C-worker",
         "REA-C-network"
       ],
-      "parent_overrides": {
-        "REA-C-worker": "REA-claude-delivery",
-        "REA-C-network": "REA-claude-delivery"
-      },
       "entry_ids": [
         "REA-C-CURI-worker",
         "REA-C-CURI-network"
@@ -1673,10 +1691,6 @@
         "REA-C-markdown",
         "REA-C-scroll"
       ],
-      "parent_overrides": {
-        "REA-C-markdown": "REA-claude-render",
-        "REA-C-scroll": "REA-claude-render"
-      },
       "entry_ids": [
         "REA-C-CURI-markdown",
         "REA-C-CURI-scroll"
@@ -1715,11 +1729,6 @@
         "REA-C-audio-clock",
         "REA-C-attachments"
       ],
-      "parent_overrides": {
-        "REA-C-voice": "REA-claude-media",
-        "REA-C-audio-clock": "REA-claude-media",
-        "REA-C-attachments": "REA-claude-media"
-      },
       "entry_ids": [
         "REA-C-CURI-voice",
         "REA-C-CURI-audio-clock",
@@ -1757,10 +1766,6 @@
         "REA-C-tool-consent",
         "REA-C-artifacts"
       ],
-      "parent_overrides": {
-        "REA-C-tool-consent": "REA-claude-tools",
-        "REA-C-artifacts": "REA-claude-tools"
-      },
       "entry_ids": [
         "REA-C-CURI-tool-consent",
         "REA-C-CURI-artifacts"
@@ -1792,11 +1797,6 @@
         "REA-C-optimistic",
         "REA-C-provisional"
       ],
-      "parent_overrides": {
-        "REA-C-persist": "REA-claude-state",
-        "REA-C-optimistic": "REA-claude-state",
-        "REA-C-provisional": "REA-claude-state"
-      },
       "entry_ids": [
         "REA-C-CURI-persist",
         "REA-C-CURI-optimistic",
@@ -1838,9 +1838,6 @@
         "REA-claude-identity",
         "REA-C-account"
       ],
-      "parent_overrides": {
-        "REA-C-account": "REA-claude-identity"
-      },
       "entry_ids": [
         "REA-C-CURI-account"
       ],
@@ -1864,9 +1861,6 @@
         "REA-claude-work",
         "REA-C-latency"
       ],
-      "parent_overrides": {
-        "REA-C-latency": "REA-claude-work"
-      },
       "entry_ids": [
         "REA-C-CURI-latency"
       ],
@@ -1890,9 +1884,6 @@
         "REA-claude-economics",
         "REA-C-billing"
       ],
-      "parent_overrides": {
-        "REA-C-billing": "REA-claude-economics"
-      },
       "entry_ids": [
         "REA-C-CURI-billing"
       ],
