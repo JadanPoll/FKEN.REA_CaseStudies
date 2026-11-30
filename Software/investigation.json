@@ -41,6 +41,14 @@
       "question": "ChatGPT",
       "why": "9 prospective chapters, 7 inspected studies, 6 open directions and nine retained runs.",
       "url": "https://github.com/JadanPoll/FKEN_REA_CaseStudies/blob/main/Software/ChatGPT/investigation.json"
+    },
+    {
+      "id": "REA-catalog-gemini",
+      "parent_id": "REA-software",
+      "kind": "subdomain",
+      "question": "Gemini",
+      "why": "Two open investigations: native response completion and dictation lifecycle, with a retained static-source discovery index and replay plans.",
+      "url": "https://github.com/JadanPoll/FKEN.REA_CaseStudies/blob/main/Software/Gemini/investigation.json"
     }
   ],
   "connections": [],

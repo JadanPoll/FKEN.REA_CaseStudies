@@ -14,6 +14,7 @@ Each product owns an independent, evolving investigation folder. Do not combine 
 | Discord | [investigation.json](Discord/investigation.json) | [glossary.json](Discord/glossary.json) | [evidence.json](Discord/evidence.json) |
 | YouTube | [investigation.json](YouTube/investigation.json) | [glossary.json](YouTube/glossary.json) | [evidence.json](YouTube/evidence.json) |
 | ChatGPT | [investigation.json](ChatGPT/investigation.json) | [glossary.json](ChatGPT/glossary.json) | [evidence.json](ChatGPT/evidence.json) |
+| Gemini | [investigation.json](Gemini/investigation.json) | [glossary.json](Gemini/glossary.json) | [evidence.json](Gemini/evidence.json) |
 
 Within each folder, `investigation.json` owns ordinary-language entry questions (`curiosity_atlas`), conditional navigation (`navigation_bridges`), canonical technical `nodes`, reusable question-set projections (`landscape_views`), qualifications and optional HTMlets. `glossary.json` owns permanent concept IDs, labels, aliases, categories and meaningful non-equivalent relationships. Vocabulary can expand independently of the question landscape; never require a question for each term. `evidence.json` owns replayable JSON plans, run IDs, compact result receipts, source filenames, SHA-256 digests and half-open UTF-16 ranges. Keep stable study IDs and append new evidence rather than overwrite older observations. Reconstructed plans are explicitly marked; fresh deployments may differ.
 
@@ -58,3 +59,7 @@ The first `ai_pill_os.recent_runs.v1` packet (exported 2026-11-27, v0.4.34) supp
 ## ChatGPT bulk ingestion
 
 Nine retained outcomes (30 passed operations, three partial). 9 chapters, 7 source-inspected studies, 6 open directions, 89 concepts. The exact initial acquisition receipt and original input plans are absent from the export; observed query parameters and source windows are reconstructed explicitly. No raw source dumps. The module-boundary counterexample is preserved separately as instrument validation, not ChatGPT product behavior. Native whole-turn clipboard serialization remains unresolved. No runtime experiments were performed in this ingestion.
+
+## Gemini discovery intake
+
+The v0.4.35 discovery packet records 80 eligible assets (19,893,582 bytes) and no eligible failures. The index supplies lexical leads, not source excerpts or runtime results. Two open studies and four replay plans prioritize response lifecycle and native dictation. Recover previous retained outcomes before refetching; no raw source, private data or credentials are republished.

@@ -1,0 +1,131 @@
+{
+  "id": "REA-gemini",
+  "title": "Gemini — Anatomy of an AI conversation client",
+  "root": "REA-gemini",
+  "nodes": [
+    {
+      "id": "REA-gemini",
+      "parent_id": null,
+      "kind": "question",
+      "question": "Gemini — Anatomy of an AI conversation client",
+      "why": "Learn from native lifecycle and media machinery, grounding Pocket automation in evidence rather than guessed selectors."
+    },
+    {
+      "id": "REA-GE-response",
+      "parent_id": "REA-gemini",
+      "kind": "question",
+      "entry": true,
+      "question": "How does Gemini know a response has really finished when text, thinking indicators and controls can change independently?",
+      "status": "pending_investigation",
+      "why": "The acquired index contains requestExecutionState, isPendingResponse, responseRenderCompleted and TURN_ENDED. Resolve which state drives visible controls and whether errors or cancellation have separate terminals.",
+      "qualification": "Lexical candidates only; no implementation inspected in this packet.",
+      "transferable_insight": "Distinguish request completion, render completion and readiness for the next action.",
+      "evidence_run_ids": [
+        "GE-index",
+        "GE-next-response",
+        "GE-next-runtime-response"
+      ],
+      "term_ids": [
+        "rea-gemini-t-0001",
+        "rea-gemini-t-0002",
+        "rea-gemini-t-0003",
+        "rea-gemini-t-0004",
+        "rea-gemini-t-0005"
+      ]
+    },
+    {
+      "id": "REA-GE-mic",
+      "parent_id": "REA-gemini",
+      "kind": "question",
+      "entry": true,
+      "question": "How can a microphone start, stop and return a draft while the conversation itself remains untouched?",
+      "status": "pending_investigation",
+      "why": "The index locates getUserMedia in three assets, MediaRecorder and createMediaStreamSource in one asset, and AudioContext in three. Establish which belong to dictation rather than Live or other audio features.",
+      "qualification": "API occurrence is not evidence of a dictation call path or successful background recording.",
+      "transferable_insight": "Separate permission, capture, processing, transcription and draft ownership; prove native stop semantics before clicking.",
+      "evidence_run_ids": [
+        "GE-index",
+        "GE-next-mic",
+        "GE-next-runtime-mic"
+      ],
+      "term_ids": [
+        "rea-gemini-t-0006",
+        "rea-gemini-t-0007",
+        "rea-gemini-t-0008",
+        "rea-gemini-t-0009",
+        "rea-gemini-t-0010",
+        "rea-gemini-t-0011"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "GE-src-execution",
+      "file": "m=FRlTNb",
+      "title": "m=FRlTNb",
+      "origin": "https://gemini.gstatic.com",
+      "sha256": "40c0ef446b70602b4b8c1d07099c79e397a153e346dd9eed6837baef355d53e0"
+    },
+    {
+      "id": "GE-src-pending",
+      "file": "m=bnLiYc",
+      "title": "m=bnLiYc",
+      "origin": "https://gemini.gstatic.com",
+      "sha256": "d742f7af8db28e3c0d1b7cd5b8b8fbe9b6dc437b77e95593e075732b6f02b64b"
+    },
+    {
+      "id": "GE-src-render",
+      "file": "m=ponblb",
+      "title": "m=ponblb",
+      "origin": "https://gemini.gstatic.com",
+      "sha256": "5136141770302e2215cb092f45d58643e31264bba008708f13cb10bb0832bc63"
+    },
+    {
+      "id": "GE-src-end",
+      "file": "m=tWlZ7",
+      "title": "m=tWlZ7",
+      "origin": "https://gemini.gstatic.com",
+      "sha256": "7845b36e83915626609c9ed5e8215b6e3e8f785e9d22dd139ce6cf9f1906726a"
+    },
+    {
+      "id": "GE-src-core",
+      "file": "m=vLefie",
+      "title": "m=vLefie",
+      "origin": "https://gemini.gstatic.com",
+      "sha256": "6f7b6a887e527a8150dc78ccf71aefaa996763fb5593fcce3537ae9a1bfdb4f1"
+    },
+    {
+      "id": "GE-src-shell",
+      "file": "m=OpU7Tc",
+      "title": "m=OpU7Tc",
+      "origin": "https://gemini.gstatic.com",
+      "sha256": "1aed8606c273ffeb7f6b916cea1b8770fb6382f707b47cdcd0b53e1d0dd6eb97"
+    },
+    {
+      "id": "GE-src-large",
+      "file": "m=h4lope",
+      "title": "m=h4lope",
+      "origin": "https://gemini.gstatic.com",
+      "sha256": "89e0b09bf89fd66f95581748acb78991c5d2e3df85c4b937e9684a9e0d39c7fb"
+    },
+    {
+      "id": "GE-src-audio",
+      "file": "m=UE0P2d",
+      "title": "m=UE0P2d",
+      "origin": "https://gemini.gstatic.com",
+      "sha256": "b2d4734018eeda2dfab5d8d3c661e6c3907142a6ac408270c361db17717de5e6"
+    },
+    {
+      "id": "GE-src-mode",
+      "file": "m=TRJwtb",
+      "title": "m=TRJwtb",
+      "origin": "https://gemini.gstatic.com",
+      "sha256": "3295c031bba346510d6642e0aa2cb84a78cd40da38c9bbe096f385f4f5e5ad50"
+    }
+  ],
+  "evidence_file": "Software/Gemini/evidence.json",
+  "connections": [],
+  "glossary_path": "glossary.json",
+  "glossary_schema": "1.0",
+  "search_profile": "descriptive"
+}

@@ -1,0 +1,103 @@
+{
+  "schema_version": "1.0",
+  "domain_id": "REA-gemini",
+  "title": "Gemini — Engineering vocabulary",
+  "terms": [
+    {
+      "id": "rea-gemini-t-0001",
+      "label": "request execution state",
+      "aliases": [],
+      "category": "Response lifecycle",
+      "related_ids": [],
+      "definition": "The state of the request, which may differ from whether text is still being rendered."
+    },
+    {
+      "id": "rea-gemini-t-0002",
+      "label": "response render completion",
+      "aliases": [],
+      "category": "Response lifecycle",
+      "related_ids": [],
+      "definition": "Completion of presentation, distinct from arrival of a terminal network event."
+    },
+    {
+      "id": "rea-gemini-t-0003",
+      "label": "turn termination",
+      "aliases": [],
+      "category": "Response lifecycle",
+      "related_ids": [],
+      "definition": "A terminal state associated with one conversation turn."
+    },
+    {
+      "id": "rea-gemini-t-0004",
+      "label": "composer readiness",
+      "aliases": [],
+      "category": "Response lifecycle",
+      "related_ids": [],
+      "definition": "Whether the composer can accept a new action; not sufficient by itself to prove a particular answer is complete."
+    },
+    {
+      "id": "rea-gemini-t-0005",
+      "label": "generation cancellation",
+      "aliases": [],
+      "category": "Response lifecycle",
+      "related_ids": [],
+      "definition": "Ending generation through its native cancellation path."
+    },
+    {
+      "id": "rea-gemini-t-0006",
+      "label": "dictation",
+      "aliases": [],
+      "category": "Dictation lifecycle",
+      "related_ids": [],
+      "definition": "Speech input that produces an editable draft, not a sent message."
+    },
+    {
+      "id": "rea-gemini-t-0007",
+      "label": "media capture",
+      "aliases": [],
+      "category": "Dictation lifecycle",
+      "related_ids": [],
+      "definition": "Acquisition of audio samples from a microphone."
+    },
+    {
+      "id": "rea-gemini-t-0008",
+      "label": "audio processing graph",
+      "aliases": [],
+      "category": "Dictation lifecycle",
+      "related_ids": [],
+      "definition": "Connected browser audio processing nodes."
+    },
+    {
+      "id": "rea-gemini-t-0009",
+      "label": "transcript finalization",
+      "aliases": [],
+      "category": "Dictation lifecycle",
+      "related_ids": [],
+      "definition": "Transition from provisional speech recognition to final text."
+    },
+    {
+      "id": "rea-gemini-t-0010",
+      "label": "background activation",
+      "aliases": [],
+      "category": "Dictation lifecycle",
+      "related_ids": [],
+      "definition": "Starting capture while the receiver document is hidden."
+    },
+    {
+      "id": "rea-gemini-t-0011",
+      "label": "control ownership",
+      "aliases": [],
+      "category": "Dictation lifecycle",
+      "related_ids": [],
+      "definition": "Which operation a native control actually affects."
+    },
+    {
+      "id": "rea-gemini-t-0012",
+      "label": "source digest",
+      "aliases": [],
+      "category": "Evidence",
+      "related_ids": [],
+      "definition": "Cryptographic identity of an acquired source asset."
+    }
+  ]
+}

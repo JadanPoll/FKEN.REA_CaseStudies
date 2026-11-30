@@ -1,0 +1,440 @@
+{
+  "schema": "rea-evidence/v1",
+  "origin": "https://gemini.google.com",
+  "export": {
+    "schema": "ai_pill_os.ai_context.v2",
+    "version": "0.4.35",
+    "exportedAt": "2026-11-27T06:03:23.870Z",
+    "scope": "Discovery index only, not raw source or subsequent operation outcomes."
+  },
+  "sources": [
+    {
+      "id": "GE-src-execution",
+      "file": "m=FRlTNb",
+      "title": "m=FRlTNb",
+      "origin": "https://gemini.gstatic.com",
+      "sha256": "40c0ef446b70602b4b8c1d07099c79e397a153e346dd9eed6837baef355d53e0",
+      "bytes": 576,
+      "identifiers": [
+        "requestExecutionState",
+        "initialValue",
+        "response"
+      ],
+      "ranges": []
+    },
+    {
+      "id": "GE-src-pending",
+      "file": "m=bnLiYc",
+      "title": "m=bnLiYc",
+      "origin": "https://gemini.gstatic.com",
+      "sha256": "d742f7af8db28e3c0d1b7cd5b8b8fbe9b6dc437b77e95593e075732b6f02b64b",
+      "bytes": 25867,
+      "identifiers": [
+        "isPendingResponse",
+        "responseContainer"
+      ],
+      "ranges": []
+    },
+    {
+      "id": "GE-src-render",
+      "file": "m=ponblb",
+      "title": "m=ponblb",
+      "origin": "https://gemini.gstatic.com",
+      "sha256": "5136141770302e2215cb092f45d58643e31264bba008708f13cb10bb0832bc63",
+      "bytes": 39998,
+      "identifiers": [
+        "responseRenderCompleted",
+        "showThinkingAvatar"
+      ],
+      "ranges": []
+    },
+    {
+      "id": "GE-src-end",
+      "file": "m=tWlZ7",
+      "title": "m=tWlZ7",
+      "origin": "https://gemini.gstatic.com",
+      "sha256": "7845b36e83915626609c9ed5e8215b6e3e8f785e9d22dd139ce6cf9f1906726a",
+      "bytes": 1890,
+      "identifiers": [
+        "TURN_ENDED",
+        "completeness",
+        "unsubscribe"
+      ],
+      "ranges": []
+    },
+    {
+      "id": "GE-src-core",
+      "file": "m=vLefie",
+      "title": "m=vLefie",
+      "origin": "https://gemini.gstatic.com",
+      "sha256": "6f7b6a887e527a8150dc78ccf71aefaa996763fb5593fcce3537ae9a1bfdb4f1",
+      "bytes": 5708854,
+      "identifiers": [
+        "startLegacyStreamGenerate",
+        "ResponseGenerationFailedError",
+        "logStopGeneration",
+        "getUserMedia",
+        "MediaRecorder",
+        "createMediaStreamSource",
+        "onaudioprocess"
+      ],
+      "ranges": []
+    },
+    {
+      "id": "GE-src-shell",
+      "file": "m=OpU7Tc",
+      "title": "m=OpU7Tc",
+      "origin": "https://gemini.gstatic.com",
+      "sha256": "1aed8606c273ffeb7f6b916cea1b8770fb6382f707b47cdcd0b53e1d0dd6eb97",
+      "bytes": 675018,
+      "identifiers": [
+        "getUserMedia",
+        "close"
+      ],
+      "ranges": []
+    },
+    {
+      "id": "GE-src-large",
+      "file": "m=h4lope",
+      "title": "m=h4lope",
+      "origin": "https://gemini.gstatic.com",
+      "sha256": "89e0b09bf89fd66f95581748acb78991c5d2e3df85c4b937e9684a9e0d39c7fb",
+      "bytes": 8952822,
+      "identifiers": [
+        "getUserMedia",
+        "clientTurnId"
+      ],
+      "ranges": []
+    },
+    {
+      "id": "GE-src-audio",
+      "file": "m=UE0P2d",
+      "title": "m=UE0P2d",
+      "origin": "https://gemini.gstatic.com",
+      "sha256": "b2d4734018eeda2dfab5d8d3c661e6c3907142a6ac408270c361db17717de5e6",
+      "bytes": 1415966,
+      "identifiers": [
+        "AudioContext",
+        "Uint8Array"
+      ],
+      "ranges": []
+    },
+    {
+      "id": "GE-src-mode",
+      "file": "m=TRJwtb",
+      "title": "m=TRJwtb",
+      "origin": "https://gemini.gstatic.com",
+      "sha256": "3295c031bba346510d6642e0aa2cb84a78cd40da38c9bbe096f385f4f5e5ad50",
+      "bytes": 192941,
+      "identifiers": [
+        "AudioContext",
+        "exponentialRampToValueAtTime"
+      ],
+      "ranges": []
+    }
+  ],
+  "runs": [
+    {
+      "id": "GE-index",
+      "kind": "discovery",
+      "plan_status": "Original input plan not included; reconstructed operation name only.",
+      "plan": {
+        "origin": "https://gemini.google.com",
+        "description": "Map application source and capabilities",
+        "operations": [
+          {
+            "op": "snapshotSources"
+          }
+        ]
+      },
+      "receipt": {
+        "run_id": "facc541b-2223-47ab-8ba4-cdb496e7b0e4",
+        "version": "0.4.35",
+        "at": "2026-11-27T06:03:23.870Z",
+        "passed": 1,
+        "operations": [
+          {
+            "op": "snapshotSources",
+            "status": "passed",
+            "files": 80
+          }
+        ]
+      },
+      "interpretation": "80 of 80 eligible assets collected, 19,893,582 bytes, 671 tiles; 89 observed, 9 excluded. Zero recognized registry modules; use file/region scopes. Query strings omitted for Gemini CDN assets; equivalence unverified. Cumulative retained archive may span builds. Source excerpts are not present in supplied discovery map."
+    },
+    {
+      "id": "GE-next-response",
+      "kind": "proposed",
+      "plan_status": "Proposed continuation; NOT executed.",
+      "plan": {
+        "origin": "https://gemini.google.com",
+        "description": "Resolve Gemini response execution, render completion and composer Stop/Send bindings",
+        "operations": [
+          {
+            "op": "readSource",
+            "file": "m=FRlTNb",
+            "sha256": "40c0ef446b70602b4b8c1d07099c79e397a153e346dd9eed6837baef355d53e0",
+            "start": 0,
+            "length": 576
+          },
+          {
+            "op": "readSource",
+            "file": "m=tWlZ7",
+            "sha256": "7845b36e83915626609c9ed5e8215b6e3e8f785e9d22dd139ce6cf9f1906726a",
+            "start": 0,
+            "length": 1890
+          },
+          {
+            "op": "searchIndex",
+            "scope": "region",
+            "all": [],
+            "any": [
+              "responseRenderCompleted",
+              "isPendingResponse"
+            ],
+            "files": [
+              "m=bnLiYc",
+              "m=ponblb"
+            ],
+            "limit": 8
+          },
+          {
+            "op": "searchIndex",
+            "scope": "region",
+            "all": [],
+            "any": [
+              "response-footer",
+              "requestExecutionState",
+              "isPendingResponse",
+              "responseRenderCompleted"
+            ],
+            "files": [
+              "m=vLefie",
+              "m=h4lope"
+            ],
+            "limit": 10
+          },
+          {
+            "op": "searchIndex",
+            "scope": "region",
+            "all": [],
+            "any": [
+              "stopGeneration",
+              "logStopGeneration",
+              "stop-button",
+              "send-button"
+            ],
+            "files": [
+              "m=vLefie",
+              "m=h4lope"
+            ],
+            "limit": 8
+          },
+          {
+            "op": "readSource",
+            "file": "m=vLefie",
+            "sha256": "6f7b6a887e527a8150dc78ccf71aefaa996763fb5593fcce3537ae9a1bfdb4f1",
+            "start": 2162688,
+            "length": 7000
+          }
+        ]
+      },
+      "interpretation": "Find native state-to-DOM mappings; distinguish server terminal, render terminal, active stop and composer idle."
+    },
+    {
+      "id": "GE-next-mic",
+      "kind": "proposed",
+      "plan_status": "Proposed continuation; NOT executed.",
+      "plan": {
+        "origin": "https://gemini.google.com",
+        "description": "Trace Gemini dictation start, stop, media capture and transcript delivery",
+        "operations": [
+          {
+            "op": "searchIndex",
+            "scope": "region",
+            "all": [],
+            "any": [
+              "Dictate",
+              "Listening",
+              "dictation",
+              "butterfly-wave-canvas"
+            ],
+            "files": [
+              "m=vLefie",
+              "m=h4lope",
+              "m=OpU7Tc"
+            ],
+            "limit": 12
+          },
+          {
+            "op": "searchIndex",
+            "scope": "region",
+            "all": [],
+            "any": [
+              "getUserMedia",
+              "MediaRecorder",
+              "createMediaStreamSource",
+              "onaudioprocess"
+            ],
+            "files": [
+              "m=vLefie",
+              "m=OpU7Tc",
+              "m=h4lope"
+            ],
+            "limit": 12
+          },
+          {
+            "op": "searchIndex",
+            "scope": "region",
+            "all": [],
+            "any": [
+              "transcript",
+              "transcription",
+              "speechRecognition",
+              "stopRecording"
+            ],
+            "files": [
+              "m=vLefie",
+              "m=h4lope",
+              "m=OpU7Tc"
+            ],
+            "limit": 10
+          },
+          {
+            "op": "readSource",
+            "file": "m=OpU7Tc",
+            "sha256": "1aed8606c273ffeb7f6b916cea1b8770fb6382f707b47cdcd0b53e1d0dd6eb97",
+            "start": 17600,
+            "length": 6500
+          },
+          {
+            "op": "searchIndex",
+            "scope": "region",
+            "all": [],
+            "any": [
+              "AudioContext",
+              "AudioWorklet",
+              "createScriptProcessor"
+            ],
+            "files": [
+              "m=vLefie",
+              "m=UE0P2d",
+              "m=TRJwtb"
+            ],
+            "limit": 8
+          }
+        ]
+      },
+      "interpretation": "Identify actual dictation pipeline and separate it from Live voice and playback. A media API occurrence alone is not ownership."
+    },
+    {
+      "id": "GE-next-runtime-response",
+      "kind": "proposed",
+      "plan_status": "Proposed continuation; NOT executed.",
+      "plan": {
+        "origin": "https://gemini.google.com",
+        "description": "Record real Gemini generation and dictation control transitions",
+        "operations": [
+          {
+            "op": "inspect",
+            "selector": "input-area-v2, .conversation-container:last-of-type model-response"
+          },
+          {
+            "op": "record",
+            "seconds": 45,
+            "instruction": "In Gemini manually send a short question, wait for the answer, then inspect the final composer and response controls.",
+            "expect": {
+              "minEvents": 1
+            }
+          },
+          {
+            "op": "inspect",
+            "selector": "input-area-v2 button, .conversation-container:last-of-type model-response .response-footer"
+          }
+        ]
+      },
+      "interpretation": "Check state bindings against a real response; manual interaction only."
+    },
+    {
+      "id": "GE-next-runtime-mic",
+      "kind": "proposed",
+      "plan_status": "Proposed continuation; NOT executed.",
+      "plan": {
+        "origin": "https://gemini.google.com",
+        "description": "Observe native Gemini dictation without sending a message",
+        "operations": [
+          {
+            "op": "inspect",
+            "selector": "input-area-v2 button, input-area-v2 [contenteditable=true]"
+          },
+          {
+            "op": "record",
+            "seconds": 45,
+            "probe": "pocket-mic",
+            "instruction": "Start native Gemini dictation, speak a short test phrase, stop dictation, wait for transcript, do not press Send.",
+            "expect": {
+              "minEvents": 1
+            }
+          },
+          {
+            "op": "inspect",
+            "selector": "input-area-v2 button, input-area-v2 [contenteditable=true]"
+          }
+        ]
+      },
+      "interpretation": "Check microphone lifecycle and transcript ownership; probe availability is not established on Gemini."
+    }
+  ],
+  "instrument_observations": [
+    {
+      "id": "GE-history",
+      "note": "Discovery packet lists four subsequent successful runs, but contains no excerpts or individual results. Recover via Recent runs > Copy all; do not infer findings from names.",
+      "runs": [
+        [
+          "e8e7d7b8-6bc4-4f71-8cc0-cf204bc0b19a",
+          "Map Gemini native attachment, submission and response lifecycle"
+        ],
+        [
+          "d9060a43-868e-49b7-ab89-596da58d6629",
+          "Resolve native attachment readiness and response completion predicates"
+        ],
+        [
+          "010ef0b1-296a-46d9-a466-7ece5585c2db",
+          "Establish ordinary composer and response footer state bindings"
+        ],
+        [
+          "f7c5e01e-434d-43b4-9771-525987048bcb",
+          "Trace native Send predicate and attachment preview bindings"
+        ]
+      ]
+    },
+    {
+      "id": "GE-landmarks",
+      "note": "Lexical witnesses only; offsets are UTF-16. Not inspected implementation ranges.",
+      "witnesses": [
+        {
+          "file": "m=OpU7Tc",
+          "tokens": [
+            [
+              "getUserMedia",
+              19625
+            ],
+            [
+              "close",
+              19755
+            ]
+          ]
+        },
+        {
+          "file": "m=vLefie",
+          "region_start": 2162688,
+          "identifiers": [
+            "startLegacyStreamGenerate",
+            "ResponseGenerationFailedError",
+            "logStopGeneration"
+          ]
+        }
+      ]
+    }
+  ]
+}

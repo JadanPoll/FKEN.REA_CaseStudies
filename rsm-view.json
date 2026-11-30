@@ -54,6 +54,17 @@
       },
       "glossary_file": "glossary.json",
       "shared_reader_id": "REA-chatgpt"
+    },
+    {
+      "id": "gemini",
+      "title": "Gemini — Anatomy of an AI conversation client",
+      "short_title": "Gemini",
+      "file": "Software/Gemini/investigation.json",
+      "projection": {
+        "shape": "curiosities"
+      },
+      "glossary_file": "glossary.json",
+      "shared_reader_id": "REA-gemini"
     }
   ]
 }
