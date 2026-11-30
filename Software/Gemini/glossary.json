@@ -138,6 +138,46 @@
       "category": "Dictation lifecycle",
       "related_ids": [],
       "definition": "Stop acquiring audio without prematurely destroying the session that delivers the final recognition result."
+    },
+    {
+      "id": "rea-gemini-t-0018",
+      "label": "operation generation counter",
+      "aliases": [],
+      "category": "Dictation lifecycle",
+      "related_ids": [],
+      "definition": "An incrementing token that invalidates in-flight initialization after stop or restart."
+    },
+    {
+      "id": "rea-gemini-t-0019",
+      "label": "codec negotiation",
+      "aliases": [],
+      "category": "Dictation lifecycle",
+      "related_ids": [],
+      "definition": "Choosing a supported recording format before constructing the recorder."
+    },
+    {
+      "id": "rea-gemini-t-0020",
+      "label": "bounded final audio flush",
+      "aliases": [],
+      "category": "Dictation lifecycle",
+      "related_ids": [],
+      "definition": "Allow a brief bounded interval for final audio data before releasing resources."
+    },
+    {
+      "id": "rea-gemini-t-0021",
+      "label": "native control ownership",
+      "aliases": [],
+      "category": "Dictation lifecycle",
+      "related_ids": [],
+      "definition": "Use the component owning a control to distinguish its operation from a different control with similar appearance."
+    },
+    {
+      "id": "rea-gemini-t-0022",
+      "label": "transcription-waiting state",
+      "aliases": [],
+      "category": "Dictation lifecycle",
+      "related_ids": [],
+      "definition": "Native composer state indicating audio capture has ended or text is still being finalized; actual variant must be observed."
     }
   ]
 }

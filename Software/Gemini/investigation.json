@@ -17,13 +17,14 @@
       "entry": true,
       "question": "How does Gemini know a response has really finished when text, thinking indicators and controls can change independently?",
       "status": "pending_investigation",
-      "why": "The acquired index contains requestExecutionState, isPendingResponse, responseRenderCompleted and TURN_ENDED. Resolve which state drives visible controls and whether errors or cancellation have separate terminals.",
+      "why": "The acquired index contains requestExecutionState, isPendingResponse, responseRenderCompleted and TURN_ENDED. Resolve which state drives visible controls and whether errors or cancellation have separate terminals. Native composer template confirms stop/submit classes and separates transcription-waiting. Exact response render completion predicate remains open.",
       "qualification": "Lexical candidates only; no implementation inspected in this packet.",
       "transferable_insight": "Distinguish request completion, render completion and readiness for the next action.",
       "evidence_run_ids": [
         "GE-index",
         "GE-next-response",
-        "GE-next-runtime-response"
+        "GE-next-runtime-response",
+        "GE-mic-native-20261130"
       ],
       "term_ids": [
         "rea-gemini-t-0001",
@@ -41,14 +42,15 @@
       "question": "How can a microphone start, stop and return a draft while the conversation itself remains untouched?",
       "status": "pending_investigation",
       "why": "The index locates getUserMedia in three assets, MediaRecorder and createMediaStreamSource in one asset, and AudioContext in three. Establish which belong to dictation rather than Live or other audio features. An inspected bridge now establishes distinct mic-open, transcription, stop-capture and close events; the ordinary composer binding remains open.",
-      "qualification": "Bridge source inspected; ordinary composer call path, DOM state mapping, and background recording remain unverified.",
+      "qualification": "Native composer, dictation service and recorder source inspected. Active runtime variant and background Safari behavior remain unverified.",
       "transferable_insight": "Separate permission, capture, processing, transcription and draft ownership; prove native stop semantics before clicking.",
       "evidence_run_ids": [
         "GE-index",
         "GE-next-mic",
         "GE-next-runtime-mic",
         "GE-mic-bridge-20261130",
-        "GE-next-mic-bindings"
+        "GE-next-mic-bindings",
+        "GE-mic-native-20261130"
       ],
       "term_ids": [
         "rea-gemini-t-0006",
@@ -61,10 +63,17 @@
         "rea-gemini-t-0014",
         "rea-gemini-t-0015",
         "rea-gemini-t-0016",
-        "rea-gemini-t-0017"
+        "rea-gemini-t-0017",
+        "rea-gemini-t-0018",
+        "rea-gemini-t-0019",
+        "rea-gemini-t-0020",
+        "rea-gemini-t-0021",
+        "rea-gemini-t-0022"
       ],
       "target_ids": [
-        "REA-GE-mic-session"
+        "REA-GE-mic-session",
+        "REA-GE-mic-controls",
+        "REA-GE-mic-recorder"
       ]
     },
     {
@@ -86,6 +95,43 @@
         "rea-gemini-t-0015",
         "rea-gemini-t-0016",
         "rea-gemini-t-0017"
+      ]
+    },
+    {
+      "id": "REA-GE-mic-controls",
+      "parent_id": "REA-GE-mic",
+      "kind": "question",
+      "question": "How can one composer distinguish stopping a response from stopping speech input?",
+      "status": "source_inspected",
+      "why": "The microphone has a distinct component, while the composer send/stop button binds stop and submit classes to opposing states. A composer variant also exposes transcription-waiting. These independent projections make it possible to identify control ownership before acting.",
+      "transferable_insight": "Prefer source-backed component identity and state bindings over ambiguous labels and visual similarity.",
+      "qualification": "Static template bindings; verify rendered variant and transitions in Safari.",
+      "evidence_run_ids": [
+        "GE-mic-native-20261130",
+        "GE-next-runtime-mic"
+      ],
+      "term_ids": [
+        "rea-gemini-t-0021",
+        "rea-gemini-t-0022",
+        "rea-gemini-t-0011"
+      ]
+    },
+    {
+      "id": "REA-GE-mic-recorder",
+      "parent_id": "REA-GE-mic",
+      "kind": "question",
+      "question": "What happens if I press Stop before the microphone has even finished starting?",
+      "status": "source_inspected",
+      "why": "The recorder invalidates pending startup through a generation counter, and checks it after asynchronous media acquisition and context initialization. It cleans up resources on errors, negotiates codecs and bounds the final audio flush before stopping.",
+      "transferable_insight": "Treat delayed initialization as cancellable ownership; a late promise must not resurrect a stopped operation.",
+      "qualification": "Inspected recorder implementation; runtime timing and path selection are not measured.",
+      "evidence_run_ids": [
+        "GE-mic-native-20261130"
+      ],
+      "term_ids": [
+        "rea-gemini-t-0018",
+        "rea-gemini-t-0019",
+        "rea-gemini-t-0020"
       ]
     }
   ],
