@@ -903,6 +903,70 @@
         "nativeCaptureInstrumentation": "unobserved"
       },
       "interpretation": "Shared stop class does not identify semantic ownership. The exact observed dictation label must override the shared generation-class heuristic. v0.7.64 removes the speculative alternate fallback, accepts unique eligible explicit dictation Stop and excludes it from generation classification. Production classifier replay against the captured descriptor and four contrast cases passed. Live click, final transcript, and background behavior not yet verified. No conversation identifiers or raw private logs retained."
+    },
+    {
+      "id": "GE-live-audiocontext-resume-20261130",
+      "report_id": "f4d11bd0-6eaa-4d7e-9670-465e45d60de2",
+      "version": "0.7.65",
+      "at": "2026-11-30T03:39:15.827Z",
+      "observation": {
+        "surface": "gemini",
+        "pageBridge": "ready",
+        "reservation": {
+          "live": true,
+          "muted": false,
+          "enabled": true,
+          "sessionType": "auto"
+        },
+        "relativeToTapMs": {
+          "commandSeen": 949,
+          "commandAccepted": 954,
+          "nativeClick": 964,
+          "gumCall": 1063,
+          "gumReused": 1068,
+          "contextResumeCall": 1571,
+          "visible": 13502,
+          "focus": 13512,
+          "contextResumeResolved": 13615,
+          "recorderStarted": 13662,
+          "firstNonemptyChunk": 13877
+        },
+        "context": {
+          "initialState": "suspended",
+          "hiddenSampleTime": 0,
+          "hiddenPendingResumeAgeMs": 11376,
+          "reportedResumeElapsedMs": 12047,
+          "resolvedState": "running"
+        },
+        "recorder": {
+          "events": 205,
+          "nonempty": 8,
+          "hidden": 0,
+          "bytes": 271986
+        },
+        "responseClassification": {
+          "footerComplete": true,
+          "generationActive": false,
+          "dictationStopAvailable": true
+        }
+      },
+      "interpretation": "Native click and compatible stream reuse complete while hidden; resume promise remains pending with context clock at zero until foreground, resolves 113 ms after visibility, recorder starts 160 ms after visibility. Identifies delayed native AudioContext admission in this trial, not a transport or microphone permission stall. Report ended while recording, not a successful transcript return. High-frequency recorder polling obscured earlier stage events; retained per-session context summary recovered them.",
+      "external_source": {
+        "url": "https://chromium.googlesource.com/external/github.com/WebKit/webkit/+/ed04ff40674d30791da2d18b27b33ed805b50a82/Source/WebCore/Modules/webaudio/AudioContext.cpp",
+        "symbols": [
+          "resumeRendering",
+          "willBeginPlayback",
+          "hasPlayBackAudioSession",
+          "shouldOverrideBackgroundPlaybackRestriction"
+        ],
+        "qualification": "Public WebKit source snapshot, not identified as exact installed Safari build. Playback category influences background interruption policy, but separate page-consent and autoplay gates remain."
+      },
+      "next_experiment": {
+        "version": "0.7.66",
+        "change": "For explicit Gemini reservation, request play-and-record before capture; restore previous session type on release if still owned. Keep native resume and stream reuse intact. No automatic dictation warmup. Suppress empty recorder events and requestData telemetry in this trial.",
+        "criterion": "Native context reaches running, recorder emits nonempty chunks while receiver remains hidden; repeat and recover final transcript without visiting receiver.",
+        "status": "unverified"
+      }
     }
   ]
 }
