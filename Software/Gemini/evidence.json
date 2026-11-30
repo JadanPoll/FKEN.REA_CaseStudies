@@ -967,6 +967,61 @@
         "criterion": "Native context reaches running, recorder emits nonempty chunks while receiver remains hidden; repeat and recover final transcript without visiting receiver.",
         "status": "unverified"
       }
+    },
+    {
+      "id": "GE-live-context-continuation-20261130",
+      "report_id": "ab68c106-03e4-4d25-919f-57eb3c837c0d",
+      "version": "0.7.68",
+      "at": "2026-11-30T03:52:20.388Z",
+      "observations": [
+        {
+          "trial": "hidden start",
+          "session_id": "7cc9a30b-02e8-4b8c-be73-6480c48ef258",
+          "nativeResumePendingMs": 38130,
+          "resumeResolvedVisibility": "visible",
+          "probe": {
+            "state": "running",
+            "hiddenClockAdvances": 14,
+            "hiddenChangedFrames": 14,
+            "hiddenSignalFrames": 5
+          },
+          "qualification": "No recorder start retained in this session."
+        },
+        {
+          "trial": "visible start then hidden",
+          "session_id": "b4819654-36c3-4fa2-9436-4c73c40c69a2",
+          "nativeRecorderStartedVisibility": "visible",
+          "nativeRecorderChunks": 14,
+          "hiddenChunks": 5,
+          "totalBytes": 415623,
+          "transcriptReturned": true,
+          "receiverDraftCleared": true,
+          "probe": {
+            "state": "running",
+            "hiddenClockAdvances": 6,
+            "hiddenSignalFrames": 6
+          }
+        },
+        {
+          "trial": "new hidden start after prior successful native dictation",
+          "session_id": "07661cd4-3eec-4c8d-827e-262b41d05e37",
+          "nativeResumePendingMs": 8339,
+          "relativeToSessionMs": {
+            "resumeCall": 657,
+            "visible": 8866,
+            "resumeResolved": 8995,
+            "mediaSource": 9015,
+            "recorderStartCall": 9052
+          },
+          "probe": {
+            "state": "running",
+            "hiddenClockAdvances": 20,
+            "hiddenSignalFrames": 19
+          },
+          "qualification": "Report captured before final transcript; native recorder continued producing chunks after the subsequent hide."
+        }
+      ],
+      "interpretation": "In the same v0.7.68 configuration the local foreground-started internal MediaStream destination graph continues processing while hidden; a native foreground-started recorder also continues and returns a transcript, but a fresh native context requested while hidden blocks at resume. Supports the distinction between per-context startup and continuation. Gemini source tWj allocates new AudioContext each start; zWj explicitly closes it. Next candidate is scoped transfer of an explicitly reserved running context to the native recorder, preserving genuine close/cleanup initially; repeated reuse requires a separately validated ownership and teardown contract. No need for further generic background-audio probes. No raw audio or transcript retained."
     }
   ]
 }
