@@ -673,6 +673,76 @@
         ]
       },
       "interpretation": "Native mic component speech-dictation-mic-button and data-node-type speech_dictation_mic_button; mic button label changes to Stop dictation when configured to show Stop and active, otherwise can remain Dictate. Composer dual-purpose send/stop control has mutually exclusive stop/submit classes and a transcription-waiting class in the gem-icon-button variant. Dictation service emits capture-open and termination separately, with target identity, and under one configuration a 3-second final-transcript deadline after stop. Recorder requests mono 16 kHz, chooses supported MediaRecorder MIME or ScriptProcessor/WAV fallback, constructs AudioContext before awaiting stream, applies constraints, resumes context, and guards asynchronous startup with a generation counter. Recorder sets navigator.audioSession.type to auto unless already play-and-record. Track end/mute/unmute and device change observed; stop requests final data with 500 ms timeout then releases tracks, disconnects processor, and closes context. No live Safari timing or active variant established. Pocket v0.7.62 uses native DOM ownership and classes; no private runtime state access or audio hooks introduced."
+    },
+    {
+      "id": "GE-live-alternate-mic-20261130",
+      "plan_status": "Reconstructed selectors from preceding supplied plan; exported plan redacts inspect selectors.",
+      "plan": {
+        "origin": "https://gemini.google.com",
+        "description": "Identify actual Gemini recording termination control",
+        "operations": [
+          {
+            "op": "inspect",
+            "selector": "input-area-v2 button[aria-label*='stop' i]"
+          },
+          {
+            "op": "inspect",
+            "selector": "input-area-v2 speech-dictation-mic-button"
+          },
+          {
+            "op": "inspect",
+            "selector": "input-area-v2 butterfly-wave-view"
+          },
+          {
+            "op": "searchIndex",
+            "scope": "region",
+            "all": [
+              "mUc"
+            ],
+            "files": [
+              "m=vLefie"
+            ],
+            "limit": 10
+          }
+        ]
+      },
+      "receipt": {
+        "run_id": "2b39958b-38b7-4117-9f98-3cffd4680248",
+        "version": "0.4.35",
+        "at": "2026-11-30T03:24:23.288Z",
+        "elapsed_ms": 315,
+        "passed": 3,
+        "partial": 0,
+        "failed": 1,
+        "skipped": 0,
+        "operations": [
+          {
+            "index": 0,
+            "op": "inspect",
+            "status": "passed",
+            "matches": 1
+          },
+          {
+            "index": 1,
+            "op": "inspect",
+            "status": "failed",
+            "matches": 0
+          },
+          {
+            "index": 2,
+            "op": "inspect",
+            "status": "passed",
+            "matches": 1
+          },
+          {
+            "index": 3,
+            "op": "searchIndex",
+            "status": "passed",
+            "items": 10
+          }
+        ]
+      },
+      "interpretation": "Live recording screenshot and inspect counts contradict the assumption that active dictation Stop must reside under speech-dictation-mic-button. A Stop-labelled button and butterfly-wave-view were present; the component was absent. Export withheld actual inspected attributes. Pocket v0.7.63 adds a guarded alternate selector, excludes generation and submission controls, logs actual stop DOM descriptors. Exact alternate label and click result remain unverified. Lexical mUc candidate near 5183687 has dictation neighbors; no new source read."
     }
   ],
   "instrument_observations": [
