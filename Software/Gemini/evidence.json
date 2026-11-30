@@ -865,6 +865,44 @@
           ]
         }
       ]
+    },
+    {
+      "id": "GE-live-stop-ownership-20261130",
+      "report_id": "ef5e96ae-ef8f-499f-9352-e149a8a764fe",
+      "version": "0.7.63",
+      "at": "2026-11-30T03:26:34.832Z",
+      "observation": {
+        "surface": "gemini",
+        "visibility": "visible",
+        "nativePhase": "recording",
+        "waveform": true,
+        "footer": "response-footer complete gap",
+        "responseBusy": false,
+        "stopControl": {
+          "label": "Stop dictation (⌘⇧D)",
+          "parentTag": "gem-icon-button",
+          "parentClasses": [
+            "send-button",
+            "stop"
+          ],
+          "owned": false,
+          "disabled": false,
+          "hidden": false,
+          "rects": 1
+        },
+        "concurrentSubmit": {
+          "label": "Send message",
+          "submitClass": true
+        },
+        "pocket": {
+          "generationActive": true,
+          "stopCandidates": 0,
+          "phase": "needs-local-stop"
+        },
+        "dictateClickToRecordingMs": 1007,
+        "nativeCaptureInstrumentation": "unobserved"
+      },
+      "interpretation": "Shared stop class does not identify semantic ownership. The exact observed dictation label must override the shared generation-class heuristic. v0.7.64 removes the speculative alternate fallback, accepts unique eligible explicit dictation Stop and excludes it from generation classification. Production classifier replay against the captured descriptor and four contrast cases passed. Live click, final transcript, and background behavior not yet verified. No conversation identifiers or raw private logs retained."
     }
   ]
 }
