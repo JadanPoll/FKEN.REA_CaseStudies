@@ -40,13 +40,15 @@
       "entry": true,
       "question": "How can a microphone start, stop and return a draft while the conversation itself remains untouched?",
       "status": "pending_investigation",
-      "why": "The index locates getUserMedia in three assets, MediaRecorder and createMediaStreamSource in one asset, and AudioContext in three. Establish which belong to dictation rather than Live or other audio features.",
-      "qualification": "API occurrence is not evidence of a dictation call path or successful background recording.",
+      "why": "The index locates getUserMedia in three assets, MediaRecorder and createMediaStreamSource in one asset, and AudioContext in three. Establish which belong to dictation rather than Live or other audio features. An inspected bridge now establishes distinct mic-open, transcription, stop-capture and close events; the ordinary composer binding remains open.",
+      "qualification": "Bridge source inspected; ordinary composer call path, DOM state mapping, and background recording remain unverified.",
       "transferable_insight": "Separate permission, capture, processing, transcription and draft ownership; prove native stop semantics before clicking.",
       "evidence_run_ids": [
         "GE-index",
         "GE-next-mic",
-        "GE-next-runtime-mic"
+        "GE-next-runtime-mic",
+        "GE-mic-bridge-20261130",
+        "GE-next-mic-bindings"
       ],
       "term_ids": [
         "rea-gemini-t-0006",
@@ -54,7 +56,36 @@
         "rea-gemini-t-0008",
         "rea-gemini-t-0009",
         "rea-gemini-t-0010",
-        "rea-gemini-t-0011"
+        "rea-gemini-t-0011",
+        "rea-gemini-t-0013",
+        "rea-gemini-t-0014",
+        "rea-gemini-t-0015",
+        "rea-gemini-t-0016",
+        "rea-gemini-t-0017"
+      ],
+      "target_ids": [
+        "REA-GE-mic-session"
+      ]
+    },
+    {
+      "id": "REA-GE-mic-session",
+      "parent_id": "REA-GE-mic",
+      "kind": "question",
+      "question": "Why can the microphone stop listening before its last words appear?",
+      "status": "source_inspected",
+      "why": "The bridge separates stopMicCapture from recognition completion and closeSession. It caches its client, reports explicit mic_opened and transcription events, and preserves the isFinal bit. It also bounds volume event accumulation and distinguishes error causes.",
+      "transferable_insight": "Keep capture lifecycle separate from recognition lifecycle. Do not destroy the path that delivers final text merely because audio input has stopped.",
+      "qualification": "Source inspected in m=OpU7Tc [17600,24100); no runtime observation and ordinary composer binding not yet established.",
+      "evidence_run_ids": [
+        "GE-mic-bridge-20261130",
+        "GE-next-mic-bindings"
+      ],
+      "term_ids": [
+        "rea-gemini-t-0013",
+        "rea-gemini-t-0014",
+        "rea-gemini-t-0015",
+        "rea-gemini-t-0016",
+        "rea-gemini-t-0017"
       ]
     }
   ],

@@ -98,6 +98,46 @@
       "category": "Evidence",
       "related_ids": [],
       "definition": "Cryptographic identity of an acquired source asset."
+    },
+    {
+      "id": "rea-gemini-t-0013",
+      "label": "dictation session",
+      "aliases": [],
+      "category": "Dictation lifecycle",
+      "related_ids": [],
+      "definition": "A recognition session with an identity and explicit open, stop-capture and close operations."
+    },
+    {
+      "id": "rea-gemini-t-0014",
+      "label": "final transcription flag",
+      "aliases": [],
+      "category": "Dictation lifecycle",
+      "related_ids": [],
+      "definition": "An explicit indication that a recognition result is final; distinct from microphone closure."
+    },
+    {
+      "id": "rea-gemini-t-0015",
+      "label": "lazy client initialization",
+      "aliases": [],
+      "category": "Dictation lifecycle",
+      "related_ids": [],
+      "definition": "Load and retain expensive client machinery on demand instead of constructing it for every operation."
+    },
+    {
+      "id": "rea-gemini-t-0016",
+      "label": "bounded event buffer",
+      "aliases": [],
+      "category": "Dictation lifecycle",
+      "related_ids": [],
+      "definition": "A queue with selective retention limits; the inspected bridge limits buffered audio-volume events, not all events."
+    },
+    {
+      "id": "rea-gemini-t-0017",
+      "label": "capture-recognition separation",
+      "aliases": [],
+      "category": "Dictation lifecycle",
+      "related_ids": [],
+      "definition": "Stop acquiring audio without prematurely destroying the session that delivers the final recognition result."
     }
   ]
 }

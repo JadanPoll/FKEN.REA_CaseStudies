@@ -89,9 +89,23 @@
       "bytes": 675018,
       "identifiers": [
         "getUserMedia",
-        "close"
+        "close",
+        "openSession",
+        "pullEvents",
+        "stopMicCapture",
+        "closeSession",
+        "recognizedText",
+        "isFinal"
       ],
-      "ranges": []
+      "ranges": [
+        {
+          "start": 17600,
+          "end": 24100,
+          "unit": "UTF-16",
+          "end_exclusive": true,
+          "run_id": "GE-mic-bridge-20261130"
+        }
+      ]
     },
     {
       "id": "GE-src-large",
@@ -383,6 +397,155 @@
         ]
       },
       "interpretation": "Check microphone lifecycle and transcript ownership; probe availability is not established on Gemini."
+    },
+    {
+      "id": "GE-mic-bridge-20261130",
+      "plan": {
+        "origin": "https://gemini.google.com",
+        "description": "Resolve native Gemini dictation machinery",
+        "operations": [
+          {
+            "op": "searchIndex",
+            "any": [
+              "Dictate",
+              "Listening",
+              "dictation",
+              "butterfly-wave-canvas"
+            ],
+            "scope": "region",
+            "limit": 12,
+            "files": [
+              "m=vLefie",
+              "m=h4lope",
+              "m=OpU7Tc"
+            ]
+          },
+          {
+            "op": "searchIndex",
+            "any": [
+              "getUserMedia",
+              "MediaRecorder",
+              "createMediaStreamSource",
+              "onaudioprocess"
+            ],
+            "scope": "region",
+            "limit": 12,
+            "files": [
+              "m=vLefie",
+              "m=OpU7Tc",
+              "m=h4lope"
+            ]
+          },
+          {
+            "op": "searchIndex",
+            "any": [
+              "transcript",
+              "transcription",
+              "speechRecognition",
+              "stopRecording"
+            ],
+            "scope": "region",
+            "limit": 10,
+            "files": [
+              "m=vLefie",
+              "m=h4lope",
+              "m=OpU7Tc"
+            ]
+          },
+          {
+            "op": "readSource",
+            "file": "m=OpU7Tc",
+            "start": 17600,
+            "length": 6500
+          }
+        ]
+      },
+      "plan_status": "Exact supplied executed plan.",
+      "receipt": {
+        "run_id": "12b39d80-c48f-4a0b-b1b3-74dc3693351c",
+        "version": "0.4.35",
+        "at": "2026-11-30T03:14:38.694Z",
+        "elapsed_ms": 1256,
+        "passed": 4,
+        "partial": 0,
+        "failed": 0,
+        "skipped": 0,
+        "archive_id": "facc541b-2223-47ab-8ba4-cdb496e7b0e4",
+        "operations": [
+          {
+            "index": 0,
+            "op": "searchIndex",
+            "status": "passed",
+            "items": 21
+          },
+          {
+            "index": 1,
+            "op": "searchIndex",
+            "status": "passed",
+            "items": 4
+          },
+          {
+            "index": 2,
+            "op": "searchIndex",
+            "status": "passed",
+            "items": 16
+          },
+          {
+            "index": 3,
+            "op": "readSource",
+            "status": "passed",
+            "items": 1
+          }
+        ]
+      },
+      "interpretation": "Inspected bridge caches a lazy module load and client; openSession closes previous sessions, subscribes to mic-open, audio samples and recognition; mic_opened is separate from start_of_speech and transcription with isFinal. Volume delivery is throttled to 50 ms intervals and buffered volume events are capped at 32. stopMicCapture stops capture and unsubscribes volume without immediately closing recognition session; closeSession unsubscribes and disposes session state. Permission denial, inaccessible microphone, recognition timeout and other errors have distinct mappings. pullEvents drains a buffer or waits bounded time for new events. These are source-inspected bridge semantics, not proof that Pocket's current composer uses this bridge or that background activation works. No raw source reproduced."
+    },
+    {
+      "id": "GE-next-mic-bindings",
+      "kind": "proposed",
+      "plan_status": "Proposed continuation; NOT executed.",
+      "plan": {
+        "origin": "https://gemini.google.com",
+        "description": "Resolve Gemini dictation native control, recorder and recognition state bindings",
+        "operations": [
+          {
+            "op": "readSource",
+            "file": "m=vLefie",
+            "sha256": "6f7b6a887e527a8150dc78ccf71aefaa996763fb5593fcce3537ae9a1bfdb4f1",
+            "start": 4486400,
+            "length": 6500
+          },
+          {
+            "op": "readSource",
+            "file": "m=vLefie",
+            "sha256": "6f7b6a887e527a8150dc78ccf71aefaa996763fb5593fcce3537ae9a1bfdb4f1",
+            "start": 4016000,
+            "length": 6900
+          },
+          {
+            "op": "readSource",
+            "file": "m=vLefie",
+            "sha256": "6f7b6a887e527a8150dc78ccf71aefaa996763fb5593fcce3537ae9a1bfdb4f1",
+            "start": 4022500,
+            "length": 6500
+          },
+          {
+            "op": "readSource",
+            "file": "m=vLefie",
+            "sha256": "6f7b6a887e527a8150dc78ccf71aefaa996763fb5593fcce3537ae9a1bfdb4f1",
+            "start": 3992000,
+            "length": 7500
+          },
+          {
+            "op": "readSource",
+            "file": "m=vLefie",
+            "sha256": "6f7b6a887e527a8150dc78ccf71aefaa996763fb5593fcce3537ae9a1bfdb4f1",
+            "start": 5111000,
+            "length": 8500
+          }
+        ]
+      },
+      "interpretation": "Read digest-pinned UI control template, recognition client/consumer, browser recorder, and composer template. Determine exact accessible selectors and separate stopping capture from final transcript. No private runtime calls required."
     }
   ],
   "instrument_observations": [
@@ -432,6 +595,76 @@
             "startLegacyStreamGenerate",
             "ResponseGenerationFailedError",
             "logStopGeneration"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "GE-mic-locators-20261130",
+      "run_id": "GE-mic-bridge-20261130",
+      "note": "Search windows only, not inspected ranges; terms can occur in unrelated features. h4lope permission interception and transcript card leads are lower priority for ordinary dictation.",
+      "witnesses": [
+        {
+          "file": "m=vLefie",
+          "region": [
+            4486656,
+            4491776
+          ],
+          "identifiers": [
+            "speech_dictation_mic_button",
+            "showStopIconWhenActive",
+            "Dictate"
+          ]
+        },
+        {
+          "file": "m=vLefie",
+          "region": [
+            3992064,
+            3997184
+          ],
+          "identifiers": [
+            "MediaRecorder",
+            "getUserMedia",
+            "createMediaStreamSource",
+            "onaudioprocess",
+            "setUpRawAudioInterval"
+          ]
+        },
+        {
+          "file": "m=vLefie",
+          "region": [
+            4018176,
+            4023296
+          ],
+          "identifiers": [
+            "SpeechDictationClient",
+            "recognizedText",
+            "MICROPHONE_PERMISSION_DENIED"
+          ]
+        },
+        {
+          "file": "m=vLefie",
+          "region": [
+            4022784,
+            4026368
+          ],
+          "identifiers": [
+            "stopMicCapture",
+            "transcript",
+            "listening"
+          ]
+        },
+        {
+          "file": "m=vLefie",
+          "region": [
+            5111808,
+            5113856
+          ],
+          "identifiers": [
+            "transcription",
+            "buildSendButtonVeMetadata",
+            "processing",
+            "ariaDisabled"
           ]
         }
       ]
