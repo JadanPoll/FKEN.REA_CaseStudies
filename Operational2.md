@@ -72,6 +72,22 @@ What if the robot remembers how it got there? What if it deliberately moves some
 
 **Generalize the territory, not away from the thing that made us curious.** Concrete doesn't mean hyperspecific. If the original question is already a good problem at its level of the tree, preserve it. Put the technical abstractions in the glossary and content, or introduce a genuinely interesting parent question when needed. Don't bury a perfectly good curiosity as a search alias just to make the tree look more general.
 
+### Three independent question-quality tests
+
+A question can sound technically reasonable and still be a poor entry in this particular book. Apply these tests at every level of the tree.
+
+| Test | Failure condition |
+| --- | --- |
+| **Domain recognizability** | The question could be transplanted into another book without meaningful modification. |
+| **Intellectual tension** | The answer is already reasonably obvious from the question. |
+| **Curiosity payload** | The question introduces no interesting phenomenon, surprising possibility or recognizable engineering difficulty. |
+
+Distinguish accidental specificity (inserting the name of the subject into a generic question) from intrinsic specificity (asking about something motivated by the subject's actual behavior, possibilities or constraints).
+
+For example, in a Minecraft Redstone book, "Can moving the same circuits closer together make my programs run faster?" is largely predictable and could belong to any computer architecture book. "Why can a Minecraft piston be powered by a block diagonally above it, yet refuse to move until something nearby changes?" exposes a peculiar phenomenon worth understanding. Generalize from the interesting phenomenon into transferable knowledge, rather than starting from a technical taxonomy and manufacturing domain-flavored questions.
+
+A broad chapter question can still be excellent if the intellectual territory is recognizable and worth investigating. These tests are not a demand for narrow questions, obscure trivia or artificially surprising answers. If a question fails, consider deleting it or finding the natural curiosity that actually warrants the machinery, rather than mechanically rewriting it.
+
 ## The glossary
 
 The questions partition the intellectual territory and the glossary terms populate it and fill in the nodes. The glossary should enable someone to rapidly estimate:
